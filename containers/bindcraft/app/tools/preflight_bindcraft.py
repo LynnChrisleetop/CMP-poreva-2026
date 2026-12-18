@@ -80,7 +80,12 @@ def main():
                 try:
                     r = subprocess.run(['ldd',str(f)],env=env,capture_output=True,text=True,timeout=15)
                     msg=r.stdout+r.stderr
-                    check('shared_libraries:'+name, 'not found' not in msg and (r.returncode==0 or 'not a dynamic executable' in msg or 'statically linked' in msg), msg)
+                    linked = 'not found' not in msg and (r.returncode==0 or 'not a dynamic executable' in msg or 'statically linked' in msg)
+                    if not linked and name == 'dssp' and not msg.strip():
+                        probe = subprocess.run([str(f),'--version'],env=env,capture_output=True,text=True,timeout=15)
+                        linked = probe.returncode == 0 and 'mkdssp version' in (probe.stdout+probe.stderr)
+                        msg = 'ldd inconclusive; executable probe: ' + probe.stdout + probe.stderr
+                    check('shared_libraries:'+name, linked, msg)
                 except (OSError, subprocess.TimeoutExpired) as e: check('shared_libraries:'+name,False,str(e))
     result = {'mode':'cpu_runtime' if args.runtime else 'input_only','python':sys.executable,'gpu_tested':False,'design_run':False,'passed':all(c['ok'] for c in checks),'checks':checks}
     out=Path(args.report); out.parent.mkdir(parents=True,exist_ok=True)

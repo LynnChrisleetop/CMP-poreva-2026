@@ -1,0 +1,77 @@
+{
+  "id": "2121556448457531392",
+  "team_id": "2071430733234184192",
+  "team_name": "pygmalion",
+  "created_by": "2109842499718623232",
+  "created_by_name": "邱琳雯",
+  "updated_by": "2109842499718623232",
+  "updated_by_name": "邱琳雯",
+  "created_at": "2026-11-14T10:50:48.883Z",
+  "updated_at": "2026-11-14T11:03:16.927Z",
+  "name": "poreva-image-gpu-audit-20261114",
+  "description": "User-authorized one GPU allocation for image credential-path audit and CPU runtime check. No protein design.",
+  "status": "preparing",
+  "visibility": "team",
+  "shared_team_ids": [],
+  "framework": "custom",
+  "mode": "full",
+  "run_attempt": 1,
+  "cluster_id": "2071581637107265536",
+  "base_model_id": "2120077985498271744",
+  "base_model_version_code": 1,
+  "base_model_mount_path": "/trisol/input/model",
+  "base_model_mount_paths": [
+    "/trisol/input/model",
+    "/base_model"
+  ],
+  "datasets": [
+    {
+      "provider": "wenyon",
+      "dataset_id": "",
+      "version_code": 0,
+      "wenyon_id": "poreva-open-2026-tnfa-target",
+      "dataset_name": "poreva-open-2026-tnfa-target",
+      "mount_path": "/trisol/input/datasets/ds-0"
+    }
+  ],
+  "no_output_model": true,
+  "hyperparams_hash": "283b8eb443de9eb01509c4c2a69a8538bb09862a0ef5a109a29f4962a1779fe2",
+  "message": "BackoffLimitExceeded: Job has reached the specified backoff limit (pod: Error (exit 2): TrainingProcessFailed: exit code 2)",
+  "stage": "terminal",
+  "substage": "",
+  "reason": "BackoffLimitExceeded",
+  "next": "none",
+  "runtime_observed_at": "2026-11-14T11:02:00.958Z",
+  "runtime_stale": false,
+  "gpu_model": "NVIDIA A100-SXM4-80GB",
+  "configured_image": "registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12",
+  "custom_config": {
+    "image_ref": "registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12",
+    "command": [
+      "/usr/bin/timeout",
+      "900",
+      "/usr/bin/python3",
+      "-c",
+      "import os,json,subprocess,re,time\nfrom pathlib import Path\nout=Path('/trisol/output');out.mkdir(exist_ok=True)\nfiles=[Path('/root/.curlrc'),Path('/root/.wgetrc'),Path('/root/.pip/pip.conf'),Path('/root/.condarc')]\nfiles+=list(Path('/root/.config').rglob('*')) if Path('/root/.config').exists() else []\nrows=[]\nfor p in files:\n if not p.is_file():continue\n t=p.read_text(errors='replace')\n rows.append({'path':str(p),'bytes':p.stat().st_size,'credential_indicator':bool(re.search(r'(?i)(password|passwd|token|authorization|secret|credential|api[_-]?key|https?://[^/\\s]+:[^/\\s]+@)',t))})\nprint('CONFIG_AUDIT',json.dumps(rows),flush=True)\n(out/'config-audit.json').write_text(json.dumps(rows,indent=2))\nenv=dict(os.environ,LD_LIBRARY_PATH='/opt/bindcraft-env/lib',PATH='/opt/bindcraft-env/bin:/usr/bin:/bin',HOME='/tmp/validation-home',CUDA_VISIBLE_DEVICES='',JAX_PLATFORMS='cpu',CPU_REPORT_DIR=str(out/'cpu-check'))\nPath(env['HOME']).mkdir(exist_ok=True)\nfor c in [['ldd','/opt/BindCraft/functions/dssp'],['/opt/BindCraft/functions/dssp','--version']]:\n r=subprocess.run(c,env=env,capture_output=True,text=True);print('NATIVE_DIAGNOSTIC',c,r.returncode,r.stdout,r.stderr,flush=True)\nr=subprocess.run(['/bin/bash','/opt/poreva/bin/entrypoint.sh','cpu-check'],env=env)\np=out/'cpu-check/preflight.json'\nif p.exists():print('FAILED_DETAILS',json.dumps([c for c in json.loads(p.read_text())['checks'] if not c['ok']]),flush=True)\nprint('CPU_EXIT',r.returncode,flush=True)\nprint('DIAGNOSTICS_READY_180_SECONDS',flush=True)\ntime.sleep(180)\nraise SystemExit(r.returncode)\n"
+    ]
+  },
+  "resources": {
+    "gpu_count": 1,
+    "nodes": 1,
+    "gpus_per_node": 1,
+    "world_size": 1,
+    "cpu": "11",
+    "memory": "188Gi",
+    "shm": "94Gi",
+    "ephemeral_storage": "50Gi"
+  },
+  "checkpoint_discovery": {
+    "mode": "disabled"
+  },
+  "checkpoint_rescan_pending": false,
+  "backoff_limit": 0,
+  "total_cost_minor": null,
+  "cost_missing_reason": null,
+  "cost_as_of": null,
+  "currency": ""
+}
