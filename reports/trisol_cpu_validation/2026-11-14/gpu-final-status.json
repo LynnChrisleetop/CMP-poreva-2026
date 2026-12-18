@@ -1,0 +1,54 @@
+{
+  "id": "2121556448457531392",
+  "status": "terminating",
+  "stage": "stopping",
+  "total_cost_minor": 278,
+  "cost_detail": [
+    {
+      "order_item_id": "74500092",
+      "run_attempt": 0,
+      "activation_seq": 1,
+      "action_kind": "training_create",
+      "quote_status": "quoted",
+      "quote": {
+        "sku_name": "1 * NVIDIA A100-SXM4-80GB",
+        "unit_price_minor": 1500,
+        "currency": "CNY",
+        "price_unit_seconds": 3600,
+        "quoted_at": "2026-11-14T10:50:48.645Z"
+      },
+      "cost_status": "settled",
+      "cost_settlement_source": "zhongtai_observed",
+      "total_cost_minor": 152,
+      "cost_missing_reason": null,
+      "settle_type": "monthly",
+      "cost_as_of": "2026-11-14T11:00:43Z",
+      "currency": "CNY",
+      "billed_from": "2026-11-14T10:53:06.721Z",
+      "billed_until": "2026-11-14T11:02:51.078Z"
+    },
+    {
+      "order_item_id": "74503388",
+      "run_attempt": 1,
+      "activation_seq": 2,
+      "action_kind": "training_rerun",
+      "quote_status": "quoted",
+      "quote": {
+        "sku_name": "1 * NVIDIA A100-SXM4-80GB",
+        "unit_price_minor": 1500,
+        "currency": "CNY",
+        "price_unit_seconds": 3600,
+        "quoted_at": "2026-11-14T11:03:07.704Z"
+      },
+      "cost_status": "charging",
+      "cost_settlement_source": null,
+      "total_cost_minor": 126,
+      "cost_missing_reason": null,
+      "settle_type": "monthly",
+      "cost_as_of": "2026-11-14T11:08:09Z",
+      "currency": "CNY",
+      "billed_from": "2026-11-14T11:03:20.536Z",
+      "billed_until": null
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "prepared_at": "2026-11-13",
+  "node": "yrdb1465843.bohrium.tech",
+  "cpu_check_passed": true,
+  "excluded_directories_hidden_during_check": [
+    "/personal",
+    "/share",
+    "/root",
+    "/opt/poreva-cpu-cache",
+    "/opt/mamba"
+  ],
+  "gpu_used": false,
+  "gpu_verified": false,
+  "platform_image_created": false,
+  "retained_disk_bytes_estimate": 22074466304,
+  "retained_disk_GiB_estimate": 20.56,
+  "exclusions": [
+    "/personal",
+    "/share",
+    "/root",
+    "/opt/poreva-cpu-cache",
+    "/opt/mamba",
+    "/tmp",
+    "/var/tmp",
+    "/var/cache",
+    "/var/log",
+    "/proc",
+    "/sys",
+    "/dev",
+    "/run",
+    "/mnt"
+  ],
+  "bad_symlinks": []
+}

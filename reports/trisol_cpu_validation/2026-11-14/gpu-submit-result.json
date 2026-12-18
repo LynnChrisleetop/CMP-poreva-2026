@@ -1,0 +1,90 @@
+{
+  "id": "2121556448457531392",
+  "team_id": "2071430733234184192",
+  "team_name": "pygmalion",
+  "created_by": "2109842499718623232",
+  "created_by_name": "邱琳雯",
+  "updated_by": "2109842499718623232",
+  "updated_by_name": "邱琳雯",
+  "created_at": "2026-11-14T10:50:48.883Z",
+  "updated_at": "2026-11-14T10:50:49.035Z",
+  "name": "poreva-image-gpu-audit-20261114",
+  "description": "User-authorized one GPU allocation for image credential-path audit and CPU runtime check. No protein design.",
+  "status": "preparing",
+  "visibility": "team",
+  "shared_team_ids": [],
+  "framework": "custom",
+  "mode": "full",
+  "run_attempt": 0,
+  "cluster_id": "2071581637107265536",
+  "base_model_id": "2120077985498271744",
+  "base_model_version_code": 1,
+  "base_model_mount_path": "/trisol/input/model",
+  "base_model_mount_paths": [
+    "/trisol/input/model",
+    "/base_model"
+  ],
+  "datasets": [
+    {
+      "provider": "wenyon",
+      "dataset_id": "",
+      "version_code": 0,
+      "wenyon_id": "poreva-open-2026-tnfa-target",
+      "dataset_name": "poreva-open-2026-tnfa-target",
+      "mount_path": "/trisol/input/datasets/ds-0"
+    }
+  ],
+  "no_output_model": true,
+  "hyperparams_hash": "283b8eb443de9eb01509c4c2a69a8538bb09862a0ef5a109a29f4962a1779fe2",
+  "stage": "",
+  "substage": "",
+  "reason": "",
+  "next": "",
+  "runtime_observed_at": null,
+  "runtime_stale": false,
+  "gpu_model": "NVIDIA A100-SXM4-80GB",
+  "configured_image": "registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12",
+  "custom_config": {
+    "image_ref": "registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12",
+    "command": [
+      "/usr/bin/timeout",
+      "1200",
+      "/usr/bin/python3",
+      "-c",
+      "import os,json,subprocess\nfrom pathlib import Path\nout=Path('/trisol/output');out.mkdir(parents=True,exist_ok=True)\npaths=['/root/.ssh','/root/.git-credentials','/root/.vouch','/root/.trisol','/root/.lark-cli','/root/.config','/root/.docker/config.json','/root/.bash_history','/root/.codex','/root/.cursor','/root/.wenyon','/root/.netrc','/root/.aws','/root/.kube/config','/root/.curlrc','/root/.wgetrc','/root/.pip/pip.conf','/root/.condarc']\nrows=[]\nfor name in paths:\n p=Path(name)\n try:\n  exists=p.exists();count=sum(1 for f in p.rglob('*') if f.is_file()) if exists and p.is_dir() else int(exists)\n  rows.append({'path':name,'exists':exists,'file_count':count})\n except OSError:rows.append({'path':name,'inspection_error':True})\nr={'scope':'known credential/config paths; contents not read or printed','findings':rows,'gpu_requested':1}\n(out/'credential-path-audit.json').write_text(json.dumps(r,indent=2))\nprint('CREDENTIAL_PATH_AUDIT',json.dumps(r),flush=True)\nenv=dict(os.environ,CUDA_VISIBLE_DEVICES='',NVIDIA_VISIBLE_DEVICES='void',JAX_PLATFORMS='cpu',HOME='/tmp/poreva-validation-home',CPU_REPORT_DIR=str(out/'cpu-check'),MPLCONFIGDIR='/tmp/poreva-validation-mpl')\nPath(env['HOME']).mkdir(exist_ok=True)\nr=subprocess.run(['/bin/bash','/opt/poreva/bin/entrypoint.sh','cpu-check'],env=env)\nprint('CPU_CHECK_EXIT',r.returncode,flush=True)\nraise SystemExit(r.returncode)\n"
+    ],
+    "env": [
+      {
+        "name": "CUDA_VISIBLE_DEVICES",
+        "value": ""
+      },
+      {
+        "name": "NVIDIA_VISIBLE_DEVICES",
+        "value": "void"
+      },
+      {
+        "name": "JAX_PLATFORMS",
+        "value": "cpu"
+      }
+    ]
+  },
+  "resources": {
+    "gpu_count": 1,
+    "nodes": 1,
+    "gpus_per_node": 1,
+    "world_size": 1,
+    "cpu": "11",
+    "memory": "188Gi",
+    "shm": "94Gi",
+    "ephemeral_storage": "50Gi"
+  },
+  "checkpoint_discovery": {
+    "mode": "disabled"
+  },
+  "checkpoint_rescan_pending": false,
+  "backoff_limit": 0,
+  "total_cost_minor": null,
+  "cost_missing_reason": null,
+  "cost_as_of": null,
+  "currency": ""
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2121555786806075392",
+  "status": "canceled",
+  "stage": "terminal",
+  "resources": {
+    "gpu_count": 1,
+    "nodes": 1,
+    "world_size": 1,
+    "cpu": "11",
+    "memory": "188Gi",
+    "shm": "94Gi",
+    "ephemeral_storage": "50Gi"
+  },
+  "total_cost_minor": null,
+  "cost_detail": [
+    {
+      "order_item_id": "74498548",
+      "run_attempt": 0,
+      "activation_seq": 1,
+      "action_kind": "training_create",
+      "quote_status": "quoted",
+      "quote": {
+        "sku_name": "1 * NVIDIA A100-SXM4-80GB",
+        "unit_price_minor": 1500,
+        "currency": "CNY",
+        "price_unit_seconds": 3600,
+        "quoted_at": "2026-11-14T10:48:10.919Z"
+      },
+      "cost_status": "charging",
+      "cost_settlement_source": null,
+      "total_cost_minor": null,
+      "cost_missing_reason": "cost_pending",
+      "settle_type": "monthly",
+      "cost_as_of": null,
+      "currency": "CNY",
+      "billed_from": "2026-11-14T10:48:15.028Z",
+      "billed_until": null
+    }
+  ]
+}

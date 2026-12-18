@@ -24,3 +24,15 @@ python3 tools/check_submission.py path/to/sequences.csv --molecule-type scfv --r
 - 小试配置在 `configs/generation/TNFA_bindcraft_smoke*.json`。`max_trajectories=2` 计数的是已松弛轨迹，不能代替硬超时。
 
 详见 `../docs/CPU准备_2026-11-11.md`。不要把 CPU 专用 JAX 环境直接认定为 GPU 镜像可用。
+
+## 通用阶段保存与下载校验
+
+`reliability/` 是独立于设计程序的保存、恢复和校验工具。它只在阶段边界恢复带随机数状态的数值计算，不读取、不修改、也不提交蛋白设计任务。
+
+```bash
+python3 tools/reliability/test_resume.py runs/infrastructure/新的空目录
+python3 tools/reliability/verify_tree.py --actual 下载目录 --manifest 清单.json --report 报告.json
+python3 tools/reliability/fetch_and_verify.py checkpoint --job 任务ID --checkpoint 检查点ID --output 新目录 --manifest 清单.json --key-prefix 'checkpoint-0001/' --report 报告.json
+```
+
+操作说明和已验证边界见 `../docs/reliability/阶段保存与断点续跑.md`。自动输出模型不保证包含检查点目录；完整恢复以检查点下载后的 SHA-256 校验为准。

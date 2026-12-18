@@ -1,0 +1,7 @@
+/opt/bindcraft-env
+/opt/BindCraft
+/opt/poreva
+/usr
+/etc
+/opt/nvidia
+/opt/pctime

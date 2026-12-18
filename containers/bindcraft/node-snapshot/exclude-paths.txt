@@ -1,0 +1,14 @@
+/personal
+/share
+/root
+/opt/poreva-cpu-cache
+/opt/mamba
+/tmp
+/var/tmp
+/var/cache
+/var/log
+/proc
+/sys
+/dev
+/run
+/mnt

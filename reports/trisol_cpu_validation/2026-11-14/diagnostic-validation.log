@@ -1,0 +1,8 @@
+CONFIG_AUDIT [{"path": "/root/.curlrc", "bytes": 29, "credential_indicator": false}, {"path": "/root/.wgetrc", "bytes": 83, "credential_indicator": false}, {"path": "/root/.pip/pip.conf", "bytes": 38, "credential_indicator": false}, {"path": "/root/.condarc", "bytes": 168, "credential_indicator": false}, {"path": "/root/.config/pip/pip.conf", "bytes": 63, "credential_indicator": false}]
+NATIVE_DIAGNOSTIC ['ldd', '/opt/BindCraft/functions/dssp'] 1  
+NATIVE_DIAGNOSTIC ['/opt/BindCraft/functions/dssp', '--version'] 0 mkdssp version 2.0.4
+ 
+{"passed": false, "mode": "cpu_runtime", "failed_checks": ["shared_libraries:dssp"], "report": "/trisol/output/cpu-check/preflight.json"}
+FAILED_DETAILS [{"name": "shared_libraries:dssp", "ok": false, "detail": ""}]
+CPU_EXIT 2
+DIAGNOSTICS_READY_180_SECONDS

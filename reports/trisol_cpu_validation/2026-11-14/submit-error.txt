@@ -1,0 +1,2 @@
+Idempotency-Key: 005ac161-7074-4c40-bf5f-9dfd6c693ebb
+warning: --no-output-model: final /trisol/output will not be registered as a model version and its PFS copy is temporary — it is permanently deleted 7 days (platform default retention) after the job turns terminal. Only checkpoints discovered by the configured rule are archived. Pass --output-model NAME to preserve final output.
