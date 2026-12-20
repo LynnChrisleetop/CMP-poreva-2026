@@ -1,0 +1,214 @@
+{
+  "filesystem": {
+    "personal_nfs": {
+      "file_fsync": "ok",
+      "directory_fsync": "ok"
+    },
+    "overlay_tmp": {
+      "file_fsync": "ok",
+      "directory_fsync": "ok"
+    },
+    "root_bypasses_mode_0444": true,
+    "nobody_write_stdout": "DENIED",
+    "nobody_exit": 0,
+    "claim": "fsync 返回值只说明系统调用结果；不据此声称 overlay 或 NFS 在断电时具备原子性。root 可以绕过 0444 权限，不可变性由 API 保证。"
+  },
+  "visibility": {
+    "passed": true,
+    "during": {
+      "published": [],
+      "incomplete": [
+        ".incoming-ckpt-s0000-2a4221fc"
+      ]
+    },
+    "incomplete_rejected": "未发布的临时目录不能恢复: .incoming-ckpt-s0000-2a4221fc",
+    "exit_code": 86,
+    "published_after": [
+      "ckpt-s0000-2a4221fc"
+    ],
+    "stderr": "",
+    "stdout": ""
+  },
+  "A_baseline": {
+    "passed": true,
+    "exit_code": 0,
+    "stderr": "",
+    "final_value": 1421132631,
+    "computed_stages": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "B_cross_process_resume": {
+    "run_dir": "/personal/DPcompetition/poreva-open-2026/runs/infrastructure/20261115_reliability_cpu/cases/B_resume",
+    "first_exit": 86,
+    "second_exit": 0,
+    "second_stderr": "",
+    "processes": [
+      {
+        "archive_seconds": null,
+        "computed_stages": [
+          0,
+          1
+        ],
+        "config_fingerprint": "5fe722799aa6a8014a89d6d923aedea41dad77e7babc92d9ebb431f54026a357",
+        "elapsed_seconds": 0.236933,
+        "end_utc": "2026-11-15T13:42:24Z",
+        "exit_code": 86,
+        "gpu": {
+          "reason": "nvidia-smi 不存在或为空文件；本次没有分配 GPU",
+          "sample_count": 0,
+          "sample_peak_mib": null,
+          "sampled": false
+        },
+        "image_pull_seconds": null,
+        "pid": 18620,
+        "program": {
+          "name": "poreva-reliability",
+          "version": "1.0.0"
+        },
+        "projected": {
+          "0": "unchanged",
+          "1": "created"
+        },
+        "queue_seconds": null,
+        "resumed_from": null,
+        "stage_elapsed_seconds": {
+          "0": 6.1e-05,
+          "1": 6.3e-05
+        },
+        "start_utc": "2026-11-15T13:42:23Z",
+        "timing_scope": "local_process"
+      },
+      {
+        "archive_seconds": null,
+        "computed_stages": [
+          2,
+          3
+        ],
+        "config_fingerprint": "5fe722799aa6a8014a89d6d923aedea41dad77e7babc92d9ebb431f54026a357",
+        "elapsed_seconds": 0.336549,
+        "end_utc": "2026-11-15T13:42:24Z",
+        "exit_code": 0,
+        "gpu": {
+          "reason": "nvidia-smi 不存在或为空文件；本次没有分配 GPU",
+          "sample_count": 0,
+          "sample_peak_mib": null,
+          "sampled": false
+        },
+        "image_pull_seconds": null,
+        "pid": 18622,
+        "program": {
+          "name": "poreva-reliability",
+          "version": "1.0.0"
+        },
+        "projected": {
+          "0": "unchanged",
+          "1": "unchanged",
+          "2": "unchanged",
+          "3": "created"
+        },
+        "queue_seconds": null,
+        "resumed_from": "ckpt-s0001-a709c4cb",
+        "stage_elapsed_seconds": {
+          "2": 5.7e-05,
+          "3": 7.1e-05
+        },
+        "start_utc": "2026-11-15T13:42:24Z",
+        "timing_scope": "local_process"
+      }
+    ],
+    "stage_count": 4,
+    "preserved_prior_stage_files": true,
+    "prior_stage_count": 2,
+    "passed": true,
+    "compared_with_baseline_value": 1421132631,
+    "rng_matches_baseline": true
+  },
+  "C_kill_during_checkpoint_write": {
+    "passed": true,
+    "first_exit": 99,
+    "published_stage_indexes_before_resume": [
+      0
+    ],
+    "published_load_error": null,
+    "partial_rejected": "未发布的临时目录不能恢复: .incoming-ckpt-s0001-a1be3be9",
+    "incomplete_dirs": [
+      ".incoming-ckpt-s0001-a1be3be9"
+    ],
+    "second_exit": 0,
+    "second_stderr": "",
+    "killed_computed_stages": [
+      0,
+      1
+    ],
+    "resumed_computed_stages": [
+      1,
+      2,
+      3
+    ],
+    "final_matches_baseline": true,
+    "stage0_inode_unchanged": true,
+    "rng_matches_baseline": true
+  },
+  "D_deleted_required_file": {
+    "passed": true,
+    "first_exit": 86,
+    "second_exit": 3,
+    "stderr": "CORRUPT 缺少必要文件: state.json\n"
+  },
+  "E_incompatible_config": {
+    "passed": true,
+    "first_exit": 86,
+    "second_exit": 4,
+    "stderr": "INCOMPATIBLE 配置指纹不一致，拒绝恢复\n",
+    "changed_fingerprint": "92d6060e11fb94f588daa238a501ecd8e0eef55854b0118a6b827a3f86993a22"
+  },
+  "F_do_not_repeat_completed_stage": {
+    "run_dir": "/personal/DPcompetition/poreva-open-2026/runs/infrastructure/20261115_reliability_cpu/cases/F_no_repeat",
+    "first_exit": 86,
+    "second_exit": 0,
+    "second_stderr": "",
+    "stage_count": 4,
+    "preserved_prior_stage_files": true,
+    "prior_stage_count": 1,
+    "passed": true,
+    "resumed_from": "ckpt-s0000-8c7dd612",
+    "computed_stages": [
+      [
+        0
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ]
+  },
+  "failed_save_keeps_previous_checkpoint": {
+    "passed": true,
+    "first_exit": 86,
+    "second_exit": 2,
+    "published": [
+      "ckpt-s0000-d298b443"
+    ],
+    "stderr": "CHECKPOINT_ERROR injected failure before COMPLETE\n"
+  },
+  "existing_probe_download_check": {
+    "passed": true,
+    "checkpoint_passed": true,
+    "checkpoint_files": 6,
+    "automatic_output_model_passed_as_full_tree": false,
+    "automatic_output_model_missing_count": 6,
+    "automatic_output_model_present": [
+      "root-summary.json"
+    ],
+    "note": "自动输出模型缺少检查点目录是已观察到的行为。本项要求校验器报告失败，而不是改预期。"
+  },
+  "resume_granularity": "stage_boundary",
+  "gpu_allocated": false,
+  "formal_design_executed": false,
+  "all_passed": true
+}

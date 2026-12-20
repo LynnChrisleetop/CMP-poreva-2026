@@ -1,0 +1,18 @@
+{
+  "job_id": "2121945849859674112",
+  "job_status": "succeeded",
+  "gpu_count": 1,
+  "formal_design_executed": false,
+  "automatic_output_model": "poreva-artifact-transport-probe:1",
+  "automatic_output_model_downloaded_files": 1,
+  "automatic_output_is_full_output_backup": false,
+  "checkpoint_id": "2121949110280916992",
+  "checkpoint_download_sha256_passed": true,
+  "checkpoint_as_model": "poreva-artifact-transport-probe:2",
+  "checkpoint_as_model_matches_original_and_direct_download": true,
+  "combined_recovery_all_original_files_match": true,
+  "expected_total_files": 7,
+  "checked_at_utc": "2026-11-15T12:54:34.771540+00:00",
+  "billing_total_cost_minor": null,
+  "billing_cost_missing_reason": "cost_pending"
+}

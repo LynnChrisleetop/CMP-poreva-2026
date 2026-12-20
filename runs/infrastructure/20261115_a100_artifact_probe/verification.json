@@ -1,0 +1,71 @@
+{
+  "model": {
+    "expected_files": 7,
+    "downloaded_files": 1,
+    "missing": [
+      "checkpoint-0001/COMPLETE",
+      "checkpoint-0001/checksums.json",
+      "checkpoint-0001/message.txt",
+      "checkpoint-0001/nested/state.json",
+      "checkpoint-0001/optimizer.pt",
+      "checkpoint-0001/payload.bin"
+    ],
+    "extra": [],
+    "checks": [
+      {
+        "path": "root-summary.json",
+        "bytes": 69,
+        "sha256": "5bb1fba95b6920c7c5ae52e25b7c1a179a94b5bf403e495c10d94b684c09d218",
+        "match": true
+      }
+    ],
+    "passed": false
+  },
+  "checkpoint": {
+    "expected_files": 6,
+    "downloaded_files": 6,
+    "missing": [],
+    "extra": [],
+    "checks": [
+      {
+        "path": "COMPLETE",
+        "bytes": 9,
+        "sha256": "37a40f08d8548dba289b9b0bb35bcf63b359f6d37ee86044ebc6b6da080b9ec1",
+        "match": true
+      },
+      {
+        "path": "checksums.json",
+        "bytes": 498,
+        "sha256": "630f5da5a214ae39373e22b1f645166991110782e6e07796e901c803d8da5fae",
+        "match": true
+      },
+      {
+        "path": "message.txt",
+        "bytes": 71,
+        "sha256": "279277ccdfaa811a4d9917a8f3eed33336e7371d084137c80d05db8f04277f3b",
+        "match": true
+      },
+      {
+        "path": "nested/state.json",
+        "bytes": 68,
+        "sha256": "6c88a80a16b7812bd6ac9fb2489e522a4ed1bb2387597ff8efc94a06fcb7ff2c",
+        "match": true
+      },
+      {
+        "path": "optimizer.pt",
+        "bytes": 303,
+        "sha256": "3e20554a5cf96560fdafeeb20c4c6feadbc475f40dedf12ecf8b87b1c81cb860",
+        "match": true
+      },
+      {
+        "path": "payload.bin",
+        "bytes": 65536,
+        "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+        "match": true
+      }
+    ],
+    "passed": true
+  },
+  "checked_at_utc": "2026-11-15T12:53:09.194447+00:00",
+  "all_passed": false
+}

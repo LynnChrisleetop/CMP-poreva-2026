@@ -1,0 +1,103 @@
+{
+  "items": [
+    {
+      "id": "2122140010722369536",
+      "training_job_id": "2122004547021836288",
+      "event_type": "checkpoint_rescanned",
+      "operator_id": "system",
+      "operator_name": "System",
+      "detail": "rescan reader proof exhausted after 3 consecutive failures: rescan reader proof attempts exhausted: checkpoint rescan is waiting for Pod wulan-cpfs-inspect to stop reading the source",
+      "run_attempt": 0,
+      "created_at": "2026-11-16T01:29:40.669Z"
+    },
+    {
+      "id": "2122139207081140224",
+      "training_job_id": "2122004547021836288",
+      "event_type": "checkpoint_rescan_requested",
+      "operator_id": "2109842499718623232",
+      "operator_name": "\u90b1\u7433\u96ef",
+      "detail": "checkpoint rescan requested (rule: mode=custom prefix=\"checkpoint-9000\" relative_path=\"\" scan_depth=1)",
+      "run_attempt": 0,
+      "created_at": "2026-11-16T01:26:29.066Z"
+    },
+    {
+      "id": "2122139207072751616",
+      "training_job_id": "2122004547021836288",
+      "event_type": "checkpoint_rule",
+      "operator_id": "2109842499718623232",
+      "operator_name": "\u90b1\u7433\u96ef",
+      "detail": "op=rescan rule: mode=custom prefix=\"checkpoint-9000\" completion=marker:COMPLETE scan_depth=1 exclude=\"checkpoint-9000\" (was: mode=custom prefix=\"checkpoint-\" completion=marker:COMPLETE exclude=\"checkpoint-\")",
+      "run_attempt": 0,
+      "created_at": "2026-11-16T01:26:29.064Z"
+    },
+    {
+      "id": "2122136595434840064",
+      "training_job_id": "2122004547021836288",
+      "event_type": "checkpoint_rescanned",
+      "operator_id": "system",
+      "operator_name": "System",
+      "detail": "rescan reader proof exhausted after 3 consecutive failures: rescan reader proof attempts exhausted: checkpoint rescan is waiting for Pod wulan-cpfs-inspect to stop reading the source",
+      "run_attempt": 0,
+      "created_at": "2026-11-16T01:16:06.4Z"
+    },
+    {
+      "id": "2122135683660259328",
+      "training_job_id": "2122004547021836288",
+      "event_type": "checkpoint_rescan_requested",
+      "operator_id": "2109842499718623232",
+      "operator_name": "\u90b1\u7433\u96ef",
+      "detail": "checkpoint rescan requested (rule: mode=custom prefix=\"checkpoint-\" relative_path=\"\" scan_depth=0)",
+      "run_attempt": 0,
+      "created_at": "2026-11-16T01:12:29.017Z"
+    },
+    {
+      "id": "2122052413903867904",
+      "training_job_id": "2122004547021836288",
+      "event_type": "checkpoint_rescanned",
+      "operator_id": "system",
+      "operator_name": "System",
+      "detail": "rescan reader proof exhausted after 3 consecutive failures: rescan reader proof attempts exhausted: checkpoint rescan is waiting for Pod wulan-cpfs-inspect to stop reading the source",
+      "run_attempt": 0,
+      "created_at": "2026-11-15T19:41:35.959Z"
+    },
+    {
+      "id": "2122051649043169280",
+      "training_job_id": "2122004547021836288",
+      "event_type": "checkpoint_rescan_requested",
+      "operator_id": "2109842499718623232",
+      "operator_name": "\u90b1\u7433\u96ef",
+      "detail": "checkpoint rescan requested (rule: mode=custom prefix=\"checkpoint-\" relative_path=\"\" scan_depth=0)",
+      "run_attempt": 0,
+      "created_at": "2026-11-15T19:38:33.603Z"
+    },
+    {
+      "id": "2122004557448876032",
+      "training_job_id": "2122004547021836288",
+      "event_type": "created",
+      "operator_id": "system",
+      "operator_name": "System",
+      "detail": "training job submitted",
+      "run_attempt": 0,
+      "created_at": "2026-11-15T16:31:26.091Z"
+    },
+    {
+      "id": "2122004548716335104",
+      "training_job_id": "2122004547021836288",
+      "event_type": "checkpoint_rule",
+      "operator_id": "2109842499718623232",
+      "operator_name": "\u90b1\u7433\u96ef",
+      "detail": "op=submit rule: mode=custom prefix=\"checkpoint-\" completion=marker:COMPLETE exclude=\"checkpoint-\"",
+      "run_attempt": 0,
+      "created_at": "2026-11-15T16:31:24.01Z"
+    }
+  ],
+  "total": 9,
+  "page": 1,
+  "page_size": 50,
+  "event_types": [
+    "checkpoint_rescan_requested",
+    "checkpoint_rescanned",
+    "checkpoint_rule",
+    "created"
+  ]
+}

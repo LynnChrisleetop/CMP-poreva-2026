@@ -1,0 +1,8 @@
+{
+  "tools/preflight_bindcraft.py": "29bd7ee49069bd85975c4ec9d5c05dce54dfd0bcf68f4f6638abb90f7aad1b27",
+  "tools/run_bindcraft_smoke.sh": "9103953e622cf0c38f8abefa663c0b4c6caeeab0d577c823c2e3d803f7750299",
+  "tools/run_complete_trial.py": "8c2e89b5a24ea188a0529536f04d092148fb80f807b3af99f2a4ecc424da888f",
+  "configs/generation/TNFA_bindcraft_smoke.json": "306592a9a78a3b920b0b9ddc958b4379e30e5fceffc9fa2ca4a79ca048c30516",
+  "configs/generation/TNFA_bindcraft_smoke_advanced.json": "8af95c5c420c8cd8cfca5d5fab541d9a071e4ab9e86d390177d4401e9767ef0b",
+  "configs/generation/TNFA_bindcraft_smoke_filters.json": "4faeae2ed4a78b82ff8f9c3c763985ff0f0b97ebb9e10072d5d572424bb73206"
+}

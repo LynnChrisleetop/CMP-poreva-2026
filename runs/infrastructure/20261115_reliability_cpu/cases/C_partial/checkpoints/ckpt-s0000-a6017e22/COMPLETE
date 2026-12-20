@@ -1,0 +1,5 @@
+{
+  "checkpoint_id": "ckpt-s0000-a6017e22",
+  "manifest_sha256": "27de974928397aa9494c880371dddcfd24798acf15df9f53480f74a205853f7f",
+  "resume_granularity": "stage_boundary"
+}

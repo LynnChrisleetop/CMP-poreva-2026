@@ -1,0 +1,41 @@
+{
+  "id": "2121935998613983232",
+  "status": "canceled",
+  "resources": {
+    "gpu_count": 1,
+    "world_size": 1,
+    "cpu": "11",
+    "memory": "188Gi",
+    "shm": "94Gi",
+    "ephemeral_storage": "50Gi"
+  },
+  "message": "Stopped by 邱琳雯 at 2026-11-15T11:59:07Z",
+  "cost_missing_reason": "not_recorded",
+  "total_cost_minor": null,
+  "cost_detail": [
+    {
+      "order_item_id": "",
+      "run_attempt": 0,
+      "activation_seq": 1,
+      "action_kind": "training_create",
+      "quote_status": "quoted",
+      "quote": {
+        "sku_name": "1 * NVIDIA A100-SXM4-80GB",
+        "unit_price_minor": 1500,
+        "currency": "CNY",
+        "price_unit_seconds": 3600,
+        "quoted_at": "2026-11-15T11:59:00.496Z"
+      },
+      "cost_status": "unbilled",
+      "cost_settlement_source": null,
+      "total_cost_minor": null,
+      "cost_missing_reason": "not_recorded",
+      "settle_type": "monthly",
+      "cost_as_of": null,
+      "currency": "CNY",
+      "billed_from": null,
+      "billed_until": null
+    }
+  ],
+  "checked_at_utc": "2026-11-15T12:00:01.718439+00:00"
+}

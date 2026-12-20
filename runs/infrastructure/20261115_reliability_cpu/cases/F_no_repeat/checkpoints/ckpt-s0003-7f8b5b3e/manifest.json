@@ -1,0 +1,36 @@
+{
+  "checkpoint_id": "ckpt-s0003-7f8b5b3e",
+  "files": [
+    {
+      "bytes": 110,
+      "path": "files/stage-0000.json",
+      "sha256": "8b29a1c38743046cdce2f59963833597d16f66be5293c471cf967813aee3095f"
+    },
+    {
+      "bytes": 111,
+      "path": "files/stage-0001.json",
+      "sha256": "e4913c12e6962774a8b74a73d54cef37def83fce2e5e7c03edb6c176eae86c53"
+    },
+    {
+      "bytes": 111,
+      "path": "files/stage-0002.json",
+      "sha256": "e9e2a0f573dda74bd67755c38047c2a0a36f27914aa83083c8265de27933ca3f"
+    },
+    {
+      "bytes": 113,
+      "path": "files/stage-0003.json",
+      "sha256": "773e7d84c98943cdf2ccf2b7ad16aa9f768428f6a720b8279e3993eb8ffe21b7"
+    },
+    {
+      "bytes": 557,
+      "path": "metadata.json",
+      "sha256": "60de83cf62124dbcfbec0a9db1138e1a245b8ca66410b1252946ef94ee718411"
+    },
+    {
+      "bytes": 11521,
+      "path": "state.json",
+      "sha256": "091a99c3bf19e240f0baba480172de5fd9f4b4a13eb759921e7936f545404f2b"
+    }
+  ],
+  "schema_version": 1
+}

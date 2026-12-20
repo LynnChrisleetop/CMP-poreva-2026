@@ -1,0 +1,277 @@
+{
+  "prefix": "output/training/2121911823786577920/trial-artifacts/",
+  "entries": [
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/COMPLETE",
+      "size": 84,
+      "is_dir": false,
+      "mod_time": "2026-11-15T11:31:25Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/TNFA_bindcraft_smoke.json",
+      "size": 271,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:31:14Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/TNFA_bindcraft_smoke_advanced.json",
+      "size": 1858,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:31:14Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/TNFA_bindcraft_smoke_filters.json",
+      "size": 28036,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:31:14Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/capture_intermediate.py",
+      "size": 599,
+      "is_dir": false,
+      "mod_time": "2026-11-15T11:08:25Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/cpu_runtime_preflight.json",
+      "size": 5301,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:31:23Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/design.log",
+      "size": 25006,
+      "is_dir": false,
+      "mod_time": "2026-11-15T11:31:15Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Accepted",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Accepted/Animation",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Accepted/Pickle",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Accepted/Plots",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Accepted/Ranked",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/MPNN",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/MPNN/Binder",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/MPNN/Relaxed",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/MPNN/Sequences",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Rejected",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/Animation",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/Clashing",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/Clashing/tnfa_smoke_l84_s481602.pdb",
+      "size": 345652,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:51:49Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/LowConfidence",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/Pickle",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/Plots",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/Plots/tnfa_smoke_l84_s481602_con.png",
+      "size": 45945,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:51:50Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/Plots/tnfa_smoke_l84_s481602_i_con.png",
+      "size": 63531,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:51:50Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/Plots/tnfa_smoke_l84_s481602_i_pae.png",
+      "size": 55127,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:51:50Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/Plots/tnfa_smoke_l84_s481602_i_ptm.png",
+      "size": 62344,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:51:49Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/Plots/tnfa_smoke_l84_s481602_loss.png",
+      "size": 38427,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:51:49Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/Plots/tnfa_smoke_l84_s481602_pae.png",
+      "size": 55925,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:51:50Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/Plots/tnfa_smoke_l84_s481602_plddt.png",
+      "size": 64241,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:51:49Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/Plots/tnfa_smoke_l84_s481602_ptm.png",
+      "size": 66575,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:51:49Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/Plots/tnfa_smoke_l84_s481602_rg.png",
+      "size": 39213,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:51:50Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/Trajectory/Relaxed",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/failure_csv.csv",
+      "size": 1116,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:51:49Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/final_design_stats.csv",
+      "size": 3890,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:31:27Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/mpnn_design_stats.csv",
+      "size": 3885,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:31:27Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/designs/trajectory_stats.csv",
+      "size": 592,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:31:27Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/gpu_samples.csv",
+      "size": 58116,
+      "is_dir": false,
+      "mod_time": "2026-11-15T11:31:25Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/manifest.json",
+      "size": 4467,
+      "is_dir": false,
+      "mod_time": "2026-11-15T11:31:25Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/preflight_bindcraft.py",
+      "size": 6291,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:31:14Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/run_bindcraft_smoke.sh",
+      "size": 1907,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:31:14Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/run_complete_trial.py",
+      "size": 4139,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:31:14Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/run_metadata.json",
+      "size": 429,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:31:14Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/runner.log",
+      "size": 25157,
+      "is_dir": false,
+      "mod_time": "2026-11-15T11:31:15Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/settings.json",
+      "size": 287,
+      "is_dir": false,
+      "mod_time": "2026-11-15T10:31:25Z"
+    },
+    {
+      "path": "output/training/2121911823786577920/trial-artifacts/trial_summary.json",
+      "size": 360,
+      "is_dir": false,
+      "mod_time": "2026-11-15T11:31:25Z"
+    }
+  ],
+  "truncated": false,
+  "observed_at": "2026-11-15T11:41:58Z"
+}

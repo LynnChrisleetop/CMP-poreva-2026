@@ -1,0 +1,80 @@
+{
+  "id": "2121935998613983232",
+  "team_id": "2071430733234184192",
+  "team_name": "pygmalion",
+  "created_by": "2109842499718623232",
+  "created_by_name": "邱琳雯",
+  "updated_by": "2109842499718623232",
+  "updated_by_name": "邱琳雯",
+  "created_at": "2026-11-15T11:59:00.721Z",
+  "updated_at": "2026-11-15T11:59:00.798Z",
+  "name": "poreva-artifact-cpu-probe-20261115",
+  "description": "CPU-only generic artifact transport test; writes a text file, validates checkpoint and output-model download; no biological computation.",
+  "status": "preparing",
+  "visibility": "team",
+  "shared_team_ids": [],
+  "framework": "custom",
+  "mode": "full",
+  "run_attempt": 0,
+  "cluster_id": "2071581637107265536",
+  "base_model_id": "2120077985498271744",
+  "base_model_version_code": 1,
+  "base_model_mount_path": "/trisol/input/model",
+  "base_model_mount_paths": [
+    "/trisol/input/model",
+    "/base_model"
+  ],
+  "datasets": [
+    {
+      "provider": "wenyon",
+      "dataset_id": "",
+      "version_code": 0,
+      "wenyon_id": "poreva-open-2026-tnfa-target",
+      "dataset_name": "poreva-open-2026-tnfa-target",
+      "mount_path": "/trisol/input/datasets/ds-0"
+    }
+  ],
+  "output_model_id": "2121935994209964032",
+  "hyperparams_hash": "384fa0d9c7a0ab3218a6dbca9e30ccc84cfc65e2e41080e9947bec2300a2a18a",
+  "stage": "",
+  "substage": "",
+  "reason": "",
+  "next": "",
+  "runtime_observed_at": null,
+  "runtime_stale": false,
+  "gpu_model": "NVIDIA A100-SXM4-80GB",
+  "configured_image": "registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12",
+  "custom_config": {
+    "image_ref": "registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12",
+    "command": [
+      "/usr/bin/python3",
+      "-c",
+      "from pathlib import Path; import json,hashlib; p=Path('/trisol/output/checkpoint-0001'); p.mkdir(parents=True,exist_ok=True); b=b'poreva artifact transport probe v1\\n'; (p/'probe.txt').write_bytes(b); (p/'manifest.json').write_text(json.dumps({'probe.txt':hashlib.sha256(b).hexdigest()})); (p/'COMPLETE').write_text('ok\\n'); print('ARTIFACT_PROBE_SHA256',hashlib.sha256(b).hexdigest(),flush=True)"
+    ]
+  },
+  "resources": {
+    "gpu_count": 1,
+    "world_size": 1,
+    "cpu": "11",
+    "memory": "188Gi",
+    "shm": "94Gi",
+    "ephemeral_storage": "50Gi"
+  },
+  "checkpoint_discovery": {
+    "mode": "custom",
+    "prefix": "checkpoint-",
+    "completion": {
+      "type": "marker",
+      "path": "COMPLETE"
+    }
+  },
+  "checkpoint_retention": {
+    "keep_last": 10
+  },
+  "checkpoint_rescan_pending": false,
+  "backoff_limit": 0,
+  "total_cost_minor": null,
+  "cost_missing_reason": null,
+  "cost_as_of": null,
+  "currency": ""
+}

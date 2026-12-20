@@ -35,9 +35,7 @@ Thumbs.db
 # Local build artifacts, downloaded dependencies and machine-specific run records
 containers/**/context/
 containers/**/artifacts/
-reports/cpu_preflight/
 reports/image_build/
-trisol_staging/
 *.whl
 *.npz
 *.tar
@@ -46,7 +44,6 @@ trisol_staging/
 *.oci
 *.part
 *.verified-part
-*.pre-cpu-prep-20261111
 .env.*
 !.env.example
 *.key
@@ -55,3 +52,9 @@ trisol_staging/
 runs/*
 !runs/README.md
 !runs/.gitkeep
+!runs/TNFA/
+!runs/TNFA/**
+!runs/infrastructure/
+!runs/infrastructure/**
+!runs/infrastructure/**/*.pt
+!runs/infrastructure/**/*.bin

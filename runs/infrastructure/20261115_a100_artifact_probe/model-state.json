@@ -1,0 +1,42 @@
+{
+  "id": "2121935994209964032",
+  "name": "poreva-artifact-transport-probe",
+  "description": "",
+  "tags": [],
+  "version_count": 1,
+  "latest_version_code": 1,
+  "latest_source": "training",
+  "visibility": "team",
+  "team_id": "2071430733234184192",
+  "team_name": "pygmalion",
+  "created_by": "2109842499718623232",
+  "created_by_name": "邱琳雯",
+  "updated_by": "2109842499718623232",
+  "updated_by_name": "邱琳雯",
+  "created_at": "2026-11-15T11:58:59.343Z",
+  "updated_at": "2026-11-15T11:58:59.343Z",
+  "versions": [
+    {
+      "id": "2121949328355364864",
+      "model_id": "2121935994209964032",
+      "version_name": "",
+      "version_code": 1,
+      "source": "training",
+      "status": "ready",
+      "file_size": 69,
+      "file_count": 1,
+      "storage_path": "prod/models/poreva-artifact-transport-probe/1/",
+      "description": "",
+      "team_id": "2071430733234184192",
+      "team_name": "pygmalion",
+      "created_by": "2109842499718623232",
+      "created_by_name": "邱琳雯",
+      "created_at": "2026-11-15T12:51:58.45Z",
+      "training": {
+        "training_job_id": "2121945849859674112",
+        "framework": "custom",
+        "mode": "full"
+      }
+    }
+  ]
+}

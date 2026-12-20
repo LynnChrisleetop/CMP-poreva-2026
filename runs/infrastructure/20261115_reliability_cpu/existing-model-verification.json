@@ -1,0 +1,25 @@
+{
+  "actual": "/personal/DPcompetition/poreva-open-2026/runs/infrastructure/20261115_a100_artifact_probe/download-model",
+  "expected_files": 7,
+  "downloaded_files": 1,
+  "missing": [
+    "checkpoint-0001/COMPLETE",
+    "checkpoint-0001/checksums.json",
+    "checkpoint-0001/message.txt",
+    "checkpoint-0001/nested/state.json",
+    "checkpoint-0001/optimizer.pt",
+    "checkpoint-0001/payload.bin"
+  ],
+  "extra": [],
+  "mismatched": [],
+  "checks": [
+    {
+      "path": "root-summary.json",
+      "bytes": 69,
+      "sha256": "5bb1fba95b6920c7c5ae52e25b7c1a179a94b5bf403e495c10d94b684c09d218",
+      "match": true
+    }
+  ],
+  "passed": false,
+  "download_exit_code_is_not_sufficient": true
+}

@@ -1,0 +1,21 @@
+{
+  "checkpoint_id": "ckpt-s0000-d298b443",
+  "config_fingerprint": "5fe722799aa6a8014a89d6d923aedea41dad77e7babc92d9ebb431f54026a357",
+  "created_at_utc": "2026-11-15T13:42:26Z",
+  "program": {
+    "name": "poreva-reliability",
+    "version": "1.0.0"
+  },
+  "progress": {
+    "stage_index": 0,
+    "stages_total": 4,
+    "steps_completed": 30,
+    "steps_total": 120
+  },
+  "resume_granularity": "stage_boundary",
+  "run_id": "keep",
+  "schema_version": 1,
+  "stage": "stage-0",
+  "state_kind": "full_compute_state",
+  "state_path": "state.json"
+}

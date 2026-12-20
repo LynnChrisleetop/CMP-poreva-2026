@@ -1,0 +1,18 @@
+{
+  "message.txt": {
+    "sha256": "279277ccdfaa811a4d9917a8f3eed33336e7371d084137c80d05db8f04277f3b",
+    "size": 71
+  },
+  "nested/state.json": {
+    "sha256": "6c88a80a16b7812bd6ac9fb2489e522a4ed1bb2387597ff8efc94a06fcb7ff2c",
+    "size": 68
+  },
+  "optimizer.pt": {
+    "sha256": "3e20554a5cf96560fdafeeb20c4c6feadbc475f40dedf12ecf8b87b1c81cb860",
+    "size": 303
+  },
+  "payload.bin": {
+    "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+    "size": 65536
+  }
+}

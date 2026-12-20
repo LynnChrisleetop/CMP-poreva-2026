@@ -1,0 +1,49 @@
+{
+  "model": "poreva-artifact-transport-probe:2",
+  "checks": [
+    {
+      "path": "COMPLETE",
+      "bytes": 9,
+      "sha256": "37a40f08d8548dba289b9b0bb35bcf63b359f6d37ee86044ebc6b6da080b9ec1",
+      "matches_original": true,
+      "matches_checkpoint_download": true
+    },
+    {
+      "path": "checksums.json",
+      "bytes": 498,
+      "sha256": "630f5da5a214ae39373e22b1f645166991110782e6e07796e901c803d8da5fae",
+      "matches_original": true,
+      "matches_checkpoint_download": true
+    },
+    {
+      "path": "message.txt",
+      "bytes": 71,
+      "sha256": "279277ccdfaa811a4d9917a8f3eed33336e7371d084137c80d05db8f04277f3b",
+      "matches_original": true,
+      "matches_checkpoint_download": true
+    },
+    {
+      "path": "nested/state.json",
+      "bytes": 68,
+      "sha256": "6c88a80a16b7812bd6ac9fb2489e522a4ed1bb2387597ff8efc94a06fcb7ff2c",
+      "matches_original": true,
+      "matches_checkpoint_download": true
+    },
+    {
+      "path": "optimizer.pt",
+      "bytes": 303,
+      "sha256": "3e20554a5cf96560fdafeeb20c4c6feadbc475f40dedf12ecf8b87b1c81cb860",
+      "matches_original": true,
+      "matches_checkpoint_download": true
+    },
+    {
+      "path": "payload.bin",
+      "bytes": 65536,
+      "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+      "matches_original": true,
+      "matches_checkpoint_download": true
+    }
+  ],
+  "all_passed": true,
+  "checked_at_utc": "2026-11-15T12:53:58.595368+00:00"
+}

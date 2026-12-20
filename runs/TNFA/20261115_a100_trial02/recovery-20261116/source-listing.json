@@ -1,0 +1,402 @@
+{
+  "prefix": "output/training/2122004547021836288/checkpoint-9000/",
+  "entries": [
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/COMPLETE",
+      "size": 9,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:36:38Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/cpu_runtime_preflight.json",
+      "size": 5301,
+      "is_dir": false,
+      "mod_time": "2026-11-15T16:38:02Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/design.log",
+      "size": 71666,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:36:37Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn1.fasta",
+      "size": 103,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:16:07Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn10.fasta",
+      "size": 104,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:18:25Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn11.fasta",
+      "size": 104,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:18:38Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn12.fasta",
+      "size": 104,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:18:52Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn13.fasta",
+      "size": 104,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:19:05Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn14.fasta",
+      "size": 104,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:19:18Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn15.fasta",
+      "size": 104,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:19:31Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn16.fasta",
+      "size": 104,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:19:45Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn17.fasta",
+      "size": 104,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:19:58Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn18.fasta",
+      "size": 104,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:20:11Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn19.fasta",
+      "size": 104,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:20:25Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn2.fasta",
+      "size": 103,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:16:37Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn20.fasta",
+      "size": 104,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:20:38Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn3.fasta",
+      "size": 103,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:16:51Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn4.fasta",
+      "size": 103,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:17:05Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn5.fasta",
+      "size": 103,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:17:18Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn6.fasta",
+      "size": 103,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:17:32Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn7.fasta",
+      "size": 103,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:17:45Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn8.fasta",
+      "size": 103,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:17:58Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn9.fasta",
+      "size": 103,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:18:12Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn1.fasta",
+      "size": 112,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:31:00Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn10.fasta",
+      "size": 113,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:33:41Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn11.fasta",
+      "size": 113,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:33:57Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn12.fasta",
+      "size": 113,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:34:13Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn13.fasta",
+      "size": 113,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:34:29Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn14.fasta",
+      "size": 113,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:34:44Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn15.fasta",
+      "size": 113,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:34:59Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn16.fasta",
+      "size": 113,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:35:15Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn17.fasta",
+      "size": 113,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:35:30Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn18.fasta",
+      "size": 113,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:35:45Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn19.fasta",
+      "size": 113,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:36:01Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn2.fasta",
+      "size": 112,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:31:37Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn20.fasta",
+      "size": 113,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:36:17Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn3.fasta",
+      "size": 112,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:31:52Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn4.fasta",
+      "size": 112,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:32:08Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn5.fasta",
+      "size": 112,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:32:24Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn6.fasta",
+      "size": 112,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:32:39Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn7.fasta",
+      "size": 112,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:32:55Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn8.fasta",
+      "size": 112,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:33:10Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn9.fasta",
+      "size": 112,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:33:26Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/Trajectory",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/Trajectory/LowConfidence",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/Trajectory/LowConfidence/tnfa_smoke_l71_s34301.pdb",
+      "size": 336985,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:39:40Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/Trajectory/LowConfidence/tnfa_smoke_l86_s870231.pdb",
+      "size": 346786,
+      "is_dir": false,
+      "mod_time": "2026-11-15T17:17:32Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/Trajectory/LowConfidence/tnfa_smoke_l90_s474202.pdb",
+      "size": 351484,
+      "is_dir": false,
+      "mod_time": "2026-11-15T16:58:04Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/Trajectory/Relaxed",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/Trajectory/Relaxed/tnfa_smoke_l72_s823354.pdb",
+      "size": 679752,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:15:39Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/Trajectory/Relaxed/tnfa_smoke_l82_s52133.pdb",
+      "size": 690120,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:30:33Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/Trajectory/tnfa_smoke_l72_s823354.pdb",
+      "size": 339334,
+      "is_dir": false,
+      "mod_time": "2026-11-15T18:13:15Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/Trajectory/tnfa_smoke_l82_s52133.pdb",
+      "size": 345085,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:27:57Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/failure_csv.csv",
+      "size": 1118,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:36:32Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/final_design_stats.csv",
+      "size": 3890,
+      "is_dir": false,
+      "mod_time": "2026-11-15T16:38:07Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/mpnn_design_stats.csv",
+      "size": 3885,
+      "is_dir": false,
+      "mod_time": "2026-11-15T16:38:07Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/designs/trajectory_stats.csv",
+      "size": 1840,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:30:43Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/gpu_samples.csv",
+      "size": 172458,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:36:37Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/process_status.json",
+      "size": 40,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:36:37Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/run_metadata.json",
+      "size": 476,
+      "is_dir": false,
+      "mod_time": "2026-11-15T16:37:49Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/runner.log",
+      "size": 71817,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:36:37Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/settings.json",
+      "size": 287,
+      "is_dir": false,
+      "mod_time": "2026-11-15T16:38:04Z"
+    },
+    {
+      "path": "output/training/2122004547021836288/checkpoint-9000/trial-artifacts/trial_summary.json",
+      "size": 215,
+      "is_dir": false,
+      "mod_time": "2026-11-15T19:36:37Z"
+    }
+  ],
+  "truncated": false,
+  "observed_at": "2026-11-16T01:27:35Z"
+}

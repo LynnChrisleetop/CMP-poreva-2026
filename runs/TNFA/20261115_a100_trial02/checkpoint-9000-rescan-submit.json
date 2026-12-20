@@ -1,0 +1,5 @@
+{
+  "message": "checkpoint rescan queued; check the training details and checkpoint list for progress",
+  "status": "rescan_requested",
+  "queued": true
+}

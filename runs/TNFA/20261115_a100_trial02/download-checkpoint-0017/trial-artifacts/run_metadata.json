@@ -1,0 +1,10 @@
+{
+  "start_utc": "2026-11-15T16:37:49.727760+00:00",
+  "gpu_count": 1,
+  "design_timeout_seconds": 21600,
+  "sample_interval_seconds": 5,
+  "checkpoint_interval_seconds": 600,
+  "target_sha256": "ef705d1c8a0dc7b775e60e1c869f5f3bc20e24a956c49e21a57bd600ca356b82",
+  "image_ref": "registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12",
+  "intent": "one TNF-alpha design, same filters as the 2026-11-15 trial, 6 hour wall clock, no batch"
+}

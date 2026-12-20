@@ -1,0 +1,23 @@
+{
+  "id": "2122004547021836288",
+  "status": "failed",
+  "checkpoint_discovery": {
+    "mode": "custom",
+    "prefix": "checkpoint-",
+    "completion": {
+      "type": "marker",
+      "path": "COMPLETE"
+    }
+  },
+  "checkpoint_retention": {
+    "keep_last": 10
+  },
+  "checkpoint_rescan_message": "checkpoint scan failed; contact platform support if the problem persists",
+  "output_lifecycle": {
+    "state": "retained",
+    "state_reason": "retention_pending",
+    "cleanup_phase": "idle",
+    "evict_after": "2026-11-22T19:37:22.821Z",
+    "emergency_evict_after": "2026-11-16T19:37:22.821Z"
+  }
+}

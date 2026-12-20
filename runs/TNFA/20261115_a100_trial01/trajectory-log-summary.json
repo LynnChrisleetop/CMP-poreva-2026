@@ -1,0 +1,36 @@
+[
+  {
+    "trajectory": "tnfa_smoke_l84_s481602",
+    "logged_steps": 50,
+    "last_step": 50,
+    "lowest_loss_log_record": {
+      "step": 48,
+      "loss": 7.15,
+      "plddt": 0.42,
+      "ptm": 0.81,
+      "iptm": 0.17
+    },
+    "low_confidence_rejected": true,
+    "severe_clashes": true,
+    "initial_stage_passed": false,
+    "completed_trajectory": true,
+    "score_scope": "optimization log, not final validated design metrics"
+  },
+  {
+    "trajectory": "tnfa_smoke_l88_s688179",
+    "logged_steps": 105,
+    "last_step": 105,
+    "lowest_loss_log_record": {
+      "step": 97,
+      "loss": 4.62,
+      "plddt": 0.91,
+      "ptm": 0.91,
+      "iptm": 0.87
+    },
+    "low_confidence_rejected": false,
+    "severe_clashes": false,
+    "initial_stage_passed": true,
+    "completed_trajectory": false,
+    "score_scope": "optimization log, not final validated design metrics"
+  }
+]

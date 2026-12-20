@@ -1,0 +1,54 @@
+{
+  "checked_at_utc": "2026-11-16T01:16:28Z",
+  "job_status": "failed",
+  "rescan_pending": false,
+  "rescan_message": "checkpoint scan failed; contact platform support if the problem persists",
+  "discovery": {
+    "mode": "custom",
+    "prefix": "checkpoint-",
+    "completion": {
+      "type": "marker",
+      "path": "COMPLETE"
+    }
+  },
+  "retention": {
+    "keep_last": 10
+  },
+  "output_lifecycle": {
+    "state": "retained",
+    "state_reason": "retention_pending",
+    "cleanup_phase": "idle",
+    "evict_after": "2026-11-22T19:37:22.821Z",
+    "emergency_evict_after": "2026-11-16T19:37:22.821Z"
+  },
+  "checkpoint_list_total": 17,
+  "checkpoint_list_limit": 20,
+  "checkpoint_list_page_count": 17,
+  "checkpoint_9000_in_list": false,
+  "ready_names": [
+    "checkpoint-0017",
+    "checkpoint-0016",
+    "checkpoint-0015",
+    "checkpoint-0014",
+    "checkpoint-0013",
+    "checkpoint-0012",
+    "checkpoint-0011",
+    "checkpoint-0010",
+    "checkpoint-0009",
+    "checkpoint-0008"
+  ],
+  "source_truncated": false,
+  "source_file_count": 60,
+  "source_bytes": 3426870,
+  "source_complete": true,
+  "required_final_files_present": {
+    "COMPLETE": true,
+    "trial-artifacts/trial_summary.json": true,
+    "trial-artifacts/process_status.json": true,
+    "trial-artifacts/designs/Trajectory/Relaxed/tnfa_smoke_l82_s52133.pdb": true,
+    "trial-artifacts/designs/final_design_stats.csv": true
+  },
+  "download_performed": false,
+  "sha256_compared_to_source": false,
+  "reason": "output ls provides size and path only; no source SHA-256 exists to compare"
+}

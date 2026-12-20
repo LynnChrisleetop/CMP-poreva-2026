@@ -1,0 +1,311 @@
+{
+  "observed_at": "2026-11-16T01:12:28Z",
+  "prefix": "output/training/2122004547021836288/checkpoint-9000/",
+  "truncated": false,
+  "file_count": 60,
+  "total_bytes": 3426870,
+  "complete_present": true,
+  "files": [
+    {
+      "path": "COMPLETE",
+      "bytes": 9,
+      "mod_time": "2026-11-15T19:36:38Z"
+    },
+    {
+      "path": "trial-artifacts/cpu_runtime_preflight.json",
+      "bytes": 5301,
+      "mod_time": "2026-11-15T16:38:02Z"
+    },
+    {
+      "path": "trial-artifacts/design.log",
+      "bytes": 71666,
+      "mod_time": "2026-11-15T19:36:37Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn1.fasta",
+      "bytes": 103,
+      "mod_time": "2026-11-15T18:16:07Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn10.fasta",
+      "bytes": 104,
+      "mod_time": "2026-11-15T18:18:25Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn11.fasta",
+      "bytes": 104,
+      "mod_time": "2026-11-15T18:18:38Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn12.fasta",
+      "bytes": 104,
+      "mod_time": "2026-11-15T18:18:52Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn13.fasta",
+      "bytes": 104,
+      "mod_time": "2026-11-15T18:19:05Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn14.fasta",
+      "bytes": 104,
+      "mod_time": "2026-11-15T18:19:18Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn15.fasta",
+      "bytes": 104,
+      "mod_time": "2026-11-15T18:19:31Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn16.fasta",
+      "bytes": 104,
+      "mod_time": "2026-11-15T18:19:45Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn17.fasta",
+      "bytes": 104,
+      "mod_time": "2026-11-15T18:19:58Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn18.fasta",
+      "bytes": 104,
+      "mod_time": "2026-11-15T18:20:11Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn19.fasta",
+      "bytes": 104,
+      "mod_time": "2026-11-15T18:20:25Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn2.fasta",
+      "bytes": 103,
+      "mod_time": "2026-11-15T18:16:37Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn20.fasta",
+      "bytes": 104,
+      "mod_time": "2026-11-15T18:20:38Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn3.fasta",
+      "bytes": 103,
+      "mod_time": "2026-11-15T18:16:51Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn4.fasta",
+      "bytes": 103,
+      "mod_time": "2026-11-15T18:17:05Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn5.fasta",
+      "bytes": 103,
+      "mod_time": "2026-11-15T18:17:18Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn6.fasta",
+      "bytes": 103,
+      "mod_time": "2026-11-15T18:17:32Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn7.fasta",
+      "bytes": 103,
+      "mod_time": "2026-11-15T18:17:45Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn8.fasta",
+      "bytes": 103,
+      "mod_time": "2026-11-15T18:17:58Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l72_s823354_mpnn9.fasta",
+      "bytes": 103,
+      "mod_time": "2026-11-15T18:18:12Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn1.fasta",
+      "bytes": 112,
+      "mod_time": "2026-11-15T19:31:00Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn10.fasta",
+      "bytes": 113,
+      "mod_time": "2026-11-15T19:33:41Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn11.fasta",
+      "bytes": 113,
+      "mod_time": "2026-11-15T19:33:57Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn12.fasta",
+      "bytes": 113,
+      "mod_time": "2026-11-15T19:34:13Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn13.fasta",
+      "bytes": 113,
+      "mod_time": "2026-11-15T19:34:29Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn14.fasta",
+      "bytes": 113,
+      "mod_time": "2026-11-15T19:34:44Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn15.fasta",
+      "bytes": 113,
+      "mod_time": "2026-11-15T19:34:59Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn16.fasta",
+      "bytes": 113,
+      "mod_time": "2026-11-15T19:35:15Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn17.fasta",
+      "bytes": 113,
+      "mod_time": "2026-11-15T19:35:30Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn18.fasta",
+      "bytes": 113,
+      "mod_time": "2026-11-15T19:35:45Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn19.fasta",
+      "bytes": 113,
+      "mod_time": "2026-11-15T19:36:01Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn2.fasta",
+      "bytes": 112,
+      "mod_time": "2026-11-15T19:31:37Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn20.fasta",
+      "bytes": 113,
+      "mod_time": "2026-11-15T19:36:17Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn3.fasta",
+      "bytes": 112,
+      "mod_time": "2026-11-15T19:31:52Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn4.fasta",
+      "bytes": 112,
+      "mod_time": "2026-11-15T19:32:08Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn5.fasta",
+      "bytes": 112,
+      "mod_time": "2026-11-15T19:32:24Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn6.fasta",
+      "bytes": 112,
+      "mod_time": "2026-11-15T19:32:39Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn7.fasta",
+      "bytes": 112,
+      "mod_time": "2026-11-15T19:32:55Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn8.fasta",
+      "bytes": 112,
+      "mod_time": "2026-11-15T19:33:10Z"
+    },
+    {
+      "path": "trial-artifacts/designs/MPNN/Sequences/tnfa_smoke_l82_s52133_mpnn9.fasta",
+      "bytes": 112,
+      "mod_time": "2026-11-15T19:33:26Z"
+    },
+    {
+      "path": "trial-artifacts/designs/Trajectory/LowConfidence/tnfa_smoke_l71_s34301.pdb",
+      "bytes": 336985,
+      "mod_time": "2026-11-15T18:39:40Z"
+    },
+    {
+      "path": "trial-artifacts/designs/Trajectory/LowConfidence/tnfa_smoke_l86_s870231.pdb",
+      "bytes": 346786,
+      "mod_time": "2026-11-15T17:17:32Z"
+    },
+    {
+      "path": "trial-artifacts/designs/Trajectory/LowConfidence/tnfa_smoke_l90_s474202.pdb",
+      "bytes": 351484,
+      "mod_time": "2026-11-15T16:58:04Z"
+    },
+    {
+      "path": "trial-artifacts/designs/Trajectory/Relaxed/tnfa_smoke_l72_s823354.pdb",
+      "bytes": 679752,
+      "mod_time": "2026-11-15T18:15:39Z"
+    },
+    {
+      "path": "trial-artifacts/designs/Trajectory/Relaxed/tnfa_smoke_l82_s52133.pdb",
+      "bytes": 690120,
+      "mod_time": "2026-11-15T19:30:33Z"
+    },
+    {
+      "path": "trial-artifacts/designs/Trajectory/tnfa_smoke_l72_s823354.pdb",
+      "bytes": 339334,
+      "mod_time": "2026-11-15T18:13:15Z"
+    },
+    {
+      "path": "trial-artifacts/designs/Trajectory/tnfa_smoke_l82_s52133.pdb",
+      "bytes": 345085,
+      "mod_time": "2026-11-15T19:27:57Z"
+    },
+    {
+      "path": "trial-artifacts/designs/failure_csv.csv",
+      "bytes": 1118,
+      "mod_time": "2026-11-15T19:36:32Z"
+    },
+    {
+      "path": "trial-artifacts/designs/final_design_stats.csv",
+      "bytes": 3890,
+      "mod_time": "2026-11-15T16:38:07Z"
+    },
+    {
+      "path": "trial-artifacts/designs/mpnn_design_stats.csv",
+      "bytes": 3885,
+      "mod_time": "2026-11-15T16:38:07Z"
+    },
+    {
+      "path": "trial-artifacts/designs/trajectory_stats.csv",
+      "bytes": 1840,
+      "mod_time": "2026-11-15T19:30:43Z"
+    },
+    {
+      "path": "trial-artifacts/gpu_samples.csv",
+      "bytes": 172458,
+      "mod_time": "2026-11-15T19:36:37Z"
+    },
+    {
+      "path": "trial-artifacts/process_status.json",
+      "bytes": 40,
+      "mod_time": "2026-11-15T19:36:37Z"
+    },
+    {
+      "path": "trial-artifacts/run_metadata.json",
+      "bytes": 476,
+      "mod_time": "2026-11-15T16:37:49Z"
+    },
+    {
+      "path": "trial-artifacts/runner.log",
+      "bytes": 71817,
+      "mod_time": "2026-11-15T19:36:37Z"
+    },
+    {
+      "path": "trial-artifacts/settings.json",
+      "bytes": 287,
+      "mod_time": "2026-11-15T16:38:04Z"
+    },
+    {
+      "path": "trial-artifacts/trial_summary.json",
+      "bytes": 215,
+      "mod_time": "2026-11-15T19:36:37Z"
+    }
+  ],
+  "note": "Sizes come from trisol train output ls. This listing has no SHA-256."
+}

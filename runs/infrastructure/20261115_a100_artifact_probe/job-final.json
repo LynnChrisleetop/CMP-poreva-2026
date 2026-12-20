@@ -1,0 +1,122 @@
+{
+  "id": "2121945849859674112",
+  "team_id": "2071430733234184192",
+  "team_name": "pygmalion",
+  "created_by": "2109842499718623232",
+  "created_by_name": "\u90b1\u7433\u96ef",
+  "updated_by": "2109842499718623232",
+  "updated_by_name": "\u90b1\u7433\u96ef",
+  "created_at": "2026-11-15T12:38:09.421Z",
+  "updated_at": "2026-11-15T20:51:58Z",
+  "name": "poreva-artifact-a100-probe-20261115",
+  "description": "Single A100 artifact I/O test only; deterministic files and SHA256; checkpoint plus output model download validation; no protein design.",
+  "status": "succeeded",
+  "visibility": "team",
+  "shared_team_ids": [],
+  "framework": "custom",
+  "mode": "full",
+  "run_attempt": 0,
+  "cluster_id": "2071581637107265536",
+  "cluster_name": "w1",
+  "base_model_id": "2120077985498271744",
+  "base_model_name": "poreva-open-2026-placeholder",
+  "base_model_version_code": 1,
+  "base_model_mount_path": "/trisol/input/model",
+  "base_model_mount_paths": [
+    "/trisol/input/model",
+    "/base_model"
+  ],
+  "datasets": [
+    {
+      "provider": "wenyon",
+      "dataset_id": "",
+      "version_code": 0,
+      "wenyon_id": "poreva-open-2026-tnfa-target",
+      "dataset_name": "poreva-open-2026-tnfa-target",
+      "display_name": "Poreva Open 2026 TNFA human trimer",
+      "wenyon_url": "https://wenyon.dp.tech/app/console/datasets/poreva-open-2026-tnfa-target",
+      "mount_path": "/trisol/input/datasets/ds-0"
+    }
+  ],
+  "output_model_id": "2121935994209964032",
+  "output_model_name": "poreva-artifact-transport-probe",
+  "output_model_version_code": 1,
+  "hyperparams_hash": "9b5bb3de8142d9bd43124b9c11b504dfaeada32b85ee947bd34317ada0cf6d04",
+  "stage": "terminal",
+  "substage": "",
+  "reason": "",
+  "next": "none",
+  "runtime_observed_at": "2026-11-15T20:51:58Z",
+  "runtime_stale": false,
+  "gpu_model": "NVIDIA A100-SXM4-80GB",
+  "configured_image": "registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12",
+  "custom_config": {
+    "image_ref": "registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12",
+    "command": [
+      "/usr/bin/python3",
+      "-u",
+      "-c",
+      "import base64,zlib;exec(compile(zlib.decompress(base64.b64decode('eJyVVVtz4jYUfudXaPSyclcISKdpxxk/bBPSMt0GJiW9DMswwj4GFVvSSjKBzfDf99gmbLPJttsXwNblu5zvHFRpjQvEyrAu1JKTv73RnKylbx99tbTOpOA9J0GVwInxHWdMSI4nxAS/mfEC9FY5o8UKAqOT2/GPw8X4bjq5my6uRreUE9oLTnlT9EwVbBVoFDX3iHKTKcesdKCDT6auAg475cPCbJqnqJOrXagcJA8dQtM1pBtrlA7dfr8/6JXITK5AhF2gMaFvXFC5TAMJTmrfKnNmCTG5m153f+BEgw+QNXJR0VJp6fZE6oz4IAOQXBXgxTtNUU5qMmARfwG0vaTXHBG1YQjN6m+RVaX17IF6PFJKGg84xV0roDENeKhrdLGn9TuwNP6e060sKvA0ng34Gf92fuAeKS82sG+diF5T5BL9Kxkr94WRmUAtSGO5RxyG4lfAzr47j6Jv8POlY8ZiOdUHcMLWzi3pdPjblFyP/pze3Q7J+ObtX6RLtAlEEg9OyQL3ZuR0Cmm9foZV49Q17fqqLNHYR2+Wrx6orZw1vjZCPq/R0ZalMoVZqVQWi9SUGBIZVH1BLgsPh3f6VefQUXnD6uXAHekvavo0ijtE6dwknzIsGhcWbQLZjOINmZJdXypE73bfV+D23ZWtEi0x6iWUBkUEE2TRrOfGlTIkqd9ybdYgM3D4o9IqeDrnAXbhmFhSKMxIMtsRPEJ2SKNhIrwtVGjWWERQyU54bArLonmHSI8+B1KAZs2OKEkGTTLpm0G/T+s7mvez/hybabizkNZJhh1aWezRQiDNxg4mHqvM6E+Tu8Xvw9vR9Wh4RXmL36LxvKj8+rG7kKGDgmcyyBrk2G1CBSiRJppok7qoPdx0YUXbqF/RteRehTWxwlhURO+XNEKJJI9zce/wblbjRRe5aLiw6AIrmvu9Thm+wi7UhuGEaOrlk4dNax2jPcoH0Wwwj7HHMIc0rv3aRthSa4kZpPFxcon2GZfEGnaZWmH3sejQ1GPDty8IreuBMAHj6Wvq7FnL0OjQOXrxbK0lWpW+zXznqfhH7acZwdr9PP+s4bFMGTqanNXOtD41E+C/fPoSrcvxr5O3w+nwS4ROIHW/FRDgq8DafF3+PLz8ZTIe3UwXJxj+jyl4lPjZRHuSvf/XzEfcP6QKSq/IeR8nU2p05puqFmoL5JN+kimfmi029AVikAy8Wmlyb9ymmZb0CY/mr034AsCy8/5JYcvjanwzfLr9I+IvbqE=')),'artifact_probe.py','exec'))"
+    ]
+  },
+  "resources": {
+    "gpu_count": 1,
+    "nodes": 1,
+    "world_size": 1,
+    "cpu": "11",
+    "memory": "188Gi",
+    "shm": "94Gi",
+    "ephemeral_storage": "50Gi"
+  },
+  "checkpoint_discovery": {
+    "mode": "custom",
+    "prefix": "checkpoint-",
+    "completion": {
+      "type": "marker",
+      "path": "COMPLETE"
+    }
+  },
+  "checkpoint_retention": {
+    "keep_last": 10
+  },
+  "checkpoint_rescan_pending": false,
+  "backoff_limit": 0,
+  "output_lifecycle": {
+    "state": "retained",
+    "state_reason": "durability_unresolved",
+    "cleanup_phase": "idle",
+    "evict_after": "2026-11-16T12:51:58.94Z",
+    "emergency_evict_after": "2026-11-15T13:51:58.94Z"
+  },
+  "telemetry_available": true,
+  "total_cost_minor": null,
+  "cost_missing_reason": "cost_pending",
+  "settle_type": "monthly",
+  "cost_as_of": null,
+  "currency": "CNY",
+  "cost_detail": [
+    {
+      "order_item_id": "75206265",
+      "run_attempt": 0,
+      "activation_seq": 1,
+      "action_kind": "training_create",
+      "quote_status": "quoted",
+      "quote": {
+        "sku_name": "1 * NVIDIA A100-SXM4-80GB",
+        "unit_price_minor": 1500,
+        "currency": "CNY",
+        "price_unit_seconds": 3600,
+        "quoted_at": "2026-11-15T12:38:09.205Z"
+      },
+      "cost_status": "partial",
+      "cost_settlement_source": null,
+      "total_cost_minor": null,
+      "cost_missing_reason": "cost_pending",
+      "settle_type": "monthly",
+      "cost_as_of": null,
+      "currency": "CNY",
+      "billed_from": "2026-11-15T12:38:50.45Z",
+      "billed_until": "2026-11-15T12:50:47.063Z"
+    }
+  ]
+}

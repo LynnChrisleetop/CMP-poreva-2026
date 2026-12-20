@@ -1,0 +1,514 @@
+Available GPUs:
+NVIDIA A100-SXM4-80GB1: gpu
+┌───────────────────────────────────────────────────────────────────────────────┐
+│                                  PyRosetta-4                                  │
+│               Created in JHU by Sergey Lyskov and PyRosetta Team              │
+│               (C) Copyright Rosetta Commons Member Institutions               │
+│                                                                               │
+│ NOTE: USE OF PyRosetta FOR COMMERCIAL PURPOSES REQUIRES PURCHASE OF A LICENSE │
+│          See LICENSE.PyRosetta.md or email license@uw.edu for details         │
+└───────────────────────────────────────────────────────────────────────────────┘
+PyRosetta-4 2026 [Rosetta PyRosetta4.Release.python310.ubuntu.cxx11thread.serialization 2026.29+releasequarterly.80a0635615099e1b918474a63acba7b1de6fd107 2026-07-14T16:24:11] retrieved from: http://www.pyrosetta.org
+Running binder design for target settings
+Design settings used: TNFA_bindcraft_smoke_advanced
+Filtering designs based on TNFA_bindcraft_smoke_filters
+Starting trajectory: tnfa_smoke_l90_s474202
+Stage 1: Test Logits
+1 models [3] recycles 1 hard 0 soft 0.02 temp 1 loss 14.91 helix 2.01 pae 0.92 i_pae 0.95 con 4.75 i_con 4.85 plddt 0.22 ptm 0.79 i_ptm 0.12 rg 17.75
+2 models [1] recycles 1 hard 0 soft 0.04 temp 1 loss 10.57 helix 1.27 pae 0.86 i_pae 0.90 con 4.50 i_con 5.00 plddt 0.27 ptm 0.80 i_ptm 0.15 rg 3.02
+3 models [4] recycles 1 hard 0 soft 0.05 temp 1 loss 10.65 helix 0.88 pae 0.86 i_pae 0.90 con 4.20 i_con 5.03 plddt 0.30 ptm 0.80 i_ptm 0.14 rg 3.78
+4 models [3] recycles 1 hard 0 soft 0.07 temp 1 loss 11.08 helix 1.41 pae 0.86 i_pae 0.89 con 4.38 i_con 4.78 plddt 0.26 ptm 0.80 i_ptm 0.18 rg 5.96
+5 models [4] recycles 1 hard 0 soft 0.09 temp 1 loss 10.04 helix 0.75 pae 0.85 i_pae 0.90 con 4.22 i_con 4.98 plddt 0.31 ptm 0.80 i_ptm 0.15 rg 1.72
+6 models [4] recycles 1 hard 0 soft 0.11 temp 1 loss 10.52 helix 0.90 pae 0.86 i_pae 0.90 con 4.30 i_con 5.00 plddt 0.28 ptm 0.80 i_ptm 0.14 rg 3.12
+7 models [4] recycles 1 hard 0 soft 0.13 temp 1 loss 9.71 helix 0.80 pae 0.88 i_pae 0.92 con 4.17 i_con 5.08 plddt 0.29 ptm 0.79 i_ptm 0.12 rg 0.49
+8 models [2] recycles 1 hard 0 soft 0.14 temp 1 loss 10.11 helix 0.95 pae 0.86 i_pae 0.90 con 4.18 i_con 4.98 plddt 0.29 ptm 0.80 i_ptm 0.14 rg 2.30
+9 models [3] recycles 1 hard 0 soft 0.16 temp 1 loss 9.41 helix 1.00 pae 0.85 i_pae 0.88 con 4.06 i_con 4.94 plddt 0.29 ptm 0.80 i_ptm 0.18 rg 0.57
+10 models [3] recycles 1 hard 0 soft 0.18 temp 1 loss 9.94 helix 0.85 pae 0.84 i_pae 0.88 con 4.02 i_con 4.99 plddt 0.32 ptm 0.80 i_ptm 0.17 rg 2.17
+11 models [3] recycles 1 hard 0 soft 0.20 temp 1 loss 9.40 helix 0.93 pae 0.84 i_pae 0.88 con 4.00 i_con 4.93 plddt 0.31 ptm 0.80 i_ptm 0.17 rg 0.68
+12 models [3] recycles 1 hard 0 soft 0.22 temp 1 loss 9.16 helix 0.97 pae 0.85 i_pae 0.89 con 3.98 i_con 5.05 plddt 0.31 ptm 0.80 i_ptm 0.17 rg -0.40
+13 models [4] recycles 1 hard 0 soft 0.23 temp 1 loss 9.13 helix 0.97 pae 0.86 i_pae 0.90 con 4.03 i_con 4.98 plddt 0.29 ptm 0.80 i_ptm 0.15 rg -0.46
+14 models [3] recycles 1 hard 0 soft 0.25 temp 1 loss 8.97 helix 0.99 pae 0.84 i_pae 0.88 con 3.97 i_con 4.97 plddt 0.31 ptm 0.80 i_ptm 0.18 rg -0.69
+15 models [0] recycles 1 hard 0 soft 0.27 temp 1 loss 9.78 helix 0.95 pae 0.88 i_pae 0.93 con 3.95 i_con 5.36 plddt 0.29 ptm 0.79 i_ptm 0.12 rg 0.66
+16 models [4] recycles 1 hard 0 soft 0.29 temp 1 loss 9.22 helix 1.12 pae 0.87 i_pae 0.91 con 4.08 i_con 5.01 plddt 0.26 ptm 0.79 i_ptm 0.15 rg -0.30
+17 models [2] recycles 1 hard 0 soft 0.31 temp 1 loss 9.10 helix 0.97 pae 0.87 i_pae 0.91 con 3.95 i_con 5.15 plddt 0.30 ptm 0.80 i_ptm 0.15 rg -0.87
+18 models [2] recycles 1 hard 0 soft 0.32 temp 1 loss 9.02 helix 0.99 pae 0.85 i_pae 0.90 con 4.01 i_con 4.99 plddt 0.30 ptm 0.80 i_ptm 0.16 rg -0.74
+19 models [2] recycles 1 hard 0 soft 0.34 temp 1 loss 9.00 helix 0.94 pae 0.85 i_pae 0.90 con 3.87 i_con 5.14 plddt 0.31 ptm 0.80 i_ptm 0.15 rg -0.89
+20 models [1] recycles 1 hard 0 soft 0.36 temp 1 loss 8.86 helix 1.04 pae 0.83 i_pae 0.89 con 3.88 i_con 5.01 plddt 0.31 ptm 0.80 i_ptm 0.18 rg -0.83
+21 models [3] recycles 1 hard 0 soft 0.38 temp 1 loss 8.90 helix 0.97 pae 0.82 i_pae 0.88 con 3.79 i_con 5.00 plddt 0.33 ptm 0.80 i_ptm 0.19 rg -0.43
+22 models [0] recycles 1 hard 0 soft 0.40 temp 1 loss 9.16 helix 0.95 pae 0.85 i_pae 0.92 con 3.69 i_con 5.43 plddt 0.36 ptm 0.79 i_ptm 0.14 rg -0.70
+23 models [2] recycles 1 hard 0 soft 0.41 temp 1 loss 8.95 helix 0.93 pae 0.85 i_pae 0.91 con 3.60 i_con 5.29 plddt 0.37 ptm 0.80 i_ptm 0.15 rg -0.67
+24 models [3] recycles 1 hard 0 soft 0.43 temp 1 loss 8.69 helix 1.09 pae 0.82 i_pae 0.88 con 3.74 i_con 4.99 plddt 0.33 ptm 0.80 i_ptm 0.18 rg -0.79
+25 models [2] recycles 1 hard 0 soft 0.45 temp 1 loss 9.03 helix 1.37 pae 0.87 i_pae 0.90 con 4.09 i_con 4.94 plddt 0.27 ptm 0.80 i_ptm 0.15 rg -0.45
+26 models [3] recycles 1 hard 0 soft 0.47 temp 1 loss 8.84 helix 1.26 pae 0.84 i_pae 0.88 con 3.91 i_con 4.92 plddt 0.31 ptm 0.80 i_ptm 0.18 rg -0.49
+27 models [0] recycles 1 hard 0 soft 0.49 temp 1 loss 9.05 helix 1.04 pae 0.84 i_pae 0.91 con 3.62 i_con 5.23 plddt 0.35 ptm 0.79 i_ptm 0.13 rg -0.04
+28 models [1] recycles 1 hard 0 soft 0.50 temp 1 loss 8.48 helix 1.20 pae 0.80 i_pae 0.86 con 3.60 i_con 4.86 plddt 0.37 ptm 0.80 i_ptm 0.20 rg -0.40
+29 models [4] recycles 1 hard 0 soft 0.52 temp 1 loss 8.76 helix 1.15 pae 0.84 i_pae 0.90 con 3.54 i_con 5.16 plddt 0.38 ptm 0.79 i_ptm 0.14 rg -0.41
+30 models [4] recycles 1 hard 0 soft 0.54 temp 1 loss 8.74 helix 1.10 pae 0.85 i_pae 0.91 con 3.54 i_con 5.18 plddt 0.37 ptm 0.79 i_ptm 0.13 rg -0.64
+31 models [2] recycles 1 hard 0 soft 0.56 temp 1 loss 8.45 helix 1.11 pae 0.82 i_pae 0.88 con 3.50 i_con 5.00 plddt 0.39 ptm 0.80 i_ptm 0.17 rg -0.81
+32 models [1] recycles 1 hard 0 soft 0.58 temp 1 loss 8.13 helix 1.16 pae 0.79 i_pae 0.86 con 3.15 i_con 4.99 plddt 0.45 ptm 0.80 i_ptm 0.18 rg -0.53
+33 models [0] recycles 1 hard 0 soft 0.59 temp 1 loss 8.45 helix 1.21 pae 0.81 i_pae 0.89 con 3.14 i_con 5.25 plddt 0.45 ptm 0.79 i_ptm 0.14 rg -0.29
+34 models [1] recycles 1 hard 0 soft 0.61 temp 1 loss 8.37 helix 1.02 pae 0.81 i_pae 0.89 con 3.11 i_con 5.16 plddt 0.46 ptm 0.79 i_ptm 0.14 rg -0.35
+35 models [2] recycles 1 hard 0 soft 0.63 temp 1 loss 7.64 helix 1.19 pae 0.78 i_pae 0.87 con 2.60 i_con 5.06 plddt 0.57 ptm 0.80 i_ptm 0.17 rg -0.51
+36 models [4] recycles 1 hard 0 soft 0.65 temp 1 loss 7.91 helix 1.11 pae 0.79 i_pae 0.88 con 2.79 i_con 5.09 plddt 0.52 ptm 0.79 i_ptm 0.15 rg -0.44
+37 models [4] recycles 1 hard 0 soft 0.67 temp 1 loss 8.14 helix 1.09 pae 0.82 i_pae 0.92 con 2.67 i_con 5.31 plddt 0.53 ptm 0.79 i_ptm 0.12 rg -0.07
+38 models [3] recycles 1 hard 0 soft 0.68 temp 1 loss 7.80 helix 1.20 pae 0.78 i_pae 0.87 con 2.70 i_con 5.05 plddt 0.53 ptm 0.80 i_ptm 0.17 rg -0.23
+39 models [3] recycles 1 hard 0 soft 0.70 temp 1 loss 7.38 helix 1.13 pae 0.75 i_pae 0.84 con 2.52 i_con 4.85 plddt 0.55 ptm 0.80 i_ptm 0.19 rg -0.43
+40 models [0] recycles 1 hard 0 soft 0.72 temp 1 loss 7.90 helix 1.25 pae 0.79 i_pae 0.88 con 2.58 i_con 5.32 plddt 0.55 ptm 0.79 i_ptm 0.14 rg -0.36
+41 models [4] recycles 1 hard 0 soft 0.74 temp 1 loss 7.94 helix 1.14 pae 0.81 i_pae 0.90 con 2.67 i_con 5.18 plddt 0.54 ptm 0.79 i_ptm 0.14 rg -0.20
+42 models [0] recycles 1 hard 0 soft 0.76 temp 1 loss 8.39 helix 1.19 pae 0.81 i_pae 0.90 con 2.54 i_con 5.40 plddt 0.56 ptm 0.79 i_ptm 0.12 rg 1.00
+43 models [3] recycles 1 hard 0 soft 0.77 temp 1 loss 7.47 helix 1.15 pae 0.76 i_pae 0.86 con 2.40 i_con 5.02 plddt 0.60 ptm 0.80 i_ptm 0.17 rg -0.27
+44 models [3] recycles 1 hard 0 soft 0.79 temp 1 loss 7.43 helix 1.12 pae 0.76 i_pae 0.86 con 2.36 i_con 5.02 plddt 0.59 ptm 0.80 i_ptm 0.16 rg -0.29
+45 models [0] recycles 1 hard 0 soft 0.81 temp 1 loss 7.43 helix 1.20 pae 0.75 i_pae 0.85 con 2.37 i_con 5.06 plddt 0.60 ptm 0.80 i_ptm 0.18 rg -0.35
+46 models [2] recycles 1 hard 0 soft 0.83 temp 1 loss 8.41 helix 0.95 pae 0.81 i_pae 0.91 con 2.92 i_con 5.33 plddt 0.52 ptm 0.79 i_ptm 0.12 rg -0.22
+47 models [1] recycles 1 hard 0 soft 0.85 temp 1 loss 7.84 helix 1.04 pae 0.77 i_pae 0.85 con 2.86 i_con 4.92 plddt 0.50 ptm 0.80 i_ptm 0.19 rg -0.38
+48 models [0] recycles 1 hard 0 soft 0.86 temp 1 loss 6.85 helix 1.08 pae 0.68 i_pae 0.76 con 2.49 i_con 4.22 plddt 0.61 ptm 0.81 i_ptm 0.28 rg 0.13
+49 models [2] recycles 1 hard 0 soft 0.88 temp 1 loss 8.08 helix 1.03 pae 0.81 i_pae 0.92 con 2.59 i_con 5.31 plddt 0.57 ptm 0.79 i_ptm 0.12 rg -0.03
+50 models [1] recycles 1 hard 0 soft 0.90 temp 1 loss 8.00 helix 1.01 pae 0.79 i_pae 0.87 con 3.04 i_con 4.95 plddt 0.43 ptm 0.80 i_ptm 0.17 rg -0.65
+Initial trajectory pLDDT too low to continue: 0.61
+Trajectory starting confidence low, skipping analysis and MPNN optimisation
+
+Starting trajectory took: 0 hours, 19 minutes, 58 seconds
+
+Starting trajectory: tnfa_smoke_l86_s870231
+Stage 1: Test Logits
+1 models [4] recycles 1 hard 0 soft 0.02 temp 1 loss 15.07 helix 1.53 pae 0.91 i_pae 0.94 con 4.74 i_con 4.81 plddt 0.21 ptm 0.80 i_ptm 0.12 rg 17.98
+2 models [0] recycles 1 hard 0 soft 0.04 temp 1 loss 12.51 helix 0.95 pae 0.88 i_pae 0.92 con 4.58 i_con 5.03 plddt 0.28 ptm 0.80 i_ptm 0.13 rg 8.74
+3 models [4] recycles 1 hard 0 soft 0.05 temp 1 loss 9.86 helix 0.74 pae 0.86 i_pae 0.91 con 4.02 i_con 4.99 plddt 0.31 ptm 0.80 i_ptm 0.13 rg 1.76
+4 models [1] recycles 1 hard 0 soft 0.07 temp 1 loss 11.13 helix 1.48 pae 0.88 i_pae 0.91 con 4.56 i_con 5.04 plddt 0.27 ptm 0.80 i_ptm 0.14 rg 4.73
+5 models [0] recycles 1 hard 0 soft 0.09 temp 1 loss 9.42 helix 0.90 pae 0.87 i_pae 0.91 con 4.18 i_con 5.11 plddt 0.28 ptm 0.80 i_ptm 0.14 rg -0.53
+6 models [4] recycles 1 hard 0 soft 0.11 temp 1 loss 9.93 helix 0.72 pae 0.87 i_pae 0.92 con 3.93 i_con 5.19 plddt 0.33 ptm 0.80 i_ptm 0.12 rg 1.60
+7 models [0] recycles 1 hard 0 soft 0.13 temp 1 loss 9.71 helix 0.73 pae 0.85 i_pae 0.91 con 3.99 i_con 5.25 plddt 0.34 ptm 0.80 i_ptm 0.13 rg 0.51
+8 models [1] recycles 1 hard 0 soft 0.14 temp 1 loss 9.09 helix 0.65 pae 0.82 i_pae 0.89 con 3.64 i_con 5.17 plddt 0.39 ptm 0.80 i_ptm 0.15 rg -0.14
+9 models [1] recycles 1 hard 0 soft 0.16 temp 1 loss 9.16 helix 0.68 pae 0.83 i_pae 0.89 con 3.76 i_con 5.13 plddt 0.35 ptm 0.80 i_ptm 0.15 rg -0.15
+10 models [2] recycles 1 hard 0 soft 0.18 temp 1 loss 9.26 helix 0.58 pae 0.82 i_pae 0.89 con 3.60 i_con 5.13 plddt 0.43 ptm 0.80 i_ptm 0.15 rg 0.62
+11 models [0] recycles 1 hard 0 soft 0.20 temp 1 loss 9.19 helix 0.65 pae 0.82 i_pae 0.89 con 3.57 i_con 5.22 plddt 0.39 ptm 0.79 i_ptm 0.14 rg 0.26
+12 models [0] recycles 1 hard 0 soft 0.22 temp 1 loss 9.16 helix 0.67 pae 0.82 i_pae 0.89 con 3.53 i_con 5.21 plddt 0.40 ptm 0.80 i_ptm 0.15 rg 0.31
+13 models [4] recycles 1 hard 0 soft 0.23 temp 1 loss 9.39 helix 0.80 pae 0.85 i_pae 0.91 con 3.81 i_con 5.14 plddt 0.33 ptm 0.80 i_ptm 0.14 rg 0.48
+14 models [0] recycles 1 hard 0 soft 0.25 temp 1 loss 9.62 helix 0.75 pae 0.84 i_pae 0.91 con 3.68 i_con 5.36 plddt 0.36 ptm 0.80 i_ptm 0.13 rg 0.91
+15 models [2] recycles 1 hard 0 soft 0.27 temp 1 loss 9.09 helix 0.83 pae 0.83 i_pae 0.89 con 3.76 i_con 5.12 plddt 0.35 ptm 0.80 i_ptm 0.16 rg -0.20
+16 models [4] recycles 1 hard 0 soft 0.29 temp 1 loss 9.00 helix 0.77 pae 0.83 i_pae 0.89 con 3.69 i_con 5.01 plddt 0.34 ptm 0.80 i_ptm 0.14 rg 0.01
+17 models [4] recycles 1 hard 0 soft 0.31 temp 1 loss 8.98 helix 0.80 pae 0.84 i_pae 0.91 con 3.71 i_con 5.08 plddt 0.35 ptm 0.80 i_ptm 0.14 rg -0.36
+18 models [0] recycles 1 hard 0 soft 0.32 temp 1 loss 9.15 helix 0.91 pae 0.84 i_pae 0.90 con 3.72 i_con 5.24 plddt 0.34 ptm 0.80 i_ptm 0.14 rg -0.27
+19 models [0] recycles 1 hard 0 soft 0.34 temp 1 loss 8.82 helix 0.85 pae 0.82 i_pae 0.89 con 3.30 i_con 5.24 plddt 0.42 ptm 0.79 i_ptm 0.13 rg 0.06
+20 models [0] recycles 1 hard 0 soft 0.36 temp 1 loss 8.14 helix 0.80 pae 0.77 i_pae 0.86 con 2.86 i_con 4.95 plddt 0.48 ptm 0.79 i_ptm 0.16 rg 0.30
+21 models [2] recycles 1 hard 0 soft 0.38 temp 1 loss 8.06 helix 0.85 pae 0.79 i_pae 0.88 con 2.70 i_con 5.09 plddt 0.54 ptm 0.80 i_ptm 0.15 rg 0.14
+22 models [4] recycles 1 hard 0 soft 0.40 temp 1 loss 7.72 helix 0.96 pae 0.77 i_pae 0.86 con 2.48 i_con 4.93 plddt 0.56 ptm 0.80 i_ptm 0.16 rg 0.42
+23 models [0] recycles 1 hard 0 soft 0.41 temp 1 loss 7.35 helix 0.95 pae 0.73 i_pae 0.82 con 2.26 i_con 4.75 plddt 0.59 ptm 0.80 i_ptm 0.19 rg 0.57
+24 models [3] recycles 1 hard 0 soft 0.43 temp 1 loss 7.56 helix 0.88 pae 0.76 i_pae 0.86 con 2.31 i_con 4.92 plddt 0.57 ptm 0.80 i_ptm 0.16 rg 0.39
+25 models [0] recycles 1 hard 0 soft 0.45 temp 1 loss 7.41 helix 0.97 pae 0.74 i_pae 0.84 con 2.31 i_con 4.86 plddt 0.59 ptm 0.80 i_ptm 0.17 rg 0.22
+26 models [0] recycles 1 hard 0 soft 0.47 temp 1 loss 6.89 helix 0.98 pae 0.70 i_pae 0.79 con 2.05 i_con 4.56 plddt 0.60 ptm 0.81 i_ptm 0.21 rg 0.46
+27 models [0] recycles 1 hard 0 soft 0.49 temp 1 loss 7.50 helix 1.01 pae 0.76 i_pae 0.86 con 2.16 i_con 5.05 plddt 0.60 ptm 0.80 i_ptm 0.15 rg 0.42
+28 models [2] recycles 1 hard 0 soft 0.50 temp 1 loss 7.20 helix 0.98 pae 0.73 i_pae 0.82 con 2.25 i_con 4.66 plddt 0.62 ptm 0.81 i_ptm 0.19 rg 0.42
+29 models [3] recycles 1 hard 0 soft 0.52 temp 1 loss 7.57 helix 0.91 pae 0.76 i_pae 0.86 con 2.23 i_con 4.93 plddt 0.60 ptm 0.80 i_ptm 0.16 rg 0.71
+30 models [2] recycles 1 hard 0 soft 0.54 temp 1 loss 8.99 helix 1.00 pae 0.83 i_pae 0.89 con 3.40 i_con 4.99 plddt 0.39 ptm 0.80 i_ptm 0.14 rg 1.22
+31 models [4] recycles 1 hard 0 soft 0.56 temp 1 loss 8.74 helix 0.92 pae 0.83 i_pae 0.89 con 3.12 i_con 5.08 plddt 0.40 ptm 0.79 i_ptm 0.14 rg 0.96
+32 models [1] recycles 1 hard 0 soft 0.58 temp 1 loss 7.41 helix 0.93 pae 0.76 i_pae 0.86 con 2.21 i_con 5.01 plddt 0.57 ptm 0.80 i_ptm 0.16 rg -0.02
+33 models [3] recycles 1 hard 0 soft 0.59 temp 1 loss 7.45 helix 0.90 pae 0.72 i_pae 0.80 con 2.71 i_con 4.44 plddt 0.53 ptm 0.81 i_ptm 0.24 rg 0.40
+34 models [1] recycles 1 hard 0 soft 0.61 temp 1 loss 8.69 helix 0.95 pae 0.81 i_pae 0.88 con 3.16 i_con 5.03 plddt 0.40 ptm 0.80 i_ptm 0.15 rg 0.91
+35 models [0] recycles 1 hard 0 soft 0.63 temp 1 loss 7.40 helix 0.97 pae 0.72 i_pae 0.80 con 2.70 i_con 4.53 plddt 0.47 ptm 0.81 i_ptm 0.23 rg -0.03
+36 models [0] recycles 1 hard 0 soft 0.65 temp 1 loss 7.01 helix 0.99 pae 0.72 i_pae 0.81 con 2.02 i_con 4.61 plddt 0.62 ptm 0.80 i_ptm 0.20 rg 0.76
+37 models [3] recycles 1 hard 0 soft 0.67 temp 1 loss 7.06 helix 0.95 pae 0.71 i_pae 0.80 con 2.29 i_con 4.43 plddt 0.57 ptm 0.81 i_ptm 0.23 rg 0.61
+38 models [0] recycles 1 hard 0 soft 0.68 temp 1 loss 6.47 helix 1.02 pae 0.63 i_pae 0.71 con 2.27 i_con 4.10 plddt 0.55 ptm 0.83 i_ptm 0.33 rg 0.02
+39 models [4] recycles 1 hard 0 soft 0.70 temp 1 loss 7.58 helix 0.90 pae 0.76 i_pae 0.86 con 2.25 i_con 4.85 plddt 0.61 ptm 0.80 i_ptm 0.15 rg 0.93
+40 models [4] recycles 1 hard 0 soft 0.72 temp 1 loss 6.92 helix 0.91 pae 0.69 i_pae 0.78 con 2.24 i_con 4.30 plddt 0.59 ptm 0.81 i_ptm 0.25 rg 0.74
+41 models [4] recycles 1 hard 0 soft 0.74 temp 1 loss 7.66 helix 0.92 pae 0.76 i_pae 0.86 con 2.20 i_con 4.92 plddt 0.63 ptm 0.80 i_ptm 0.15 rg 1.13
+42 models [3] recycles 1 hard 0 soft 0.76 temp 1 loss 7.10 helix 0.93 pae 0.74 i_pae 0.85 con 1.88 i_con 4.78 plddt 0.67 ptm 0.80 i_ptm 0.16 rg 0.85
+43 models [4] recycles 1 hard 0 soft 0.77 temp 1 loss 7.61 helix 0.91 pae 0.76 i_pae 0.86 con 2.30 i_con 4.94 plddt 0.59 ptm 0.80 i_ptm 0.15 rg 0.57
+44 models [1] recycles 1 hard 0 soft 0.79 temp 1 loss 7.82 helix 1.00 pae 0.77 i_pae 0.87 con 2.55 i_con 4.97 plddt 0.55 ptm 0.80 i_ptm 0.15 rg 0.41
+45 models [3] recycles 1 hard 0 soft 0.81 temp 1 loss 7.24 helix 0.93 pae 0.75 i_pae 0.85 con 1.96 i_con 4.84 plddt 0.66 ptm 0.80 i_ptm 0.16 rg 0.85
+46 models [3] recycles 1 hard 0 soft 0.83 temp 1 loss 7.26 helix 0.91 pae 0.74 i_pae 0.84 con 2.15 i_con 4.75 plddt 0.62 ptm 0.80 i_ptm 0.18 rg 0.57
+47 models [4] recycles 1 hard 0 soft 0.85 temp 1 loss 7.27 helix 0.86 pae 0.75 i_pae 0.85 con 1.93 i_con 4.74 plddt 0.64 ptm 0.80 i_ptm 0.16 rg 1.34
+48 models [0] recycles 1 hard 0 soft 0.86 temp 1 loss 6.39 helix 0.99 pae 0.64 i_pae 0.72 con 1.87 i_con 4.05 plddt 0.63 ptm 0.82 i_ptm 0.30 rg 1.22
+49 models [2] recycles 1 hard 0 soft 0.88 temp 1 loss 7.44 helix 0.93 pae 0.76 i_pae 0.87 con 2.07 i_con 4.90 plddt 0.62 ptm 0.80 i_ptm 0.14 rg 0.90
+50 models [2] recycles 1 hard 0 soft 0.90 temp 1 loss 7.31 helix 0.89 pae 0.75 i_pae 0.84 con 2.25 i_con 4.78 plddt 0.61 ptm 0.80 i_ptm 0.18 rg 0.31
+Initial trajectory pLDDT too low to continue: 0.63
+Trajectory starting confidence low, skipping analysis and MPNN optimisation
+
+Starting trajectory took: 0 hours, 19 minutes, 27 seconds
+
+Starting trajectory: tnfa_smoke_l72_s823354
+Stage 1: Test Logits
+1 models [0] recycles 1 hard 0 soft 0.02 temp 1 loss 13.53 helix 2.02 pae 0.91 i_pae 0.93 con 5.00 i_con 4.91 plddt 0.22 ptm 0.81 i_ptm 0.13 rg 12.19
+2 models [4] recycles 1 hard 0 soft 0.04 temp 1 loss 13.23 helix 0.63 pae 0.86 i_pae 0.90 con 5.01 i_con 4.90 plddt 0.31 ptm 0.82 i_ptm 0.14 rg 9.87
+3 models [2] recycles 1 hard 0 soft 0.05 temp 1 loss 14.93 helix 1.78 pae 0.90 i_pae 0.92 con 4.75 i_con 4.59 plddt 0.19 ptm 0.82 i_ptm 0.14 rg 18.48
+4 models [2] recycles 1 hard 0 soft 0.07 temp 1 loss 12.41 helix 1.46 pae 0.88 i_pae 0.90 con 4.65 i_con 4.63 plddt 0.23 ptm 0.83 i_ptm 0.15 rg 10.00
+5 models [3] recycles 1 hard 0 soft 0.09 temp 1 loss 12.43 helix 1.52 pae 0.88 i_pae 0.90 con 4.47 i_con 4.64 plddt 0.22 ptm 0.82 i_ptm 0.16 rg 10.73
+6 models [2] recycles 1 hard 0 soft 0.11 temp 1 loss 8.58 helix 1.94 pae 0.86 i_pae 0.90 con 3.89 i_con 4.90 plddt 0.25 ptm 0.82 i_ptm 0.15 rg -0.61
+7 models [2] recycles 1 hard 0 soft 0.13 temp 1 loss 10.52 helix 1.99 pae 0.86 i_pae 0.88 con 4.23 i_con 4.66 plddt 0.24 ptm 0.82 i_ptm 0.16 rg 5.61
+8 models [4] recycles 1 hard 0 soft 0.14 temp 1 loss 8.33 helix 2.36 pae 0.86 i_pae 0.90 con 3.73 i_con 4.88 plddt 0.27 ptm 0.82 i_ptm 0.15 rg -0.40
+9 models [3] recycles 1 hard 0 soft 0.16 temp 1 loss 8.22 helix 2.31 pae 0.82 i_pae 0.86 con 3.58 i_con 4.86 plddt 0.33 ptm 0.82 i_ptm 0.19 rg -0.16
+10 models [1] recycles 1 hard 0 soft 0.18 temp 1 loss 8.31 helix 2.24 pae 0.83 i_pae 0.88 con 3.61 i_con 4.97 plddt 0.32 ptm 0.82 i_ptm 0.17 rg -0.45
+11 models [2] recycles 1 hard 0 soft 0.20 temp 1 loss 8.15 helix 2.51 pae 0.83 i_pae 0.88 con 3.57 i_con 4.87 plddt 0.32 ptm 0.82 i_ptm 0.16 rg -0.23
+12 models [2] recycles 1 hard 0 soft 0.22 temp 1 loss 8.37 helix 2.47 pae 0.84 i_pae 0.88 con 3.54 i_con 4.88 plddt 0.32 ptm 0.82 i_ptm 0.15 rg 0.51
+13 models [0] recycles 1 hard 0 soft 0.23 temp 1 loss 8.55 helix 2.55 pae 0.84 i_pae 0.89 con 3.63 i_con 5.08 plddt 0.31 ptm 0.81 i_ptm 0.14 rg 0.25
+14 models [2] recycles 1 hard 0 soft 0.25 temp 1 loss 8.02 helix 2.64 pae 0.84 i_pae 0.88 con 3.55 i_con 4.83 plddt 0.31 ptm 0.82 i_ptm 0.15 rg -0.33
+15 models [1] recycles 1 hard 0 soft 0.27 temp 1 loss 7.98 helix 2.46 pae 0.81 i_pae 0.86 con 3.35 i_con 4.94 plddt 0.36 ptm 0.82 i_ptm 0.18 rg -0.32
+16 models [3] recycles 1 hard 0 soft 0.29 temp 1 loss 7.50 helix 2.62 pae 0.78 i_pae 0.84 con 3.11 i_con 4.81 plddt 0.41 ptm 0.82 i_ptm 0.21 rg -0.43
+17 models [4] recycles 1 hard 0 soft 0.31 temp 1 loss 7.72 helix 2.66 pae 0.82 i_pae 0.89 con 2.90 i_con 5.13 plddt 0.45 ptm 0.82 i_ptm 0.14 rg -0.09
+18 models [1] recycles 1 hard 0 soft 0.32 temp 1 loss 7.45 helix 2.68 pae 0.80 i_pae 0.87 con 2.76 i_con 5.13 plddt 0.47 ptm 0.82 i_ptm 0.17 rg -0.47
+19 models [1] recycles 1 hard 0 soft 0.34 temp 1 loss 7.51 helix 2.88 pae 0.80 i_pae 0.88 con 2.81 i_con 5.17 plddt 0.49 ptm 0.82 i_ptm 0.15 rg -0.37
+20 models [3] recycles 1 hard 0 soft 0.36 temp 1 loss 7.30 helix 2.80 pae 0.78 i_pae 0.86 con 2.88 i_con 4.87 plddt 0.48 ptm 0.82 i_ptm 0.19 rg -0.36
+21 models [4] recycles 1 hard 0 soft 0.38 temp 1 loss 8.01 helix 2.68 pae 0.83 i_pae 0.89 con 3.26 i_con 5.00 plddt 0.38 ptm 0.81 i_ptm 0.13 rg 0.08
+22 models [1] recycles 1 hard 0 soft 0.40 temp 1 loss 7.42 helix 2.90 pae 0.79 i_pae 0.87 con 2.82 i_con 5.09 plddt 0.48 ptm 0.82 i_ptm 0.17 rg -0.39
+23 models [1] recycles 1 hard 0 soft 0.41 temp 1 loss 7.49 helix 3.10 pae 0.81 i_pae 0.89 con 2.73 i_con 5.25 plddt 0.48 ptm 0.81 i_ptm 0.14 rg -0.22
+24 models [0] recycles 1 hard 0 soft 0.43 temp 1 loss 7.49 helix 3.07 pae 0.80 i_pae 0.88 con 2.82 i_con 5.09 plddt 0.48 ptm 0.82 i_ptm 0.15 rg 0.03
+25 models [1] recycles 1 hard 0 soft 0.45 temp 1 loss 7.50 helix 2.99 pae 0.81 i_pae 0.89 con 2.66 i_con 5.31 plddt 0.49 ptm 0.81 i_ptm 0.13 rg -0.30
+26 models [2] recycles 1 hard 0 soft 0.47 temp 1 loss 6.99 helix 2.93 pae 0.76 i_pae 0.84 con 2.62 i_con 4.85 plddt 0.54 ptm 0.82 i_ptm 0.20 rg -0.25
+27 models [0] recycles 1 hard 0 soft 0.49 temp 1 loss 7.21 helix 3.03 pae 0.78 i_pae 0.85 con 2.61 i_con 5.01 plddt 0.51 ptm 0.82 i_ptm 0.16 rg 0.05
+28 models [3] recycles 1 hard 0 soft 0.50 temp 1 loss 7.87 helix 2.55 pae 0.81 i_pae 0.88 con 3.10 i_con 5.08 plddt 0.40 ptm 0.82 i_ptm 0.15 rg -0.23
+29 models [1] recycles 1 hard 0 soft 0.52 temp 1 loss 7.20 helix 3.29 pae 0.80 i_pae 0.89 con 2.47 i_con 5.28 plddt 0.55 ptm 0.82 i_ptm 0.13 rg -0.18
+30 models [2] recycles 1 hard 0 soft 0.54 temp 1 loss 7.23 helix 2.99 pae 0.80 i_pae 0.89 con 2.52 i_con 5.17 plddt 0.57 ptm 0.82 i_ptm 0.14 rg -0.17
+31 models [4] recycles 1 hard 0 soft 0.56 temp 1 loss 6.75 helix 3.22 pae 0.77 i_pae 0.86 con 2.33 i_con 4.94 plddt 0.55 ptm 0.82 i_ptm 0.16 rg -0.14
+32 models [3] recycles 1 hard 0 soft 0.58 temp 1 loss 6.63 helix 3.22 pae 0.76 i_pae 0.85 con 2.31 i_con 4.88 plddt 0.58 ptm 0.82 i_ptm 0.17 rg -0.22
+33 models [2] recycles 1 hard 0 soft 0.59 temp 1 loss 6.20 helix 3.40 pae 0.72 i_pae 0.81 con 2.18 i_con 4.68 plddt 0.64 ptm 0.82 i_ptm 0.21 rg -0.30
+34 models [0] recycles 1 hard 0 soft 0.61 temp 1 loss 6.75 helix 3.73 pae 0.78 i_pae 0.88 con 2.13 i_con 5.24 plddt 0.64 ptm 0.81 i_ptm 0.14 rg 0.05
+35 models [2] recycles 1 hard 0 soft 0.63 temp 1 loss 6.86 helix 3.25 pae 0.79 i_pae 0.88 con 2.33 i_con 5.10 plddt 0.58 ptm 0.82 i_ptm 0.14 rg -0.31
+36 models [2] recycles 1 hard 0 soft 0.65 temp 1 loss 6.57 helix 3.53 pae 0.77 i_pae 0.87 con 2.13 i_con 5.06 plddt 0.64 ptm 0.82 i_ptm 0.14 rg -0.13
+37 models [4] recycles 1 hard 0 soft 0.67 temp 1 loss 6.79 helix 3.25 pae 0.78 i_pae 0.87 con 2.28 i_con 5.04 plddt 0.61 ptm 0.82 i_ptm 0.15 rg -0.12
+38 models [1] recycles 1 hard 0 soft 0.68 temp 1 loss 6.61 helix 3.14 pae 0.74 i_pae 0.82 con 2.34 i_con 4.82 plddt 0.61 ptm 0.82 i_ptm 0.20 rg -0.22
+39 models [0] recycles 1 hard 0 soft 0.70 temp 1 loss 6.51 helix 3.61 pae 0.76 i_pae 0.85 con 2.05 i_con 5.07 plddt 0.66 ptm 0.81 i_ptm 0.16 rg 0.04
+40 models [1] recycles 1 hard 0 soft 0.72 temp 1 loss 6.17 helix 3.53 pae 0.71 i_pae 0.79 con 2.20 i_con 4.64 plddt 0.64 ptm 0.82 i_ptm 0.22 rg -0.16
+41 models [3] recycles 1 hard 0 soft 0.74 temp 1 loss 6.07 helix 3.53 pae 0.71 i_pae 0.79 con 2.22 i_con 4.54 plddt 0.64 ptm 0.83 i_ptm 0.23 rg -0.21
+42 models [4] recycles 1 hard 0 soft 0.76 temp 1 loss 8.69 helix 2.02 pae 0.85 i_pae 0.90 con 3.75 i_con 5.06 plddt 0.29 ptm 0.81 i_ptm 0.14 rg -0.20
+43 models [2] recycles 1 hard 0 soft 0.77 temp 1 loss 6.27 helix 3.01 pae 0.70 i_pae 0.77 con 2.49 i_con 4.34 plddt 0.58 ptm 0.83 i_ptm 0.27 rg -0.30
+44 models [1] recycles 1 hard 0 soft 0.79 temp 1 loss 7.61 helix 2.49 pae 0.77 i_pae 0.85 con 2.95 i_con 5.06 plddt 0.47 ptm 0.82 i_ptm 0.19 rg -0.46
+45 models [0] recycles 1 hard 0 soft 0.81 temp 1 loss 5.82 helix 3.51 pae 0.68 i_pae 0.76 con 2.10 i_con 4.38 plddt 0.65 ptm 0.83 i_ptm 0.25 rg -0.11
+46 models [3] recycles 1 hard 0 soft 0.83 temp 1 loss 6.88 helix 2.99 pae 0.76 i_pae 0.84 con 2.50 i_con 4.90 plddt 0.55 ptm 0.82 i_ptm 0.19 rg -0.32
+47 models [4] recycles 1 hard 0 soft 0.85 temp 1 loss 6.74 helix 3.12 pae 0.77 i_pae 0.85 con 2.29 i_con 4.99 plddt 0.60 ptm 0.82 i_ptm 0.16 rg -0.23
+48 models [3] recycles 1 hard 0 soft 0.86 temp 1 loss 6.56 helix 3.41 pae 0.76 i_pae 0.85 con 2.22 i_con 4.95 plddt 0.60 ptm 0.82 i_ptm 0.16 rg -0.19
+49 models [4] recycles 1 hard 0 soft 0.88 temp 1 loss 7.32 helix 2.72 pae 0.79 i_pae 0.87 con 2.68 i_con 5.01 plddt 0.48 ptm 0.82 i_ptm 0.15 rg -0.16
+50 models [0] recycles 1 hard 0 soft 0.90 temp 1 loss 5.46 helix 3.50 pae 0.63 i_pae 0.71 con 2.10 i_con 3.99 plddt 0.67 ptm 0.84 i_ptm 0.32 rg 0.09
+Initial trajectory pLDDT good, continuing: 0.67
+Beta sheeted trajectory detected, optimising settings
+Stage 1: Additional Logits Optimisation
+51 models [0] recycles 3 hard 0 soft 0.04 temp 1 loss 5.35 helix 3.80 pae 0.63 i_pae 0.71 con 2.01 i_con 4.08 plddt 0.68 ptm 0.83 i_ptm 0.29 rg 0.03
+52 models [4] recycles 3 hard 0 soft 0.08 temp 1 loss 5.45 helix 3.75 pae 0.66 i_pae 0.74 con 1.97 i_con 4.15 plddt 0.70 ptm 0.83 i_ptm 0.28 rg 0.17
+53 models [2] recycles 3 hard 0 soft 0.12 temp 1 loss 4.48 helix 3.89 pae 0.48 i_pae 0.53 con 1.90 i_con 3.39 plddt 0.77 ptm 0.87 i_ptm 0.53 rg 0.20
+54 models [2] recycles 3 hard 0 soft 0.16 temp 1 loss 4.72 helix 3.89 pae 0.54 i_pae 0.60 con 1.95 i_con 3.53 plddt 0.74 ptm 0.85 i_ptm 0.43 rg 0.24
+55 models [3] recycles 3 hard 0 soft 0.20 temp 1 loss 5.04 helix 3.87 pae 0.60 i_pae 0.67 con 1.93 i_con 3.85 plddt 0.74 ptm 0.85 i_ptm 0.35 rg 0.18
+56 models [3] recycles 3 hard 0 soft 0.24 temp 1 loss 5.20 helix 3.74 pae 0.66 i_pae 0.74 con 1.97 i_con 3.93 plddt 0.69 ptm 0.84 i_ptm 0.30 rg 0.08
+57 models [1] recycles 3 hard 0 soft 0.28 temp 1 loss 5.29 helix 3.82 pae 0.66 i_pae 0.74 con 1.96 i_con 4.03 plddt 0.69 ptm 0.83 i_ptm 0.29 rg 0.16
+58 models [3] recycles 3 hard 0 soft 0.32 temp 1 loss 5.69 helix 3.66 pae 0.68 i_pae 0.77 con 1.98 i_con 4.37 plddt 0.68 ptm 0.83 i_ptm 0.24 rg 0.05
+59 models [0] recycles 3 hard 0 soft 0.36 temp 1 loss 4.88 helix 3.94 pae 0.61 i_pae 0.68 con 1.92 i_con 3.74 plddt 0.70 ptm 0.84 i_ptm 0.34 rg 0.09
+60 models [2] recycles 3 hard 0 soft 0.40 temp 1 loss 5.55 helix 3.83 pae 0.70 i_pae 0.78 con 1.94 i_con 4.31 plddt 0.70 ptm 0.82 i_ptm 0.25 rg 0.09
+61 models [3] recycles 3 hard 0 soft 0.44 temp 1 loss 4.99 helix 3.73 pae 0.60 i_pae 0.67 con 1.97 i_con 3.69 plddt 0.72 ptm 0.85 i_ptm 0.36 rg 0.25
+62 models [1] recycles 3 hard 0 soft 0.48 temp 1 loss 5.53 helix 3.84 pae 0.69 i_pae 0.77 con 1.94 i_con 4.29 plddt 0.68 ptm 0.83 i_ptm 0.26 rg 0.10
+63 models [4] recycles 3 hard 0 soft 0.52 temp 1 loss 5.48 helix 3.93 pae 0.70 i_pae 0.79 con 1.89 i_con 4.30 plddt 0.70 ptm 0.82 i_ptm 0.25 rg 0.12
+64 models [3] recycles 3 hard 0 soft 0.56 temp 1 loss 5.29 helix 3.94 pae 0.68 i_pae 0.77 con 1.91 i_con 4.11 plddt 0.70 ptm 0.83 i_ptm 0.26 rg 0.11
+65 models [1] recycles 3 hard 0 soft 0.60 temp 1 loss 5.45 helix 3.98 pae 0.69 i_pae 0.78 con 1.95 i_con 4.27 plddt 0.69 ptm 0.82 i_ptm 0.24 rg 0.04
+66 models [4] recycles 3 hard 0 soft 0.64 temp 1 loss 5.43 helix 3.98 pae 0.69 i_pae 0.78 con 1.88 i_con 4.27 plddt 0.69 ptm 0.82 i_ptm 0.26 rg 0.14
+67 models [1] recycles 3 hard 0 soft 0.68 temp 1 loss 4.82 helix 4.02 pae 0.59 i_pae 0.66 con 1.86 i_con 3.76 plddt 0.72 ptm 0.84 i_ptm 0.36 rg 0.15
+68 models [3] recycles 3 hard 0 soft 0.72 temp 1 loss 5.60 helix 3.71 pae 0.69 i_pae 0.77 con 2.06 i_con 4.22 plddt 0.68 ptm 0.83 i_ptm 0.26 rg 0.04
+69 models [0] recycles 3 hard 0 soft 0.76 temp 1 loss 5.05 helix 3.97 pae 0.62 i_pae 0.69 con 2.00 i_con 3.81 plddt 0.69 ptm 0.84 i_ptm 0.33 rg 0.15
+70 models [2] recycles 3 hard 0 soft 0.80 temp 1 loss 5.17 helix 3.83 pae 0.62 i_pae 0.69 con 2.05 i_con 3.88 plddt 0.69 ptm 0.84 i_ptm 0.35 rg 0.03
+71 models [2] recycles 3 hard 0 soft 0.84 temp 1 loss 4.89 helix 3.71 pae 0.56 i_pae 0.62 con 2.02 i_con 3.62 plddt 0.72 ptm 0.86 i_ptm 0.42 rg 0.06
+72 models [4] recycles 3 hard 0 soft 0.88 temp 1 loss 5.49 helix 3.39 pae 0.63 i_pae 0.70 con 2.15 i_con 3.91 plddt 0.68 ptm 0.85 i_ptm 0.35 rg 0.22
+73 models [3] recycles 3 hard 0 soft 0.92 temp 1 loss 5.13 helix 3.37 pae 0.55 i_pae 0.61 con 2.15 i_con 3.59 plddt 0.72 ptm 0.86 i_ptm 0.45 rg 0.23
+74 models [1] recycles 3 hard 0 soft 0.96 temp 1 loss 5.53 helix 3.17 pae 0.56 i_pae 0.61 con 2.31 i_con 3.74 plddt 0.70 ptm 0.86 i_ptm 0.47 rg 0.30
+75 models [0] recycles 3 hard 0 soft 1 temp 1 loss 8.23 helix 2.28 pae 0.83 i_pae 0.88 con 3.35 i_con 5.19 plddt 0.38 ptm 0.81 i_ptm 0.14 rg -0.50
+Optimised logit trajectory pLDDT: 0.77
+Stage 2: Softmax Optimisation
+76 models [2] recycles 3 hard 0 soft 1 temp 0.96 loss 7.56 helix 2.27 pae 0.77 i_pae 0.83 con 3.11 i_con 4.82 plddt 0.44 ptm 0.82 i_ptm 0.21 rg -0.59
+77 models [3] recycles 3 hard 0 soft 1 temp 0.91 loss 6.65 helix 2.96 pae 0.74 i_pae 0.83 con 2.38 i_con 4.81 plddt 0.60 ptm 0.82 i_ptm 0.19 rg -0.37
+78 models [1] recycles 3 hard 0 soft 1 temp 0.87 loss 5.20 helix 3.52 pae 0.55 i_pae 0.61 con 2.11 i_con 3.76 plddt 0.73 ptm 0.85 i_ptm 0.44 rg 0.18
+79 models [0] recycles 3 hard 0 soft 1 temp 0.83 loss 4.36 helix 3.86 pae 0.47 i_pae 0.52 con 1.89 i_con 3.27 plddt 0.77 ptm 0.87 i_ptm 0.56 rg 0.23
+80 models [4] recycles 3 hard 0 soft 1 temp 0.79 loss 5.34 helix 3.88 pae 0.68 i_pae 0.76 con 1.89 i_con 4.20 plddt 0.70 ptm 0.83 i_ptm 0.26 rg -0.01
+81 models [3] recycles 3 hard 0 soft 1 temp 0.75 loss 6.09 helix 3.20 pae 0.69 i_pae 0.77 con 2.26 i_con 4.44 plddt 0.63 ptm 0.83 i_ptm 0.25 rg -0.29
+82 models [4] recycles 3 hard 0 soft 1 temp 0.72 loss 6.08 helix 3.60 pae 0.74 i_pae 0.84 con 1.97 i_con 4.75 plddt 0.68 ptm 0.82 i_ptm 0.19 rg -0.02
+83 models [1] recycles 3 hard 0 soft 1 temp 0.68 loss 4.87 helix 4.03 pae 0.58 i_pae 0.66 con 1.82 i_con 3.87 plddt 0.76 ptm 0.85 i_ptm 0.37 rg 0.13
+84 models [0] recycles 3 hard 0 soft 1 temp 0.64 loss 4.56 helix 4.04 pae 0.50 i_pae 0.56 con 1.92 i_con 3.47 plddt 0.75 ptm 0.86 i_ptm 0.49 rg 0.26
+85 models [4] recycles 3 hard 0 soft 1 temp 0.61 loss 7.58 helix 2.71 pae 0.81 i_pae 0.87 con 3.04 i_con 4.96 plddt 0.43 ptm 0.82 i_ptm 0.16 rg -0.38
+86 models [1] recycles 3 hard 0 soft 1 temp 0.58 loss 4.61 helix 4.28 pae 0.59 i_pae 0.67 con 1.77 i_con 3.74 plddt 0.75 ptm 0.85 i_ptm 0.38 rg 0.09
+87 models [1] recycles 3 hard 0 soft 1 temp 0.54 loss 5.10 helix 4.20 pae 0.64 i_pae 0.72 con 1.85 i_con 4.09 plddt 0.73 ptm 0.84 i_ptm 0.30 rg 0.09
+88 models [3] recycles 3 hard 0 soft 1 temp 0.51 loss 5.43 helix 4.16 pae 0.70 i_pae 0.79 con 1.87 i_con 4.36 plddt 0.72 ptm 0.83 i_ptm 0.23 rg 0.04
+89 models [2] recycles 3 hard 0 soft 1 temp 0.48 loss 4.51 helix 4.14 pae 0.52 i_pae 0.58 con 1.84 i_con 3.54 plddt 0.79 ptm 0.86 i_ptm 0.45 rg 0.19
+90 models [3] recycles 3 hard 0 soft 1 temp 0.45 loss 4.33 helix 4.15 pae 0.49 i_pae 0.55 con 1.87 i_con 3.34 plddt 0.79 ptm 0.87 i_ptm 0.52 rg 0.26
+91 models [4] recycles 3 hard 0 soft 1 temp 0.42 loss 4.24 helix 4.39 pae 0.50 i_pae 0.56 con 1.77 i_con 3.43 plddt 0.79 ptm 0.87 i_ptm 0.49 rg 0.16
+92 models [3] recycles 3 hard 0 soft 1 temp 0.39 loss 3.91 helix 4.11 pae 0.35 i_pae 0.39 con 1.86 i_con 2.94 plddt 0.84 ptm 0.90 i_ptm 0.72 rg 0.43
+93 models [2] recycles 3 hard 0 soft 1 temp 0.37 loss 4.73 helix 3.39 pae 0.50 i_pae 0.55 con 2.05 i_con 3.37 plddt 0.75 ptm 0.87 i_ptm 0.50 rg 0.06
+94 models [0] recycles 3 hard 0 soft 1 temp 0.34 loss 5.15 helix 3.51 pae 0.60 i_pae 0.66 con 2.09 i_con 3.74 plddt 0.69 ptm 0.85 i_ptm 0.37 rg -0.01
+95 models [2] recycles 3 hard 0 soft 1 temp 0.32 loss 5.30 helix 4.06 pae 0.71 i_pae 0.80 con 1.85 i_con 4.25 plddt 0.72 ptm 0.82 i_ptm 0.22 rg -0.06
+96 models [1] recycles 3 hard 0 soft 1 temp 0.29 loss 4.47 helix 4.15 pae 0.53 i_pae 0.60 con 1.81 i_con 3.50 plddt 0.77 ptm 0.86 i_ptm 0.46 rg 0.28
+97 models [4] recycles 3 hard 0 soft 1 temp 0.27 loss 4.08 helix 4.02 pae 0.43 i_pae 0.47 con 1.86 i_con 3.08 plddt 0.80 ptm 0.88 i_ptm 0.61 rg 0.30
+98 models [0] recycles 3 hard 0 soft 1 temp 0.25 loss 3.64 helix 4.29 pae 0.34 i_pae 0.37 con 1.82 i_con 2.83 plddt 0.84 ptm 0.90 i_ptm 0.72 rg 0.26
+99 models [0] recycles 3 hard 0 soft 1 temp 0.23 loss 3.30 helix 4.42 pae 0.29 i_pae 0.32 con 1.73 i_con 2.63 plddt 0.86 ptm 0.91 i_ptm 0.80 rg 0.34
+100 models [2] recycles 3 hard 0 soft 1 temp 0.21 loss 4.29 helix 4.23 pae 0.52 i_pae 0.58 con 1.79 i_con 3.45 plddt 0.79 ptm 0.86 i_ptm 0.46 rg 0.04
+101 models [4] recycles 3 hard 0 soft 1 temp 0.19 loss 4.65 helix 4.30 pae 0.58 i_pae 0.65 con 1.83 i_con 3.72 plddt 0.76 ptm 0.85 i_ptm 0.39 rg 0.14
+102 models [2] recycles 3 hard 0 soft 1 temp 0.17 loss 3.74 helix 4.21 pae 0.34 i_pae 0.37 con 1.83 i_con 2.89 plddt 0.84 ptm 0.90 i_ptm 0.73 rg 0.27
+103 models [3] recycles 3 hard 0 soft 1 temp 0.15 loss 3.68 helix 4.44 pae 0.36 i_pae 0.40 con 1.78 i_con 2.91 plddt 0.84 ptm 0.90 i_ptm 0.71 rg 0.37
+104 models [3] recycles 3 hard 0 soft 1 temp 0.14 loss 3.55 helix 4.51 pae 0.32 i_pae 0.35 con 1.78 i_con 2.80 plddt 0.85 ptm 0.90 i_ptm 0.76 rg 0.45
+105 models [0] recycles 3 hard 0 soft 1 temp 0.12 loss 3.81 helix 4.30 pae 0.38 i_pae 0.42 con 1.82 i_con 2.98 plddt 0.83 ptm 0.89 i_ptm 0.66 rg 0.25
+106 models [4] recycles 3 hard 0 soft 1 temp 0.11 loss 5.54 helix 4.14 pae 0.68 i_pae 0.77 con 1.81 i_con 4.52 plddt 0.74 ptm 0.83 i_ptm 0.23 rg 0.09
+107 models [0] recycles 3 hard 0 soft 1 temp 0.09 loss 4.32 helix 3.99 pae 0.46 i_pae 0.51 con 1.85 i_con 3.32 plddt 0.79 ptm 0.87 i_ptm 0.55 rg 0.22
+108 models [2] recycles 3 hard 0 soft 1 temp 0.08 loss 4.21 helix 4.26 pae 0.44 i_pae 0.49 con 1.83 i_con 3.29 plddt 0.81 ptm 0.88 i_ptm 0.57 rg 0.33
+109 models [0] recycles 3 hard 0 soft 1 temp 0.07 loss 4.47 helix 4.00 pae 0.48 i_pae 0.53 con 1.99 i_con 3.31 plddt 0.77 ptm 0.87 i_ptm 0.54 rg 0.27
+110 models [1] recycles 3 hard 0 soft 1 temp 0.06 loss 4.33 helix 3.97 pae 0.44 i_pae 0.48 con 1.94 i_con 3.22 plddt 0.80 ptm 0.88 i_ptm 0.60 rg 0.30
+111 models [0] recycles 3 hard 0 soft 1 temp 0.05 loss 3.59 helix 4.37 pae 0.35 i_pae 0.39 con 1.75 i_con 2.87 plddt 0.85 ptm 0.90 i_ptm 0.71 rg 0.24
+112 models [2] recycles 3 hard 0 soft 1 temp 0.04 loss 5.45 helix 4.04 pae 0.68 i_pae 0.76 con 1.83 i_con 4.42 plddt 0.76 ptm 0.83 i_ptm 0.23 rg 0.00
+113 models [2] recycles 3 hard 0 soft 1 temp 0.03 loss 4.65 helix 3.75 pae 0.45 i_pae 0.49 con 2.06 i_con 3.33 plddt 0.78 ptm 0.88 i_ptm 0.57 rg 0.37
+114 models [3] recycles 3 hard 0 soft 1 temp 0.03 loss 4.38 helix 3.92 pae 0.46 i_pae 0.51 con 1.99 i_con 3.21 plddt 0.79 ptm 0.88 i_ptm 0.59 rg 0.27
+115 models [0] recycles 3 hard 0 soft 1 temp 0.02 loss 4.80 helix 3.80 pae 0.50 i_pae 0.55 con 2.11 i_con 3.45 plddt 0.75 ptm 0.86 i_ptm 0.51 rg 0.27
+116 models [3] recycles 3 hard 0 soft 1 temp 0.02 loss 4.20 helix 4.08 pae 0.45 i_pae 0.50 con 1.89 i_con 3.17 plddt 0.81 ptm 0.88 i_ptm 0.58 rg 0.27
+117 models [4] recycles 3 hard 0 soft 1 temp 0.01 loss 4.39 helix 4.11 pae 0.48 i_pae 0.53 con 1.86 i_con 3.39 plddt 0.79 ptm 0.87 i_ptm 0.53 rg 0.25
+118 models [2] recycles 3 hard 0 soft 1 temp 0.01 loss 4.62 helix 3.89 pae 0.49 i_pae 0.54 con 1.92 i_con 3.49 plddt 0.80 ptm 0.87 i_ptm 0.51 rg 0.27
+119 models [0] recycles 3 hard 0 soft 1 temp 0.01 loss 8.11 helix 2.28 pae 0.82 i_pae 0.90 con 2.92 i_con 5.49 plddt 0.51 ptm 0.81 i_ptm 0.13 rg -0.41
+120 models [2] recycles 3 hard 0 soft 1 temp 0.01 loss 6.62 helix 3.32 pae 0.75 i_pae 0.84 con 2.23 i_con 4.95 plddt 0.68 ptm 0.82 i_ptm 0.17 rg -0.11
+Softmax trajectory pLDDT good, continuing: 0.86
+Stage 3: One-hot Optimisation
+121 models [2] recycles 3 hard 1 soft 1 temp 0.01 loss 4.36 helix 3.85 pae 0.46 i_pae 0.51 con 1.93 i_con 3.23 plddt 0.76 ptm 0.87 i_ptm 0.54 rg 0.25
+122 models [0] recycles 3 hard 1 soft 1 temp 0.01 loss 3.65 helix 4.11 pae 0.32 i_pae 0.35 con 1.84 i_con 2.72 plddt 0.82 ptm 0.90 i_ptm 0.76 rg 0.44
+123 models [1] recycles 3 hard 1 soft 1 temp 0.01 loss 4.36 helix 4.12 pae 0.52 i_pae 0.58 con 1.86 i_con 3.34 plddt 0.72 ptm 0.86 i_ptm 0.48 rg 0.28
+124 models [3] recycles 3 hard 1 soft 1 temp 0.01 loss 4.34 helix 4.10 pae 0.50 i_pae 0.56 con 1.88 i_con 3.31 plddt 0.76 ptm 0.87 i_ptm 0.51 rg 0.26
+125 models [2] recycles 3 hard 1 soft 1 temp 0.01 loss 4.36 helix 3.85 pae 0.46 i_pae 0.51 con 1.93 i_con 3.23 plddt 0.76 ptm 0.87 i_ptm 0.54 rg 0.25
+One-hot trajectory pLDDT good, continuing: 0.82
+Stage 4: PSSM Semigreedy Optimisation
+Running semigreedy optimization...
+126 models [0] recycles 3 hard 1 soft 0 temp 1 loss 4.17 helix 3.91 pae 0.42 i_pae 0.46 con 1.88 i_con 3.09 plddt 0.77 ptm 0.88 i_ptm 0.62 rg 0.39
+127 models [0] recycles 3 hard 1 soft 0 temp 1 loss 4.48 helix 3.91 pae 0.51 i_pae 0.56 con 1.89 i_con 3.37 plddt 0.73 ptm 0.87 i_ptm 0.50 rg 0.30
+128 models [4] recycles 3 hard 1 soft 0 temp 1 loss 5.00 helix 3.79 pae 0.59 i_pae 0.66 con 1.98 i_con 3.74 plddt 0.69 ptm 0.85 i_ptm 0.37 rg 0.19
+129 models [3] recycles 3 hard 1 soft 0 temp 1 loss 7.85 helix 2.93 pae 0.81 i_pae 0.88 con 3.05 i_con 5.13 plddt 0.40 ptm 0.82 i_ptm 0.17 rg 0.11
+130 models [2] recycles 3 hard 1 soft 0 temp 1 loss 8.07 helix 2.76 pae 0.83 i_pae 0.89 con 3.09 i_con 5.23 plddt 0.40 ptm 0.82 i_ptm 0.15 rg 0.19
+131 models [1] recycles 3 hard 1 soft 0 temp 1 loss 6.60 helix 2.96 pae 0.67 i_pae 0.72 con 2.84 i_con 4.16 plddt 0.49 ptm 0.84 i_ptm 0.33 rg 0.20
+132 models [1] recycles 3 hard 1 soft 0 temp 1 loss 7.49 helix 2.79 pae 0.78 i_pae 0.86 con 2.85 i_con 4.96 plddt 0.43 ptm 0.82 i_ptm 0.18 rg 0.08
+133 models [1] recycles 3 hard 1 soft 0 temp 1 loss 7.89 helix 2.87 pae 0.83 i_pae 0.89 con 3.05 i_con 5.21 plddt 0.38 ptm 0.82 i_ptm 0.16 rg -0.14
+134 models [0] recycles 3 hard 1 soft 0 temp 1 loss 8.77 helix 2.63 pae 0.82 i_pae 0.87 con 3.22 i_con 5.11 plddt 0.38 ptm 0.82 i_ptm 0.16 rg 2.37
+135 models [4] recycles 3 hard 1 soft 0 temp 1 loss 8.15 helix 2.90 pae 0.84 i_pae 0.90 con 3.27 i_con 5.13 plddt 0.32 ptm 0.82 i_ptm 0.14 rg 0.26
+136 models [2] recycles 3 hard 1 soft 0 temp 1 loss 8.08 helix 2.89 pae 0.83 i_pae 0.88 con 3.24 i_con 5.08 plddt 0.36 ptm 0.82 i_ptm 0.16 rg 0.34
+137 models [0] recycles 3 hard 1 soft 0 temp 1 loss 8.71 helix 2.47 pae 0.85 i_pae 0.90 con 3.40 i_con 5.38 plddt 0.34 ptm 0.82 i_ptm 0.13 rg 0.43
+138 models [4] recycles 3 hard 1 soft 0 temp 1 loss 8.76 helix 2.94 pae 0.86 i_pae 0.90 con 3.53 i_con 5.16 plddt 0.28 ptm 0.82 i_ptm 0.14 rg 1.34
+139 models [4] recycles 3 hard 1 soft 0 temp 1 loss 8.57 helix 2.79 pae 0.87 i_pae 0.92 con 3.52 i_con 5.34 plddt 0.29 ptm 0.82 i_ptm 0.12 rg -0.06
+140 models [4] recycles 3 hard 1 soft 0 temp 1 loss 8.34 helix 2.86 pae 0.85 i_pae 0.90 con 3.30 i_con 5.21 plddt 0.31 ptm 0.82 i_ptm 0.13 rg 0.47
+Trajectory successful, final pLDDT: 0.82
+Starting trajectory took: 0 hours, 55 minutes, 41 seconds
+
+Fixing interface residues: B15,B17,B18,B19,B20,B21,B22,B23,B27,B29,B31,B40,B41,B43,B53
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn1, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn2, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn3, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn4, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn5, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn6, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn7, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn8, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn9, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn10, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn11, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn12, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn13, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn14, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn15, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn16, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn17, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn18, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn19, skipping interface scoring
+Base AF2 filters not passed for tnfa_smoke_l72_s823354_mpnn20, skipping interface scoring
+No accepted MPNN designs found for this trajectory.
+
+Design and validation of trajectory tnfa_smoke_l72_s823354 took: 0 hours, 5 minutes, 0 seconds
+Starting trajectory: tnfa_smoke_l71_s34301
+Stage 1: Test Logits
+1 models [0] recycles 1 hard 0 soft 0.02 temp 1 loss 15.25 helix 2.20 pae 0.91 i_pae 0.93 con 5.10 i_con 4.86 plddt 0.22 ptm 0.82 i_ptm 0.13 rg 17.92
+2 models [0] recycles 1 hard 0 soft 0.04 temp 1 loss 13.51 helix 1.46 pae 0.87 i_pae 0.89 con 4.72 i_con 4.81 plddt 0.24 ptm 0.82 i_ptm 0.15 rg 12.87
+3 models [4] recycles 1 hard 0 soft 0.05 temp 1 loss 14.36 helix 0.73 pae 0.88 i_pae 0.93 con 5.32 i_con 5.17 plddt 0.36 ptm 0.82 i_ptm 0.11 rg 11.79
+4 models [0] recycles 1 hard 0 soft 0.07 temp 1 loss 11.72 helix 1.41 pae 0.87 i_pae 0.90 con 4.68 i_con 4.98 plddt 0.27 ptm 0.82 i_ptm 0.14 rg 6.45
+5 models [4] recycles 1 hard 0 soft 0.09 temp 1 loss 10.33 helix 0.81 pae 0.85 i_pae 0.88 con 4.65 i_con 4.74 plddt 0.29 ptm 0.82 i_ptm 0.15 rg 2.13
+6 models [3] recycles 1 hard 0 soft 0.11 temp 1 loss 10.20 helix 1.05 pae 0.85 i_pae 0.88 con 4.41 i_con 4.71 plddt 0.30 ptm 0.83 i_ptm 0.18 rg 2.86
+7 models [4] recycles 1 hard 0 soft 0.13 temp 1 loss 10.39 helix 1.22 pae 0.88 i_pae 0.91 con 4.58 i_con 4.84 plddt 0.26 ptm 0.82 i_ptm 0.13 rg 2.55
+8 models [3] recycles 1 hard 0 soft 0.14 temp 1 loss 9.65 helix 0.89 pae 0.83 i_pae 0.88 con 4.08 i_con 4.82 plddt 0.34 ptm 0.82 i_ptm 0.18 rg 1.66
+9 models [0] recycles 1 hard 0 soft 0.16 temp 1 loss 9.66 helix 0.93 pae 0.85 i_pae 0.89 con 4.37 i_con 4.99 plddt 0.31 ptm 0.82 i_ptm 0.15 rg 0.11
+10 models [2] recycles 1 hard 0 soft 0.18 temp 1 loss 9.18 helix 1.07 pae 0.86 i_pae 0.88 con 4.37 i_con 4.72 plddt 0.29 ptm 0.82 i_ptm 0.16 rg -0.42
+11 models [0] recycles 1 hard 0 soft 0.20 temp 1 loss 9.12 helix 1.27 pae 0.86 i_pae 0.89 con 4.30 i_con 4.77 plddt 0.26 ptm 0.82 i_ptm 0.16 rg -0.39
+12 models [2] recycles 1 hard 0 soft 0.22 temp 1 loss 10.58 helix 1.18 pae 0.87 i_pae 0.89 con 4.32 i_con 4.73 plddt 0.26 ptm 0.82 i_ptm 0.15 rg 4.44
+13 models [2] recycles 1 hard 0 soft 0.23 temp 1 loss 9.16 helix 0.97 pae 0.84 i_pae 0.88 con 4.15 i_con 4.83 plddt 0.30 ptm 0.82 i_ptm 0.17 rg -0.20
+14 models [4] recycles 1 hard 0 soft 0.25 temp 1 loss 9.65 helix 0.86 pae 0.86 i_pae 0.90 con 4.18 i_con 4.83 plddt 0.29 ptm 0.82 i_ptm 0.14 rg 1.17
+15 models [1] recycles 1 hard 0 soft 0.27 temp 1 loss 11.44 helix 1.19 pae 0.86 i_pae 0.89 con 4.36 i_con 4.91 plddt 0.28 ptm 0.82 i_ptm 0.14 rg 6.58
+16 models [0] recycles 1 hard 0 soft 0.29 temp 1 loss 9.05 helix 0.88 pae 0.84 i_pae 0.89 con 3.74 i_con 5.09 plddt 0.36 ptm 0.81 i_ptm 0.14 rg -0.15
+17 models [1] recycles 1 hard 0 soft 0.31 temp 1 loss 9.12 helix 0.93 pae 0.84 i_pae 0.87 con 4.03 i_con 4.84 plddt 0.31 ptm 0.82 i_ptm 0.17 rg 0.00
+18 models [3] recycles 1 hard 0 soft 0.32 temp 1 loss 8.70 helix 0.99 pae 0.80 i_pae 0.84 con 3.89 i_con 4.60 plddt 0.32 ptm 0.82 i_ptm 0.21 rg -0.02
+19 models [0] recycles 1 hard 0 soft 0.34 temp 1 loss 9.40 helix 0.90 pae 0.86 i_pae 0.92 con 3.69 i_con 5.33 plddt 0.35 ptm 0.81 i_ptm 0.12 rg 0.37
+20 models [0] recycles 1 hard 0 soft 0.36 temp 1 loss 8.89 helix 0.92 pae 0.83 i_pae 0.89 con 3.59 i_con 5.18 plddt 0.37 ptm 0.81 i_ptm 0.14 rg -0.42
+21 models [0] recycles 1 hard 0 soft 0.38 temp 1 loss 8.67 helix 0.88 pae 0.81 i_pae 0.86 con 3.53 i_con 4.92 plddt 0.38 ptm 0.81 i_ptm 0.16 rg -0.11
+22 models [1] recycles 1 hard 0 soft 0.40 temp 1 loss 8.51 helix 0.95 pae 0.80 i_pae 0.85 con 3.57 i_con 4.82 plddt 0.37 ptm 0.82 i_ptm 0.19 rg -0.34
+23 models [2] recycles 1 hard 0 soft 0.41 temp 1 loss 8.58 helix 0.91 pae 0.82 i_pae 0.88 con 3.52 i_con 4.97 plddt 0.37 ptm 0.82 i_ptm 0.15 rg -0.54
+24 models [2] recycles 1 hard 0 soft 0.43 temp 1 loss 8.79 helix 0.94 pae 0.83 i_pae 0.89 con 3.58 i_con 5.04 plddt 0.37 ptm 0.82 i_ptm 0.13 rg -0.27
+25 models [1] recycles 1 hard 0 soft 0.45 temp 1 loss 8.31 helix 0.90 pae 0.79 i_pae 0.86 con 3.05 i_con 4.84 plddt 0.42 ptm 0.82 i_ptm 0.16 rg 0.61
+26 models [2] recycles 1 hard 0 soft 0.47 temp 1 loss 8.29 helix 0.93 pae 0.82 i_pae 0.89 con 3.01 i_con 5.04 plddt 0.44 ptm 0.81 i_ptm 0.13 rg 0.02
+27 models [1] recycles 1 hard 0 soft 0.49 temp 1 loss 8.08 helix 0.93 pae 0.79 i_pae 0.86 con 2.92 i_con 4.89 plddt 0.43 ptm 0.82 i_ptm 0.16 rg 0.16
+28 models [1] recycles 1 hard 0 soft 0.50 temp 1 loss 8.14 helix 0.92 pae 0.79 i_pae 0.85 con 2.97 i_con 4.92 plddt 0.44 ptm 0.82 i_ptm 0.18 rg 0.11
+29 models [0] recycles 1 hard 0 soft 0.52 temp 1 loss 7.50 helix 1.00 pae 0.66 i_pae 0.70 con 3.14 i_con 4.02 plddt 0.47 ptm 0.85 i_ptm 0.36 rg 0.73
+30 models [4] recycles 1 hard 0 soft 0.54 temp 1 loss 8.18 helix 0.98 pae 0.81 i_pae 0.88 con 3.01 i_con 5.03 plddt 0.46 ptm 0.82 i_ptm 0.15 rg -0.23
+31 models [1] recycles 1 hard 0 soft 0.56 temp 1 loss 7.55 helix 0.99 pae 0.76 i_pae 0.82 con 2.67 i_con 4.66 plddt 0.49 ptm 0.83 i_ptm 0.21 rg 0.14
+32 models [4] recycles 1 hard 0 soft 0.58 temp 1 loss 8.04 helix 0.98 pae 0.81 i_pae 0.89 con 2.60 i_con 5.04 plddt 0.50 ptm 0.81 i_ptm 0.14 rg 0.64
+33 models [0] recycles 1 hard 0 soft 0.59 temp 1 loss 8.38 helix 1.02 pae 0.81 i_pae 0.89 con 2.62 i_con 5.17 plddt 0.53 ptm 0.81 i_ptm 0.14 rg 1.29
+34 models [4] recycles 1 hard 0 soft 0.61 temp 1 loss 7.84 helix 1.05 pae 0.79 i_pae 0.88 con 2.37 i_con 5.01 plddt 0.56 ptm 0.82 i_ptm 0.14 rg 0.92
+35 models [0] recycles 1 hard 0 soft 0.63 temp 1 loss 7.61 helix 1.09 pae 0.77 i_pae 0.84 con 2.49 i_con 4.80 plddt 0.52 ptm 0.81 i_ptm 0.16 rg 0.52
+36 models [1] recycles 1 hard 0 soft 0.65 temp 1 loss 7.79 helix 1.05 pae 0.80 i_pae 0.88 con 2.46 i_con 4.96 plddt 0.51 ptm 0.81 i_ptm 0.14 rg 0.64
+37 models [0] recycles 1 hard 0 soft 0.67 temp 1 loss 7.67 helix 1.07 pae 0.74 i_pae 0.81 con 2.92 i_con 4.54 plddt 0.49 ptm 0.82 i_ptm 0.20 rg 0.23
+38 models [1] recycles 1 hard 0 soft 0.68 temp 1 loss 7.38 helix 1.10 pae 0.74 i_pae 0.82 con 2.40 i_con 4.74 plddt 0.54 ptm 0.82 i_ptm 0.20 rg 0.34
+39 models [2] recycles 1 hard 0 soft 0.70 temp 1 loss 7.39 helix 1.10 pae 0.77 i_pae 0.86 con 2.23 i_con 4.93 plddt 0.57 ptm 0.82 i_ptm 0.15 rg 0.25
+40 models [0] recycles 1 hard 0 soft 0.72 temp 1 loss 7.27 helix 1.23 pae 0.75 i_pae 0.84 con 2.16 i_con 4.83 plddt 0.60 ptm 0.82 i_ptm 0.18 rg 0.62
+41 models [0] recycles 1 hard 0 soft 0.74 temp 1 loss 6.69 helix 1.22 pae 0.71 i_pae 0.79 con 2.08 i_con 4.46 plddt 0.57 ptm 0.82 i_ptm 0.21 rg 0.21
+42 models [4] recycles 1 hard 0 soft 0.76 temp 1 loss 7.53 helix 1.09 pae 0.77 i_pae 0.86 con 2.24 i_con 4.93 plddt 0.58 ptm 0.81 i_ptm 0.15 rg 0.68
+43 models [3] recycles 1 hard 0 soft 0.77 temp 1 loss 7.62 helix 1.17 pae 0.79 i_pae 0.88 con 2.18 i_con 5.09 plddt 0.59 ptm 0.81 i_ptm 0.13 rg 0.69
+44 models [3] recycles 1 hard 0 soft 0.79 temp 1 loss 7.43 helix 1.14 pae 0.77 i_pae 0.86 con 2.19 i_con 4.97 plddt 0.59 ptm 0.81 i_ptm 0.15 rg 0.43
+45 models [1] recycles 1 hard 0 soft 0.81 temp 1 loss 6.89 helix 1.21 pae 0.73 i_pae 0.81 con 2.12 i_con 4.60 plddt 0.60 ptm 0.83 i_ptm 0.22 rg 0.28
+46 models [1] recycles 1 hard 0 soft 0.83 temp 1 loss 7.30 helix 1.26 pae 0.77 i_pae 0.86 con 2.04 i_con 5.01 plddt 0.59 ptm 0.81 i_ptm 0.15 rg 0.50
+47 models [0] recycles 1 hard 0 soft 0.85 temp 1 loss 7.09 helix 1.14 pae 0.74 i_pae 0.82 con 2.26 i_con 4.63 plddt 0.54 ptm 0.82 i_ptm 0.19 rg 0.24
+48 models [2] recycles 1 hard 0 soft 0.86 temp 1 loss 7.34 helix 1.13 pae 0.78 i_pae 0.86 con 2.25 i_con 4.94 plddt 0.58 ptm 0.82 i_ptm 0.14 rg -0.00
+49 models [1] recycles 1 hard 0 soft 0.88 temp 1 loss 9.60 helix 1.20 pae 0.83 i_pae 0.86 con 4.02 i_con 4.75 plddt 0.30 ptm 0.83 i_ptm 0.17 rg 2.19
+50 models [3] recycles 1 hard 0 soft 0.90 temp 1 loss 7.61 helix 1.11 pae 0.77 i_pae 0.85 con 2.45 i_con 4.96 plddt 0.57 ptm 0.81 i_ptm 0.17 rg 0.18
+Initial trajectory pLDDT too low to continue: 0.57
+Trajectory starting confidence low, skipping analysis and MPNN optimisation
+
+Starting trajectory took: 0 hours, 18 minutes, 47 seconds
+
+Starting trajectory: tnfa_smoke_l82_s52133
+Stage 1: Test Logits
+1 models [0] recycles 1 hard 0 soft 0.02 temp 1 loss 16.79 helix 2.11 pae 0.91 i_pae 0.93 con 4.95 i_con 4.98 plddt 0.23 ptm 0.80 i_ptm 0.12 rg 23.04
+2 models [2] recycles 1 hard 0 soft 0.04 temp 1 loss 12.01 helix 1.17 pae 0.89 i_pae 0.92 con 4.62 i_con 4.82 plddt 0.25 ptm 0.81 i_ptm 0.15 rg 7.86
+3 models [0] recycles 1 hard 0 soft 0.05 temp 1 loss 13.04 helix 0.49 pae 0.86 i_pae 0.92 con 4.78 i_con 5.34 plddt 0.42 ptm 0.80 i_ptm 0.14 rg 8.43
+4 models [0] recycles 1 hard 0 soft 0.07 temp 1 loss 12.80 helix 0.62 pae 0.86 i_pae 0.90 con 4.61 i_con 5.07 plddt 0.35 ptm 0.81 i_ptm 0.15 rg 9.22
+5 models [2] recycles 1 hard 0 soft 0.09 temp 1 loss 12.37 helix 1.18 pae 0.86 i_pae 0.88 con 4.52 i_con 4.61 plddt 0.25 ptm 0.81 i_ptm 0.18 rg 10.16
+6 models [2] recycles 1 hard 0 soft 0.11 temp 1 loss 9.62 helix 0.82 pae 0.85 i_pae 0.88 con 4.28 i_con 4.88 plddt 0.30 ptm 0.81 i_ptm 0.17 rg 0.57
+7 models [1] recycles 1 hard 0 soft 0.13 temp 1 loss 10.81 helix 0.90 pae 0.86 i_pae 0.89 con 4.37 i_con 4.95 plddt 0.29 ptm 0.81 i_ptm 0.16 rg 4.08
+8 models [3] recycles 1 hard 0 soft 0.14 temp 1 loss 10.01 helix 0.62 pae 0.83 i_pae 0.89 con 3.82 i_con 5.02 plddt 0.37 ptm 0.81 i_ptm 0.16 rg 2.76
+9 models [2] recycles 1 hard 0 soft 0.16 temp 1 loss 10.23 helix 1.10 pae 0.87 i_pae 0.89 con 4.39 i_con 4.75 plddt 0.25 ptm 0.81 i_ptm 0.17 rg 2.88
+10 models [3] recycles 1 hard 0 soft 0.18 temp 1 loss 10.47 helix 0.70 pae 0.84 i_pae 0.90 con 3.87 i_con 5.08 plddt 0.36 ptm 0.80 i_ptm 0.15 rg 3.99
+11 models [2] recycles 1 hard 0 soft 0.20 temp 1 loss 10.11 helix 0.46 pae 0.83 i_pae 0.91 con 3.50 i_con 5.20 plddt 0.46 ptm 0.80 i_ptm 0.13 rg 3.44
+12 models [3] recycles 1 hard 0 soft 0.22 temp 1 loss 9.90 helix 0.66 pae 0.82 i_pae 0.88 con 3.84 i_con 4.91 plddt 0.38 ptm 0.81 i_ptm 0.17 rg 2.75
+13 models [4] recycles 1 hard 0 soft 0.23 temp 1 loss 10.01 helix 0.46 pae 0.81 i_pae 0.89 con 3.24 i_con 5.11 plddt 0.48 ptm 0.80 i_ptm 0.13 rg 4.28
+14 models [2] recycles 1 hard 0 soft 0.25 temp 1 loss 9.83 helix 0.55 pae 0.82 i_pae 0.89 con 3.48 i_con 5.06 plddt 0.44 ptm 0.80 i_ptm 0.13 rg 3.12
+15 models [4] recycles 1 hard 0 soft 0.27 temp 1 loss 9.67 helix 0.47 pae 0.78 i_pae 0.87 con 3.17 i_con 4.95 plddt 0.48 ptm 0.80 i_ptm 0.15 rg 3.99
+16 models [4] recycles 1 hard 0 soft 0.29 temp 1 loss 9.49 helix 0.46 pae 0.78 i_pae 0.88 con 2.52 i_con 5.04 plddt 0.57 ptm 0.80 i_ptm 0.14 rg 5.30
+17 models [3] recycles 1 hard 0 soft 0.31 temp 1 loss 9.88 helix 0.75 pae 0.82 i_pae 0.88 con 3.83 i_con 4.90 plddt 0.36 ptm 0.80 i_ptm 0.16 rg 2.82
+18 models [2] recycles 1 hard 0 soft 0.32 temp 1 loss 9.31 helix 0.43 pae 0.79 i_pae 0.89 con 2.45 i_con 5.13 plddt 0.61 ptm 0.80 i_ptm 0.14 rg 4.57
+19 models [1] recycles 1 hard 0 soft 0.34 temp 1 loss 9.24 helix 0.47 pae 0.76 i_pae 0.87 con 2.37 i_con 4.95 plddt 0.60 ptm 0.80 i_ptm 0.15 rg 5.27
+20 models [3] recycles 1 hard 0 soft 0.36 temp 1 loss 9.11 helix 0.47 pae 0.77 i_pae 0.88 con 2.30 i_con 5.07 plddt 0.60 ptm 0.80 i_ptm 0.14 rg 4.67
+21 models [1] recycles 1 hard 0 soft 0.38 temp 1 loss 8.84 helix 0.42 pae 0.71 i_pae 0.81 con 2.17 i_con 4.75 plddt 0.64 ptm 0.81 i_ptm 0.21 rg 5.37
+22 models [3] recycles 1 hard 0 soft 0.40 temp 1 loss 7.33 helix 0.44 pae 0.41 i_pae 0.46 con 2.08 i_con 3.26 plddt 0.79 ptm 0.88 i_ptm 0.62 rg 6.24
+23 models [4] recycles 1 hard 0 soft 0.41 temp 1 loss 9.17 helix 0.48 pae 0.77 i_pae 0.88 con 2.40 i_con 4.96 plddt 0.59 ptm 0.80 i_ptm 0.14 rg 4.94
+24 models [3] recycles 1 hard 0 soft 0.43 temp 1 loss 9.20 helix 0.48 pae 0.77 i_pae 0.87 con 2.57 i_con 5.03 plddt 0.55 ptm 0.81 i_ptm 0.15 rg 4.22
+25 models [2] recycles 1 hard 0 soft 0.45 temp 1 loss 9.03 helix 0.46 pae 0.78 i_pae 0.89 con 2.30 i_con 5.09 plddt 0.62 ptm 0.81 i_ptm 0.14 rg 4.30
+26 models [0] recycles 1 hard 0 soft 0.47 temp 1 loss 8.49 helix 0.46 pae 0.70 i_pae 0.79 con 2.13 i_con 4.59 plddt 0.61 ptm 0.81 i_ptm 0.24 rg 4.93
+27 models [3] recycles 1 hard 0 soft 0.49 temp 1 loss 8.12 helix 0.47 pae 0.60 i_pae 0.68 con 2.17 i_con 3.95 plddt 0.70 ptm 0.84 i_ptm 0.37 rg 5.89
+28 models [3] recycles 1 hard 0 soft 0.50 temp 1 loss 7.17 helix 0.49 pae 0.37 i_pae 0.41 con 2.05 i_con 3.13 plddt 0.82 ptm 0.88 i_ptm 0.67 rg 6.36
+29 models [2] recycles 1 hard 0 soft 0.52 temp 1 loss 8.95 helix 0.44 pae 0.78 i_pae 0.89 con 2.13 i_con 5.14 plddt 0.64 ptm 0.80 i_ptm 0.13 rg 4.43
+30 models [1] recycles 1 hard 0 soft 0.54 temp 1 loss 8.10 helix 0.48 pae 0.53 i_pae 0.59 con 2.28 i_con 3.86 plddt 0.70 ptm 0.85 i_ptm 0.48 rg 5.92
+31 models [2] recycles 1 hard 0 soft 0.56 temp 1 loss 8.73 helix 0.45 pae 0.73 i_pae 0.83 con 2.20 i_con 4.78 plddt 0.65 ptm 0.81 i_ptm 0.19 rg 4.76
+32 models [2] recycles 1 hard 0 soft 0.58 temp 1 loss 7.92 helix 0.48 pae 0.58 i_pae 0.66 con 2.09 i_con 3.92 plddt 0.72 ptm 0.84 i_ptm 0.39 rg 5.68
+33 models [1] recycles 1 hard 0 soft 0.59 temp 1 loss 7.47 helix 0.50 pae 0.47 i_pae 0.53 con 1.97 i_con 3.48 plddt 0.75 ptm 0.86 i_ptm 0.55 rg 6.26
+34 models [3] recycles 1 hard 0 soft 0.61 temp 1 loss 7.13 helix 0.51 pae 0.40 i_pae 0.45 con 1.97 i_con 3.18 plddt 0.80 ptm 0.88 i_ptm 0.62 rg 6.30
+35 models [3] recycles 1 hard 0 soft 0.63 temp 1 loss 6.72 helix 0.54 pae 0.27 i_pae 0.29 con 2.07 i_con 2.72 plddt 0.86 ptm 0.91 i_ptm 0.82 rg 6.43
+36 models [0] recycles 1 hard 0 soft 0.65 temp 1 loss 6.89 helix 0.57 pae 0.32 i_pae 0.36 con 2.01 i_con 2.89 plddt 0.84 ptm 0.89 i_ptm 0.73 rg 6.54
+37 models [3] recycles 1 hard 0 soft 0.67 temp 1 loss 6.62 helix 0.55 pae 0.26 i_pae 0.29 con 2.04 i_con 2.67 plddt 0.86 ptm 0.91 i_ptm 0.82 rg 6.42
+38 models [3] recycles 1 hard 0 soft 0.68 temp 1 loss 6.79 helix 0.47 pae 0.28 i_pae 0.31 con 2.10 i_con 2.80 plddt 0.84 ptm 0.91 i_ptm 0.80 rg 6.21
+39 models [2] recycles 1 hard 0 soft 0.70 temp 1 loss 7.43 helix 0.50 pae 0.45 i_pae 0.50 con 2.11 i_con 3.28 plddt 0.79 ptm 0.87 i_ptm 0.57 rg 6.38
+40 models [0] recycles 1 hard 0 soft 0.72 temp 1 loss 7.00 helix 0.50 pae 0.34 i_pae 0.38 con 2.07 i_con 2.92 plddt 0.83 ptm 0.89 i_ptm 0.71 rg 6.53
+41 models [2] recycles 1 hard 0 soft 0.74 temp 1 loss 7.39 helix 0.47 pae 0.45 i_pae 0.50 con 2.03 i_con 3.34 plddt 0.79 ptm 0.87 i_ptm 0.56 rg 6.30
+42 models [0] recycles 1 hard 0 soft 0.76 temp 1 loss 6.77 helix 0.50 pae 0.29 i_pae 0.32 con 1.96 i_con 2.78 plddt 0.86 ptm 0.91 i_ptm 0.78 rg 6.69
+43 models [2] recycles 1 hard 0 soft 0.77 temp 1 loss 6.92 helix 0.55 pae 0.30 i_pae 0.33 con 2.08 i_con 2.82 plddt 0.87 ptm 0.91 i_ptm 0.77 rg 6.68
+44 models [3] recycles 1 hard 0 soft 0.79 temp 1 loss 6.55 helix 0.60 pae 0.25 i_pae 0.28 con 2.00 i_con 2.58 plddt 0.88 ptm 0.92 i_ptm 0.85 rg 6.65
+45 models [1] recycles 1 hard 0 soft 0.81 temp 1 loss 9.07 helix 0.53 pae 0.77 i_pae 0.87 con 2.49 i_con 4.99 plddt 0.51 ptm 0.81 i_ptm 0.15 rg 4.22
+46 models [1] recycles 1 hard 0 soft 0.83 temp 1 loss 8.23 helix 0.45 pae 0.68 i_pae 0.78 con 1.91 i_con 4.29 plddt 0.68 ptm 0.82 i_ptm 0.26 rg 5.83
+47 models [2] recycles 1 hard 0 soft 0.85 temp 1 loss 7.62 helix 0.44 pae 0.54 i_pae 0.61 con 2.04 i_con 3.58 plddt 0.75 ptm 0.85 i_ptm 0.43 rg 5.99
+48 models [0] recycles 1 hard 0 soft 0.86 temp 1 loss 6.53 helix 0.58 pae 0.29 i_pae 0.32 con 1.88 i_con 2.70 plddt 0.86 ptm 0.90 i_ptm 0.77 rg 6.50
+49 models [1] recycles 1 hard 0 soft 0.88 temp 1 loss 6.94 helix 0.51 pae 0.38 i_pae 0.43 con 1.89 i_con 2.99 plddt 0.82 ptm 0.88 i_ptm 0.65 rg 6.61
+50 models [0] recycles 1 hard 0 soft 0.90 temp 1 loss 6.72 helix 0.51 pae 0.30 i_pae 0.33 con 1.95 i_con 2.74 plddt 0.85 ptm 0.90 i_ptm 0.76 rg 6.70
+Initial trajectory pLDDT good, continuing: 0.86
+Stage 1: Additional Logits Optimisation
+51 models [3] recycles 1 hard 0 soft 0.04 temp 1 loss 6.08 helix 0.55 pae 0.22 i_pae 0.24 con 1.79 i_con 2.33 plddt 0.91 ptm 0.92 i_ptm 0.88 rg 6.66
+52 models [3] recycles 1 hard 0 soft 0.08 temp 1 loss 5.95 helix 0.56 pae 0.21 i_pae 0.23 con 1.72 i_con 2.27 plddt 0.92 ptm 0.92 i_ptm 0.88 rg 6.69
+53 models [3] recycles 1 hard 0 soft 0.12 temp 1 loss 5.95 helix 0.54 pae 0.22 i_pae 0.24 con 1.70 i_con 2.29 plddt 0.92 ptm 0.92 i_ptm 0.88 rg 6.64
+54 models [3] recycles 1 hard 0 soft 0.16 temp 1 loss 5.94 helix 0.48 pae 0.22 i_pae 0.24 con 1.68 i_con 2.26 plddt 0.92 ptm 0.92 i_ptm 0.89 rg 6.74
+55 models [1] recycles 1 hard 0 soft 0.20 temp 1 loss 5.88 helix 0.60 pae 0.22 i_pae 0.24 con 1.67 i_con 2.29 plddt 0.91 ptm 0.92 i_ptm 0.87 rg 6.59
+56 models [4] recycles 1 hard 0 soft 0.24 temp 1 loss 10.42 helix 0.79 pae 0.84 i_pae 0.87 con 4.49 i_con 4.69 plddt 0.27 ptm 0.81 i_ptm 0.16 rg 3.14
+57 models [1] recycles 1 hard 0 soft 0.28 temp 1 loss 6.42 helix 0.56 pae 0.34 i_pae 0.38 con 1.74 i_con 2.66 plddt 0.85 ptm 0.89 i_ptm 0.71 rg 6.62
+58 models [4] recycles 1 hard 0 soft 0.32 temp 1 loss 6.06 helix 0.56 pae 0.22 i_pae 0.24 con 1.77 i_con 2.32 plddt 0.91 ptm 0.92 i_ptm 0.87 rg 6.72
+59 models [2] recycles 1 hard 0 soft 0.36 temp 1 loss 6.20 helix 0.53 pae 0.25 i_pae 0.28 con 1.74 i_con 2.47 plddt 0.89 ptm 0.91 i_ptm 0.83 rg 6.69
+60 models [0] recycles 1 hard 0 soft 0.40 temp 1 loss 5.98 helix 0.61 pae 0.22 i_pae 0.24 con 1.74 i_con 2.32 plddt 0.91 ptm 0.92 i_ptm 0.87 rg 6.57
+61 models [2] recycles 1 hard 0 soft 0.44 temp 1 loss 6.08 helix 0.55 pae 0.22 i_pae 0.24 con 1.75 i_con 2.33 plddt 0.91 ptm 0.92 i_ptm 0.87 rg 6.79
+62 models [4] recycles 1 hard 0 soft 0.48 temp 1 loss 5.99 helix 0.59 pae 0.22 i_pae 0.24 con 1.72 i_con 2.33 plddt 0.91 ptm 0.92 i_ptm 0.87 rg 6.63
+63 models [0] recycles 1 hard 0 soft 0.52 temp 1 loss 6.07 helix 0.58 pae 0.23 i_pae 0.25 con 1.74 i_con 2.41 plddt 0.90 ptm 0.92 i_ptm 0.86 rg 6.52
+64 models [0] recycles 1 hard 0 soft 0.56 temp 1 loss 5.89 helix 0.59 pae 0.21 i_pae 0.23 con 1.72 i_con 2.22 plddt 0.91 ptm 0.92 i_ptm 0.88 rg 6.69
+65 models [4] recycles 1 hard 0 soft 0.60 temp 1 loss 6.18 helix 0.57 pae 0.24 i_pae 0.26 con 1.75 i_con 2.41 plddt 0.89 ptm 0.92 i_ptm 0.83 rg 6.82
+66 models [1] recycles 1 hard 0 soft 0.64 temp 1 loss 5.83 helix 0.69 pae 0.21 i_pae 0.23 con 1.67 i_con 2.23 plddt 0.91 ptm 0.92 i_ptm 0.88 rg 6.71
+67 models [0] recycles 1 hard 0 soft 0.68 temp 1 loss 6.01 helix 0.59 pae 0.22 i_pae 0.24 con 1.74 i_con 2.31 plddt 0.91 ptm 0.92 i_ptm 0.87 rg 6.69
+68 models [4] recycles 1 hard 0 soft 0.72 temp 1 loss 6.10 helix 0.62 pae 0.22 i_pae 0.24 con 1.78 i_con 2.35 plddt 0.91 ptm 0.92 i_ptm 0.87 rg 6.76
+69 models [2] recycles 1 hard 0 soft 0.76 temp 1 loss 5.98 helix 0.59 pae 0.21 i_pae 0.23 con 1.73 i_con 2.26 plddt 0.92 ptm 0.92 i_ptm 0.88 rg 6.79
+70 models [2] recycles 1 hard 0 soft 0.80 temp 1 loss 6.21 helix 0.62 pae 0.22 i_pae 0.24 con 1.82 i_con 2.39 plddt 0.91 ptm 0.92 i_ptm 0.87 rg 6.83
+71 models [2] recycles 1 hard 0 soft 0.84 temp 1 loss 9.12 helix 0.44 pae 0.77 i_pae 0.88 con 2.10 i_con 5.15 plddt 0.65 ptm 0.80 i_ptm 0.14 rg 5.12
+72 models [2] recycles 1 hard 0 soft 0.88 temp 1 loss 6.50 helix 0.53 pae 0.25 i_pae 0.27 con 1.89 i_con 2.59 plddt 0.88 ptm 0.92 i_ptm 0.84 rg 6.78
+73 models [4] recycles 1 hard 0 soft 0.92 temp 1 loss 6.12 helix 0.55 pae 0.23 i_pae 0.25 con 1.82 i_con 2.32 plddt 0.89 ptm 0.92 i_ptm 0.86 rg 6.71
+74 models [3] recycles 1 hard 0 soft 0.96 temp 1 loss 6.23 helix 0.59 pae 0.23 i_pae 0.24 con 1.84 i_con 2.40 plddt 0.90 ptm 0.92 i_ptm 0.87 rg 6.76
+75 models [2] recycles 1 hard 0 soft 1 temp 1 loss 10.55 helix 1.18 pae 0.86 i_pae 0.89 con 4.47 i_con 4.83 plddt 0.26 ptm 0.81 i_ptm 0.15 rg 3.49
+Optimised logit trajectory pLDDT: 0.91
+Stage 2: Softmax Optimisation
+76 models [1] recycles 1 hard 0 soft 1 temp 0.96 loss 12.43 helix 1.39 pae 0.86 i_pae 0.88 con 4.60 i_con 4.80 plddt 0.24 ptm 0.81 i_ptm 0.17 rg 9.68
+77 models [0] recycles 1 hard 0 soft 1 temp 0.91 loss 6.19 helix 0.60 pae 0.22 i_pae 0.24 con 1.81 i_con 2.43 plddt 0.90 ptm 0.92 i_ptm 0.87 rg 6.65
+78 models [3] recycles 1 hard 0 soft 1 temp 0.87 loss 8.12 helix 0.43 pae 0.63 i_pae 0.71 con 1.99 i_con 4.08 plddt 0.69 ptm 0.83 i_ptm 0.30 rg 5.98
+79 models [1] recycles 1 hard 0 soft 1 temp 0.83 loss 6.59 helix 0.56 pae 0.29 i_pae 0.31 con 1.89 i_con 2.71 plddt 0.86 ptm 0.90 i_ptm 0.78 rg 6.61
+80 models [1] recycles 1 hard 0 soft 1 temp 0.79 loss 6.21 helix 0.61 pae 0.25 i_pae 0.27 con 1.77 i_con 2.47 plddt 0.88 ptm 0.91 i_ptm 0.83 rg 6.66
+81 models [3] recycles 1 hard 0 soft 1 temp 0.75 loss 6.68 helix 0.64 pae 0.29 i_pae 0.32 con 1.85 i_con 2.82 plddt 0.87 ptm 0.91 i_ptm 0.78 rg 6.74
+82 models [0] recycles 1 hard 0 soft 1 temp 0.72 loss 6.29 helix 0.64 pae 0.24 i_pae 0.27 con 1.83 i_con 2.54 plddt 0.89 ptm 0.91 i_ptm 0.84 rg 6.57
+83 models [1] recycles 1 hard 0 soft 1 temp 0.68 loss 6.41 helix 0.60 pae 0.27 i_pae 0.30 con 1.79 i_con 2.64 plddt 0.88 ptm 0.90 i_ptm 0.78 rg 6.65
+84 models [3] recycles 1 hard 0 soft 1 temp 0.64 loss 6.20 helix 0.58 pae 0.23 i_pae 0.25 con 1.78 i_con 2.42 plddt 0.91 ptm 0.92 i_ptm 0.87 rg 6.79
+85 models [2] recycles 1 hard 0 soft 1 temp 0.61 loss 9.16 helix 0.48 pae 0.77 i_pae 0.88 con 2.14 i_con 5.14 plddt 0.66 ptm 0.80 i_ptm 0.14 rg 5.16
+86 models [3] recycles 1 hard 0 soft 1 temp 0.58 loss 6.20 helix 0.64 pae 0.24 i_pae 0.26 con 1.78 i_con 2.45 plddt 0.90 ptm 0.92 i_ptm 0.86 rg 6.75
+87 models [3] recycles 1 hard 0 soft 1 temp 0.54 loss 6.12 helix 0.65 pae 0.23 i_pae 0.25 con 1.75 i_con 2.42 plddt 0.91 ptm 0.92 i_ptm 0.87 rg 6.72
+88 models [2] recycles 1 hard 0 soft 1 temp 0.51 loss 7.83 helix 0.54 pae 0.60 i_pae 0.68 con 1.92 i_con 3.91 plddt 0.73 ptm 0.83 i_ptm 0.34 rg 5.96
+89 models [0] recycles 1 hard 0 soft 1 temp 0.48 loss 6.30 helix 0.63 pae 0.25 i_pae 0.27 con 1.78 i_con 2.55 plddt 0.88 ptm 0.91 i_ptm 0.83 rg 6.69
+90 models [1] recycles 1 hard 0 soft 1 temp 0.45 loss 7.42 helix 0.58 pae 0.51 i_pae 0.58 con 1.82 i_con 3.56 plddt 0.75 ptm 0.85 i_ptm 0.46 rg 6.32
+91 models [2] recycles 1 hard 0 soft 1 temp 0.42 loss 6.15 helix 0.67 pae 0.23 i_pae 0.25 con 1.80 i_con 2.43 plddt 0.90 ptm 0.92 i_ptm 0.86 rg 6.62
+92 models [4] recycles 1 hard 0 soft 1 temp 0.39 loss 6.35 helix 0.64 pae 0.26 i_pae 0.28 con 1.83 i_con 2.56 plddt 0.88 ptm 0.91 i_ptm 0.81 rg 6.67
+93 models [2] recycles 1 hard 0 soft 1 temp 0.37 loss 7.65 helix 0.53 pae 0.53 i_pae 0.60 con 1.94 i_con 3.74 plddt 0.73 ptm 0.84 i_ptm 0.43 rg 6.00
+94 models [2] recycles 1 hard 0 soft 1 temp 0.34 loss 9.05 helix 0.54 pae 0.77 i_pae 0.88 con 1.95 i_con 5.11 plddt 0.71 ptm 0.80 i_ptm 0.14 rg 5.61
+95 models [4] recycles 1 hard 0 soft 1 temp 0.32 loss 9.45 helix 0.67 pae 0.78 i_pae 0.85 con 3.20 i_con 4.86 plddt 0.45 ptm 0.81 i_ptm 0.18 rg 3.67
+96 models [2] recycles 1 hard 0 soft 1 temp 0.29 loss 7.87 helix 0.54 pae 0.58 i_pae 0.66 con 1.93 i_con 3.91 plddt 0.75 ptm 0.84 i_ptm 0.36 rg 6.13
+97 models [3] recycles 1 hard 0 soft 1 temp 0.27 loss 6.71 helix 0.58 pae 0.37 i_pae 0.41 con 1.75 i_con 2.96 plddt 0.84 ptm 0.89 i_ptm 0.66 rg 6.51
+98 models [2] recycles 1 hard 0 soft 1 temp 0.25 loss 8.66 helix 0.53 pae 0.72 i_pae 0.82 con 1.93 i_con 4.82 plddt 0.72 ptm 0.81 i_ptm 0.19 rg 5.46
+99 models [4] recycles 1 hard 0 soft 1 temp 0.23 loss 7.83 helix 0.53 pae 0.57 i_pae 0.65 con 1.88 i_con 3.90 plddt 0.72 ptm 0.83 i_ptm 0.37 rg 6.21
+100 models [4] recycles 1 hard 0 soft 1 temp 0.21 loss 6.82 helix 0.59 pae 0.34 i_pae 0.37 con 1.89 i_con 2.97 plddt 0.83 ptm 0.89 i_ptm 0.69 rg 6.45
+101 models [1] recycles 1 hard 0 soft 1 temp 0.19 loss 8.84 helix 0.50 pae 0.72 i_pae 0.83 con 2.01 i_con 4.83 plddt 0.68 ptm 0.81 i_ptm 0.18 rg 5.70
+102 models [0] recycles 1 hard 0 soft 1 temp 0.17 loss 8.84 helix 0.58 pae 0.72 i_pae 0.81 con 2.05 i_con 4.89 plddt 0.68 ptm 0.81 i_ptm 0.20 rg 5.45
+103 models [1] recycles 1 hard 0 soft 1 temp 0.15 loss 9.05 helix 0.55 pae 0.76 i_pae 0.87 con 1.95 i_con 5.25 plddt 0.68 ptm 0.80 i_ptm 0.15 rg 5.13
+104 models [1] recycles 1 hard 0 soft 1 temp 0.14 loss 8.97 helix 0.53 pae 0.75 i_pae 0.86 con 1.87 i_con 5.09 plddt 0.65 ptm 0.80 i_ptm 0.16 rg 5.67
+105 models [0] recycles 1 hard 0 soft 1 temp 0.12 loss 8.57 helix 0.60 pae 0.70 i_pae 0.80 con 1.88 i_con 4.72 plddt 0.69 ptm 0.80 i_ptm 0.19 rg 5.74
+106 models [0] recycles 1 hard 0 soft 1 temp 0.11 loss 7.28 helix 0.55 pae 0.42 i_pae 0.48 con 1.89 i_con 3.38 plddt 0.79 ptm 0.87 i_ptm 0.56 rg 6.39
+107 models [2] recycles 1 hard 0 soft 1 temp 0.09 loss 9.16 helix 0.57 pae 0.78 i_pae 0.89 con 2.16 i_con 5.27 plddt 0.68 ptm 0.80 i_ptm 0.14 rg 4.76
+108 models [0] recycles 1 hard 0 soft 1 temp 0.08 loss 6.72 helix 0.57 pae 0.33 i_pae 0.37 con 1.84 i_con 2.89 plddt 0.83 ptm 0.89 i_ptm 0.70 rg 6.51
+109 models [4] recycles 1 hard 0 soft 1 temp 0.07 loss 8.13 helix 0.56 pae 0.63 i_pae 0.71 con 1.98 i_con 4.09 plddt 0.70 ptm 0.82 i_ptm 0.31 rg 6.14
+110 models [4] recycles 1 hard 0 soft 1 temp 0.06 loss 8.40 helix 0.52 pae 0.68 i_pae 0.78 con 1.94 i_con 4.41 plddt 0.69 ptm 0.82 i_ptm 0.23 rg 5.96
+111 models [1] recycles 1 hard 0 soft 1 temp 0.05 loss 7.22 helix 0.61 pae 0.44 i_pae 0.49 con 1.91 i_con 3.34 plddt 0.78 ptm 0.86 i_ptm 0.55 rg 6.28
+112 models [4] recycles 1 hard 0 soft 1 temp 0.04 loss 7.90 helix 0.56 pae 0.59 i_pae 0.67 con 1.98 i_con 3.93 plddt 0.69 ptm 0.83 i_ptm 0.34 rg 5.94
+113 models [4] recycles 1 hard 0 soft 1 temp 0.03 loss 8.22 helix 0.55 pae 0.66 i_pae 0.75 con 1.95 i_con 4.22 plddt 0.69 ptm 0.81 i_ptm 0.27 rg 6.05
+114 models [0] recycles 1 hard 0 soft 1 temp 0.03 loss 9.91 helix 0.82 pae 0.86 i_pae 0.92 con 3.45 i_con 5.49 plddt 0.41 ptm 0.80 i_ptm 0.12 rg 2.27
+115 models [2] recycles 1 hard 0 soft 1 temp 0.02 loss 7.92 helix 0.55 pae 0.60 i_pae 0.68 con 2.00 i_con 3.95 plddt 0.76 ptm 0.83 i_ptm 0.33 rg 5.89
+116 models [3] recycles 1 hard 0 soft 1 temp 0.02 loss 7.75 helix 0.60 pae 0.57 i_pae 0.65 con 1.93 i_con 3.81 plddt 0.76 ptm 0.84 i_ptm 0.39 rg 6.10
+117 models [4] recycles 1 hard 0 soft 1 temp 0.01 loss 9.55 helix 0.59 pae 0.80 i_pae 0.89 con 2.47 i_con 5.27 plddt 0.56 ptm 0.80 i_ptm 0.13 rg 4.95
+118 models [0] recycles 1 hard 0 soft 1 temp 0.01 loss 6.35 helix 0.66 pae 0.25 i_pae 0.27 con 1.79 i_con 2.60 plddt 0.88 ptm 0.91 i_ptm 0.83 rg 6.70
+119 models [1] recycles 1 hard 0 soft 1 temp 0.01 loss 9.50 helix 0.55 pae 0.78 i_pae 0.87 con 2.51 i_con 5.23 plddt 0.56 ptm 0.80 i_ptm 0.14 rg 4.77
+120 models [2] recycles 1 hard 0 soft 1 temp 0.01 loss 8.24 helix 0.56 pae 0.66 i_pae 0.75 con 2.02 i_con 4.23 plddt 0.72 ptm 0.82 i_ptm 0.25 rg 5.84
+Softmax trajectory pLDDT good, continuing: 0.91
+Stage 3: One-hot Optimisation
+121 models [3] recycles 1 hard 1 soft 1 temp 0.01 loss 6.18 helix 0.65 pae 0.23 i_pae 0.25 con 1.75 i_con 2.51 plddt 0.89 ptm 0.92 i_ptm 0.86 rg 6.62
+122 models [1] recycles 1 hard 1 soft 1 temp 0.01 loss 7.73 helix 0.58 pae 0.59 i_pae 0.67 con 1.83 i_con 3.75 plddt 0.71 ptm 0.84 i_ptm 0.37 rg 6.56
+123 models [3] recycles 1 hard 1 soft 1 temp 0.01 loss 6.14 helix 0.61 pae 0.23 i_pae 0.25 con 1.75 i_con 2.45 plddt 0.89 ptm 0.92 i_ptm 0.87 rg 6.64
+124 models [4] recycles 1 hard 1 soft 1 temp 0.01 loss 8.67 helix 0.52 pae 0.69 i_pae 0.79 con 1.90 i_con 4.65 plddt 0.62 ptm 0.81 i_ptm 0.21 rg 6.13
+125 models [0] recycles 1 hard 1 soft 1 temp 0.01 loss 7.64 helix 0.56 pae 0.55 i_pae 0.63 con 1.86 i_con 3.67 plddt 0.69 ptm 0.84 i_ptm 0.41 rg 6.43
+One-hot trajectory pLDDT good, continuing: 0.89
+Stage 4: PSSM Semigreedy Optimisation
+Running semigreedy optimization...
+126 models [2] recycles 1 hard 1 soft 0 temp 1 loss 9.21 helix 0.47 pae 0.76 i_pae 0.87 con 1.99 i_con 5.17 plddt 0.68 ptm 0.80 i_ptm 0.15 rg 5.77
+127 models [2] recycles 1 hard 1 soft 0 temp 1 loss 9.06 helix 0.50 pae 0.75 i_pae 0.86 con 1.96 i_con 5.08 plddt 0.68 ptm 0.81 i_ptm 0.16 rg 5.67
+128 models [4] recycles 1 hard 1 soft 0 temp 1 loss 9.27 helix 0.51 pae 0.74 i_pae 0.85 con 2.08 i_con 5.12 plddt 0.61 ptm 0.81 i_ptm 0.16 rg 5.83
+129 models [1] recycles 1 hard 1 soft 0 temp 1 loss 9.17 helix 0.50 pae 0.75 i_pae 0.86 con 2.02 i_con 5.22 plddt 0.58 ptm 0.80 i_ptm 0.15 rg 5.37
+130 models [4] recycles 1 hard 1 soft 0 temp 1 loss 9.46 helix 0.52 pae 0.77 i_pae 0.88 con 2.11 i_con 5.28 plddt 0.58 ptm 0.80 i_ptm 0.15 rg 5.85
+131 models [4] recycles 1 hard 1 soft 0 temp 1 loss 9.57 helix 0.52 pae 0.77 i_pae 0.88 con 2.17 i_con 5.33 plddt 0.57 ptm 0.80 i_ptm 0.15 rg 5.82
+132 models [1] recycles 1 hard 1 soft 0 temp 1 loss 8.54 helix 0.50 pae 0.68 i_pae 0.78 con 1.94 i_con 4.55 plddt 0.63 ptm 0.82 i_ptm 0.22 rg 5.89
+133 models [4] recycles 1 hard 1 soft 0 temp 1 loss 9.41 helix 0.51 pae 0.76 i_pae 0.87 con 2.10 i_con 5.21 plddt 0.61 ptm 0.80 i_ptm 0.15 rg 5.92
+134 models [4] recycles 1 hard 1 soft 0 temp 1 loss 9.42 helix 0.51 pae 0.76 i_pae 0.87 con 2.09 i_con 5.21 plddt 0.60 ptm 0.80 i_ptm 0.15 rg 5.98
+135 models [4] recycles 1 hard 1 soft 0 temp 1 loss 9.39 helix 0.51 pae 0.77 i_pae 0.88 con 2.08 i_con 5.21 plddt 0.61 ptm 0.80 i_ptm 0.14 rg 5.90
+136 models [0] recycles 1 hard 1 soft 0 temp 1 loss 10.01 helix 0.65 pae 0.83 i_pae 0.90 con 2.97 i_con 5.48 plddt 0.45 ptm 0.80 i_ptm 0.12 rg 4.14
+137 models [0] recycles 1 hard 1 soft 0 temp 1 loss 9.97 helix 0.63 pae 0.82 i_pae 0.90 con 2.83 i_con 5.48 plddt 0.49 ptm 0.80 i_ptm 0.12 rg 4.47
+138 models [3] recycles 1 hard 1 soft 0 temp 1 loss 9.84 helix 0.76 pae 0.84 i_pae 0.89 con 3.34 i_con 5.23 plddt 0.34 ptm 0.81 i_ptm 0.16 rg 3.21
+139 models [0] recycles 1 hard 1 soft 0 temp 1 loss 9.98 helix 0.64 pae 0.82 i_pae 0.90 con 2.88 i_con 5.48 plddt 0.48 ptm 0.80 i_ptm 0.13 rg 4.33

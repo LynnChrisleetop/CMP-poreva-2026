@@ -1,0 +1,30 @@
+
+What's new in v0.43.2:
+
+- 修复：停止中的推理服务展示真实实例数，资源释放超时会有提醒，不再长时间无声等待。
+- 修复：PAI 路由健康按原生状态读回，路由页不再误报。
+- 修复：PAI Stop3 历史停止操作可以正常收尾，不再卡住。
+- 修复：计费豁免任务在达到扫描上限后正确完成收尾。
+
+# v0.43.1
+- 修复：存储盘点回执增加版本与变更前置校验，旧回执不再误删新回执，扫描任务不再长期卡住。
+- 修复：集群预热较慢时，推理服务更新不再中途失败。
+- 修复：推理服务停止/删除的底层写操作相互隔离，终态处理的物理证据不再被误判。
+- 修复：存储预热在空版本场景下按目录布局正确恢复身份标识。
+
+# v0.43.0
+- 新增：接入火山引擎在线推理，计算域经配置和验收后开放，支持版本发布、回退、扩缩容、日志和监控。
+- 新增：组织资源监控支持按组织、团队和成员查看 GPU 占用、利用率、显存趋势并导出，团队用量图显示刷新状态。
+- 改进：Web 静态资源压缩，减少加载流量。CLI 安装更新的渠道选择更可靠。
+- 修复：训练列表恢复 GPU 型号和数量，失败任务可归档检查点，改进就绪状态、产物查询和检查点扫描。
+- 修复：提升推理扩缩容、停止和发布稳定性，显示镜像分发超期，修正缩容计费和配额删除等待。
+
+Server:  https://trisol.dp.tech
+Current: v0.43.1
+Latest:  v0.43.2 (stable)
+Downloading source_path=/api/v1/cli/download/v0.43.2/linux/amd64 ...
+Verifying SHA256 ...
+Verified staged artifact: sha256=08b63f1cd4a2dee187f2c93bcbc1d2b172459abcb7902767f53669e4cba4263b platform=linux/amd64 source_path=/api/v1/cli/download/v0.43.2/linux/amd64 target=/usr/local/bin/trisol backup=/usr/local/bin/trisol.bak.
+Backup created: target=/usr/local/bin/trisol backup=/usr/local/bin/trisol.bak.
+Installed /usr/local/bin/trisol.
+Updated to v0.43.2.

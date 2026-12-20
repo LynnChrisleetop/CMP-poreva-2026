@@ -1,0 +1,21 @@
+{
+  "checkpoint_id": "ckpt-s0000-283d6cb0",
+  "files": [
+    {
+      "bytes": 110,
+      "path": "files/stage-0000.json",
+      "sha256": "8b29a1c38743046cdce2f59963833597d16f66be5293c471cf967813aee3095f"
+    },
+    {
+      "bytes": 553,
+      "path": "metadata.json",
+      "sha256": "dcab7930aab1bf10514972b22cbf4a34304bf0446753d239e22431da7094fef1"
+    },
+    {
+      "bytes": 11287,
+      "path": "state.json",
+      "sha256": "8f32e780b5c6d014d46dbcc2b3eeea40a7cb3851d08b2ee1c08724e6f427bc7c"
+    }
+  ],
+  "schema_version": 1
+}

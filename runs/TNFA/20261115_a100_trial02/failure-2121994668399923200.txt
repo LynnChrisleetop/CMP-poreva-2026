@@ -1,0 +1,1 @@
+exit 1 immediately after image pull. Container log: SyntaxError, closing parenthesis does not match opening parenthesis in the launch one-liner. No design started. total_cost_minor=176.

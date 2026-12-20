@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# 有真实 GPU 时再克隆 BindCraft2 源码。本脚本不下载权重，也不启动设计。
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+DEST="${ROOT}/vendor/BindCraft2"
+
+if [[ ! -s /usr/bin/nvidia-smi ]]; then
+  echo "这台机器的 nvidia-smi 是空文件，没有可用 GPU。设计模型先不要安装。" >&2
+  echo "接到 A100 或同等显卡后，在那台机器上重跑本脚本。" >&2
+  exit 2
+fi
+
+if ! nvidia-smi -L | grep -q "GPU "; then
+  echo "nvidia-smi 没有列出 GPU。先确认驱动和显卡，再安装 BindCraft2。" >&2
+  nvidia-smi || true
+  exit 2
+fi
+
+nvidia-smi -L
+mkdir -p "${ROOT}/vendor"
+if [[ -d "${DEST}/.git" ]]; then
+  git -C "${DEST}" rev-parse HEAD
+  echo "BindCraft2 源码已在 ${DEST}"
+  exit 0
+fi
+
+git clone --depth 1 https://github.com/PacesaLab/BindCraft2.git "${DEST}"
+git -C "${DEST}" rev-parse HEAD
+echo "源码已克隆。权重和 PyRosetta 许可仍要按该仓库的安装说明，在这台 GPU 上单独完成。"
+echo "非参赛示例跑通之前，不要把输出写入 registry/candidates.tsv。"

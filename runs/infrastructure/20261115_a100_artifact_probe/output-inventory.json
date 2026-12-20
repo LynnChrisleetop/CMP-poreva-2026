@@ -1,0 +1,59 @@
+{
+  "prefix": "output/training/2121945849859674112/",
+  "entries": [
+    {
+      "path": "output/training/2121945849859674112/checkpoint-0001",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121945849859674112/checkpoint-0001/COMPLETE",
+      "size": 9,
+      "is_dir": false,
+      "mod_time": "2026-11-15T12:47:16Z"
+    },
+    {
+      "path": "output/training/2121945849859674112/checkpoint-0001/checksums.json",
+      "size": 498,
+      "is_dir": false,
+      "mod_time": "2026-11-15T12:47:16Z"
+    },
+    {
+      "path": "output/training/2121945849859674112/checkpoint-0001/message.txt",
+      "size": 71,
+      "is_dir": false,
+      "mod_time": "2026-11-15T12:47:16Z"
+    },
+    {
+      "path": "output/training/2121945849859674112/checkpoint-0001/nested",
+      "size": 0,
+      "is_dir": true
+    },
+    {
+      "path": "output/training/2121945849859674112/checkpoint-0001/nested/state.json",
+      "size": 68,
+      "is_dir": false,
+      "mod_time": "2026-11-15T12:47:16Z"
+    },
+    {
+      "path": "output/training/2121945849859674112/checkpoint-0001/optimizer.pt",
+      "size": 303,
+      "is_dir": false,
+      "mod_time": "2026-11-15T12:47:16Z"
+    },
+    {
+      "path": "output/training/2121945849859674112/checkpoint-0001/payload.bin",
+      "size": 65536,
+      "is_dir": false,
+      "mod_time": "2026-11-15T12:47:16Z"
+    },
+    {
+      "path": "output/training/2121945849859674112/root-summary.json",
+      "size": 69,
+      "is_dir": false,
+      "mod_time": "2026-11-15T12:47:16Z"
+    }
+  ],
+  "truncated": false,
+  "observed_at": "2026-11-15T12:50:42Z"
+}

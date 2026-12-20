@@ -1,0 +1,22 @@
+{
+  "id": "2121911823786577920",
+  "checkpoint_rescan_pending": false,
+  "checkpoint_rescan_message": "checkpoint scan failed; contact platform support if the problem persists",
+  "checkpoint_discovery": {
+    "mode": "custom",
+    "prefix": "Clashing",
+    "completion": {
+      "type": "atomic"
+    },
+    "relative_path": "trial-artifacts/designs/Trajectory",
+    "scan_depth": 1
+  },
+  "output_lifecycle": {
+    "state": "retained",
+    "state_reason": "retention_pending",
+    "cleanup_phase": "idle",
+    "evict_after": "2026-11-22T11:32:20.72Z",
+    "emergency_evict_after": "2026-11-16T11:32:20.72Z"
+  },
+  "checked_at_utc": "2026-11-15T12:15:17.041878+00:00"
+}

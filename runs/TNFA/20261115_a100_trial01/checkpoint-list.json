@@ -1,0 +1,12 @@
+{
+  "items": [],
+  "total": 0,
+  "limit": 20,
+  "summary": {
+    "total": 0,
+    "ready": 0,
+    "archiving": 0,
+    "discovered": 0,
+    "failed": 0
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "2121994668399923200",
+  "team_id": "2071430733234184192",
+  "team_name": "pygmalion",
+  "created_by": "2109842499718623232",
+  "created_by_name": "邱琳雯",
+  "updated_by": "2109842499718623232",
+  "updated_by_name": "邱琳雯",
+  "created_at": "2026-11-15T15:52:08.622Z",
+  "updated_at": "2026-11-15T15:52:09.889Z",
+  "name": "poreva-tnfa-one-design-20261115",
+  "description": "One TNF-alpha BindCraft design on 1 A100. Same target and filters as trial01. Wall clock 6h. checkpoint-NNNN plus COMPLETE marker. No batch.",
+  "status": "preparing",
+  "visibility": "team",
+  "shared_team_ids": [],
+  "framework": "custom",
+  "mode": "full",
+  "run_attempt": 0,
+  "cluster_id": "2071581637107265536",
+  "base_model_id": "2120077985498271744",
+  "base_model_version_code": 1,
+  "base_model_mount_path": "/trisol/input/model",
+  "base_model_mount_paths": [
+    "/trisol/input/model",
+    "/base_model"
+  ],
+  "datasets": [
+    {
+      "provider": "wenyon",
+      "dataset_id": "",
+      "version_code": 0,
+      "wenyon_id": "poreva-open-2026-tnfa-target",
+      "dataset_name": "poreva-open-2026-tnfa-target",
+      "mount_path": "/trisol/input/datasets/ds-0"
+    }
+  ],
+  "output_model_id": "2121994660082614272",
+  "hyperparams_hash": "283b8eb443de9eb01509c4c2a69a8538bb09862a0ef5a109a29f4962a1779fe2",
+  "stage": "",
+  "substage": "",
+  "reason": "",
+  "next": "",
+  "runtime_observed_at": null,
+  "runtime_stale": false,
+  "gpu_model": "NVIDIA A100-SXM4-80GB",
+  "configured_image": "registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12",
+  "custom_config": {
+    "image_ref": "registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12",
+    "command": [
+      "/usr/bin/python3",
+      "-u",
+      "-c",
+      "import base64,json,os,zlib,hashlib;from pathlib import Path;raw=zlib.decompress(base64.b64decode('eNqtO4t227aSv4Lr2y3JhqIk59FGKe8e2VYab/06tpzTHEnLQ5GQxJoiWZJS7Lreb9+ZAcCXKNe5u8mRRQKDwWBmMC9Ajwd5HIdZN91Ejs+zYBk5eRq4oZU8HAzYwT//0d1kaXceRF0ebVnykK/i6PU0mh7g/8uIs/HFx44bJiuXHQWRf5y6i5wJRCyOmMuyIFqGnP1ydWuyr0G+Yn78NQpj13fn0OytuHeXxEGUZxZgjcYrrkbnwZrHm5wFGXvHVvEmzSx2XIIzN+Us2czDIFtxn80fWMojd83ZJvJ5Oo26sIwsDruAItnk3XKizgX8Y27ksyDywo3Pgcjjy/Ors9F4xNZuesdTi41XMG3mpUECq4l5No2iOGfZZr4OclwU92JA8Hs8J0QIwRDAW7nRkrMcVpF5AY/yYBF4bBGEOU9pgcS2aRSskzgF8GxrspWbrcJgbrLfszgyWZyZLFtt8iA0cb4kjT2eQVu+SrnrAzNN4ozJfDfn+DSNFmm8ZombIxomUV/BKzL08nbMbHrTtQZLSM4dNwUiXS/PNGMaXV9eVsDjJO8CMr51sW98ej4S2LTD/rteT5tGpxfj0fXn4Rm0QQNONwXmL9gm93RjMI0Y/Et5vkmjglqreIjir3rxgn/+jCNuwVDDAioXcbp2c90okUpZ66Bl/F5hXwSRGyqKF9p+oT/SsEHvjf+Ei8GxWe4ugZ97R1ugH/EaINoGBwsxt8XvgyzPdIPFqcJYa0O1ALYVbZLwCmsuYN01iqz1nR+kupzJi5MAFNxmPblkQIrCBvUlxOkyjOe69oNWRQ3k4cQIB9x0QAN5bWqBGPQz2vDaKBqRbRaL4N4K468cyCBMMNmjZiX+XDOZZi1cIJWeQIXpG5WXHsJ4Sd/5fa49/e2MsNdzWJoSRZdpTa2ENqIp5aGbB1vu5LEOyzbqOKwEzEGUS86Jl8wepxvYKMR5J76j18o4scss4O/DoY5zmISqAiFZ/8pmfdEozEOdYGU7tCqI9TUNcqCV3+e6BlqUhDzn02mk1CfOLGGudInJFOoku5MUdBY08vjT6PjXq0vYZ87V7dHZ6c2n0Ql7FIqHo5/QtvDMfhSUPgHnF+EmW1WXKrUsy1NdTaG21DqOgjxOgYY4AWvjIplganiaximaoRzEoLQGVe2l3CU7j1JC/iyTjSNRk7YYVpzwSNe+ArER/xoGEbc1zWBuBqYw8kNeURriIvIbBgqWproAMppAshuMykQDI4I6CBqTZNx3hLXOsIk2Mj4g9/B7zddx+uBsEO48OKo05XHuhqoNNSX4ExQwjhxcUMJTD5igzap0rEAWtFmQn7jtMp7v7Lo8fWi0CCFlm5B2QmHyLXDJ+i4k/pto0TbwA7eTrQOkrtP5Y8PThw5QZtMKTVyeKRZi4drUMy3KrKzGgjEChbC4NvqkKF6Br+EpPGxAQzJtZrYT4rkJKBd3hMWUGoFKrx6FD7f7PWMXAVgbsWxLqKgX+3zQPo/QSMtNQHN8XY7KciAxnXQOe73BrAU/GkrQBzRdqD4pLakyGAizsiQMclRBsMzGnsmBzhAUFlAZ7B82e7sHrN3A1YQMxNhsAmq6hvkhtgDbikRiA1IJ/bP2kTsqTh7WhBEQ7ejkQWEvxznsZ2hnHbF1TXYIMD8gWqMdr9hLFtkMfQ9Mu8IWRlTubCmaBUR2ObJqcjgz9iDk9x6HsOqzG274CAX7DPrEzbJ6rxw9oq8AQ8wM21pw1JUmf0i4DoCG5Ti4OxynQR5t2q9ukOtvKyayEqAqM1m1irTbWOEfGiaAsKkgqapeuzytRzf1PjFJ6YVezoYWPzK6vr68Zo+77Hhij/C+40IKX+EGkf7vOAPiF7CoqaWyFwJ7j++EqEGEERiEhy7Y0KzrZ51etw+phgP6wNfz8MEZHh1TOCLxrHnuApbHcv0aTeygLxiIiLRixMgrebB7cujsVztUEiQsV+E7Bgw5KWPgGiaxAxzo5ukWPEY54m0VrFSkNlClJNURQP6SAwUr9/DtO4CRiYIlGnTBOTJrzvwhJwtmrfi9HywhigErAHZLwhTxKA8zTvFmdZ5g7S65k/IFzAFxCeR5QYqOAZyXNr4+HZ45p+fDX0bO9eijVls5roMYqMW1RFCwkAIKrpIf1E9Miw57h+86/X6n/5ZRpGfK5I59dcOQeWHs3UFYELO5m3srTc72JL5URIG5Ksob1UMEnkY13sIWy9+sk0xHKJP2T5TbhwZ7xbRKEIZ7FBVTZVbWaAtwhWbWwyG03DMTPqK3HDSmJ11Iy5YhlQnp6TKzn4+sMIcDtxyJ3WJRo5p9H/6KPWrM8bcoMYG3mR94uV6KueyzNgmmY/rR6cXJ8fXwI4ScX8afLi9skQjOgYseZvcdgKWCgCgGgL0oR5ycXkvwohig7YYOJTwI9Op2bGNsStuq0iW3mnMzOr68OLmx5fsutt/OhpJS5/jsdISh8vVoeHZ2eTwcj2xt4YLOA5EQpTsXt+fO+BP0Aj7tJ2gU424vjm4/fhxdj05srQ+tEM8fDY9/HV3A+3C5VOqCrvqOP6Cn1rX/Gv7mXJ0Nxx8vr89vMIA6vj0ZOp9Pb06PzkbOyejz6fGI2i8+n56c7vZUvQEyP4kTHZCbtDtV5O6BvN6/lwpRcxm1CBv2QwTRAWZeZXBNATU07XiE2KuHmVc0YqKRTOdgYzSTkgWqBWBCVtSHChVwsnV8x8EQaca+yHDHGUdbGz6IGgMvu0rA6dWI2mF3VNtvxico8Go8Od8ssuBPbvcbHhJFg1EcygaHy/CuJSgQHhFhYTdGPmQeLSlT9R+wUBgXGrQHoDWAIvERNRQHGJWKRViVJYUKlCpU2jZrSCQf6h6NjC7Y8tzBUBnsbuqZzd5GyjN4SYjYxBH5e7xmxd/5kAK5d5QLyXwJM6UBhAn3ujR3wgOJ51bPUzhi6UKVP8ZoW+Foguc85GDVYT5hSwFcPEwGb5u6qEF8UEMKEVauq10jvFQGW0ZVUEQ8YRDdu1B1J9qrzPVUPqph5NscKcXnfZQE2u+mSrWV7vjm9vx8eP1FEyXDOhpjjzrvjzjf93rV7OzbAsuPpxdA0P8hvKSN4gbA0ZuHDPKgEai3nnoy8ARBqPHMtpnmOBiGOo42UMUWDEqn0YHJDp6zUy2lbLR00+ifsFDubXLO4ih8gDDs5vRkRIFKknKMbX0GGGn3sBNV5YX9G3vgKrtFPfiXq1trGsEeZh2+iVkSJHzhBqEoqNrTg+90z2f4BSEzFanhuTc9MLqWNT1g33/Pkq++gYXhAfY8Nl3w4D9vADVS5c4hOkZyqQIYL6gRQskAXbdfKcFfkXN+asMJTvrfQChCSUJ4dFxZUg1vfTGwF+z61MLfDzr1SishPTs9P22CN2KAQef1u16PoCeT+tyCTzC9zbo/IA2d+z0Asxn76y9MVHJ2qPDQ3Dj4f9h/T/qd97NJD/788F0DmN9Taf3sxDk7PbqGHehcDcef7IZcq8+78xsodYjiv3tsoBm8GnzXaKKVejHs68hnnW1xIvKvrs+33WgTgoJRFsY6Cc4GrMIR7euGVlTGrtgmoN2LMFiu8nKzWMkDgk1xZ3U6oMs5RJ9ZMQ78ySJYZt0lh1iDSkddiPiHO5sNTVIFT9FN7DiGnk5H7ih84sRRQXvXA1cg+5yCQIlw37I6HiYwhOV39/4D5B7bAKIHG14s+awbH6S9kg3wjmkkDHGjB923ktDNsfqFJmZ6AA4J8GJEgSdECiHY1ekBBH241cF2eHfgJdkmcrewzfEka3qg7SVR8VBIgaTEfv5Zu/qiFSdBdPaTPWTPHeakcZybGDut3UTHJhxgQQ6wnfSpAAarRn+Ah2uZriN4V/sWsaErxGySPBRWb7KJSoeRIG1GgTpQ0C3d4jQSDUpf/sbXmYWTe6Vc3NUXUHJfqQeaZIghnDx1f+ceZFIBGF3y4RnDI4B7MErCamSmMsYMbS20uzk4kCTPPohkknQsEGnnyk19NsdQSNrpV3waqf0E2g6LcUMbcvBzeLsLwrADrOGp/bpHO+CRLMRTJiTYJuONWED3BdsJVb3Grgqc62/dyOP+t247Rw1sIlTp97fiU2eWEt3hv77vs78gFOdqBUIDMOlAoV0f2989YiB/Mx6Ob28mvdmT8ofTiDbfgmmP04Miep0eDP4jM6cHjToLNT+hZhDFx4Lhyj7/S00uUwQHYth8kxUmggy1HFcNCtqt3d+fbx9f3XYoLhDlKGW3KAfPLHbBtxzyDncTQUtW8ZVYeOZ/bHiGx9QiOKgf/MKmheAi40WDrO3U7EHxsqbtL1/iZ22EfCmzqLIJjUtrMQ9rIIoga5guN2vYoVf4loLFFIfgoCe24/ixV5RNE8v1fceV4LpW6jiEeLj6AIKnapS3O0CcJq54mNjaGURUIYuBoWngcwxEsJYOZAKHr06OaLXaXkyFWF88t5QlwLserU6DNCwFiwWDCqKGYRYzIClYPEg2g9H5ylGTMjr4j+hIElLPeeqipdpPofB0e8jDOg7mihbJAMdlxekv6RoVn0RDUZTW6YyHxXd4bAmcCqslBamisvZNNR8Et9UYew4bQ4/vDDXYljjktHNPlWSRGKvgL3oICNy2vKhT1fKKwszZrOKKSjyqv+loymMwwRzMe2uux9SQBJ464txO1HYBk0M6pHkr0BRQPFUzXcV5lsS5A8QGPuxD6IH8b5mv8CnarOeAKV44lIs7ypc9NdinF07NueMPVbVmP9vFUi3sw7OYDOTL8XBKwnSaINWFSmpYBQ/VWwsqQd7GDj1lL2Wz4s2w7UNSRvB54pTj3kC3BzaXoph7jGIULAH22M+qAQw1Lka99entda9nFiN2iJBiEXm1yWjG+iL2Mdgo6EIq1JjJXvgZGHyg5KXIK9ky5jJV/QUtofsZxZQ1/ZnVNFBoDGrgE4STmyQMMNcTW/ADhBzgPyOIbSpbkjJR8GlhVt7S2KlKiTsMhdLXTh4byTUeOEKHqN5mWOrTtfPLk9EZ04yBmql+HFS587EzdDi+PGc0tP14EmuaNqPy1uSwPzOZeDocHL6bqXNK1fiueZLo5uCKbNHbPxz0yyGNY7sop3KW4i+aAjBl7ibMRd3zURzJDwSmHweHvXJyDWfJtAEVyZ6MnWUTEcBkmmQioWeDivSUJZz8gJMhwKyNwGIs2m8dn41WHuNWW4u7NUIb5MEnEe8O5jNDnOy65hzpmuive+brnwxTf/2T+eYdfL95Z759Y8xAJoVCKRKBwGohkIcQBpNFLLVXmruZUCIdbFrt0goFy6C/3iDbrPU72OO27YnyNR0zSxEIEj1sUrO0mEC6vueQ0sFul8oHRqKvXowWsymwOcosE78EXdYWj33RGpqS0t3xmyiA4MkRohBRfilJs/I8GfR7LWZS8BMsVJz6YCNyrrAUvDbLxyaOdZBl4lbYhMqFd4JNd+a2yjsLz+wzcciGDK4yUUQGMN2jdgGiOR7iH/hcak/IuG2hZLMdyjGxnMcR0i6uDDnxHMKwLfCydGWEW5JpqocJbpiq3uRABSY9pDdgBM6GbHj9CxveXMDnih1/uWG/nF3A5xY+X9in0xt2ejZiZ6NbdgZ956Mxu/o0YlfXl+xmdM3Gn+BzfcXGX67Z5+GZJlWvanXnrv8NXAM20IafqetliuJdrqgexQMKAhQjYFYT/+zRBSwByxNUk4lDhMY5ammZ205RjdrtuIbbHahZhLjuCwJTvAZaTDjBbdhU/1db4tC24p0V+a0l2MHO0igpcShkhKk+4jmXOLnhRjV41LUytyMjR6eHMEKfe12tmhBpRnlXUGDahXjuLNFkbYdgdMRSOy6zNY8uHe05ZwNsE61RCgM1sYki8ulY98CcLrg3uhqIUsOSua4NNPjaMxqEh8dsFEI0e2VJX6vc7aSoQeYIg7pHB6u3CcmnU+QCTDG1BBUUY8vMC6gBnEMSxjnSZmpHQQx/f3fvxV/RCKbxDpigLUJqj5OcvkFk+AVqC6vjKT4+pDGafhd749Cdi4gH/NuLLpbt3imbIPs4lb2xcmVqHU8zF6qK9ijW96RqZsAxNwfGq3asgzkOJEUZ3oVzpgfYIMde/jo9MAxtZqrTvrb7YeVxnrod9r7tdphScsI80F6J6SEGr9wWs20ID/VUnva9SuWVMGPS6b9tuRQm91WFHWNBweg+wZB98HIq5G7T3vfUXXC5GK1uMMjxTbT4DlSw8LYyp4NuTxnBWsCmZtu5kfZSYSpZLjYRJbeZEub0oKxdfby9OB6fXl7cOKfnV5fXY4ekB8Lzvvr23PtGGfYPm0LcMT4FNY4gT3upMA97DWEiJxfuOqDKDGzDJF/jnoNYEqhJne3rnc1B1+zIFaFl1vvmu7bbfgvgL5o8sKkuOOjuQj6J8Md5DJ6cRzHvkxUlf2p79UXUCEBfFpbIuBelZaXwYIECpzQgd/BEW2Y6eEfXaCyUzhJomX6WJbDOkyHesjkC1bKWnre7VLmIgt1aF1G0CqdUHKBV1gYgVvZQvfSFCc+/gVoYLZSpO/B7b5c/f3WwTZO10Pc1U8z0rSak/3bPZcN1trR3dKodFIL3Owq0NYwrFlgs1lRwAmhIbnpDYzGrJHCX+Q/AwMBjJU81NRKBUN4QtYags2Ii1WvsvXUqs7k7FVKiIuApKOlBEWUCCpUoPXeRMo3nvM18ELvBbHSkSdf+31hf4ynNX+EdLqRHa9DWd7ggpuan+zUCXIqteEFzsH8u5DRwB7QIf9kT4497smDLP1QkIsgYMAwUqlNUX/fqh4pGV3gs7BQ1v2LniLWae2QqnY9+eUN3Xs39bsgQ8d7fzSdcUC3eK26RP2pruiGiVY7UtGZcI6MeEUZimZuCDbrTNWh6FbylAcExZDfaQEys6kCArGjC27oI8YzXM0xxExKyefEtU07UpLJeI6qlxgdsfuanHW3XTXFE++GT4E7LCVR5oaEC/VisRoybqPeZKZmr2ukNWsUplKOWNymce5vnp1+LCRbBUFkdHsjzNePJqP94o1deli/pEPI7fMk9iZ0bFuIAQN6c+JYzQjw0oStJ04NKfXZ6gJcMGr+fkpU5iBAFfKWCK+DzaOEK1AVMtS5XR/riG8EFLlF9EFiG5pF5XPTsqRIjKJ6qSyiZlWHrRLDxR3Xr5z1V+WYScE9JEgf2p9HTNzG5fpBX4Xa8DnJnOJTrKdcCuuXh7V08LYV+7KYrj7J7k3GnCIwEYQiCxxxmTYxuuIxh26zWYoI3+LukilzEDS1R8WkgSNcOnruGLuy5jP9RmaVKSBMK8jdMH58F816Cy9uHSjY7WObB21jLDZ6H7QGaB8s5hIbN7iwGweCPLkhiNPrHt0qLOIaxbvrQAHijAPDQudGnupYp535zYL/RK39kRHJQt9RRFFuufqrrRsG6HF8jvAJVnKUDSkhKm/KTB1rQ5/vExJ7Vb3a5dME9dUX3m/ZunraPBtUvR/etXnu3GF120wiHTgFBPn6AVSBPcOJNFQj0ug3osLcHk9itBNKKZLdfEbriYeAF+QP2dXrWa6WNEMXE61pvcwcGDqQoThhn+3gfQL9gXu9tZVy6fG5QuhRDXldGwErWoPAFK4rxVZIUAgWsYErR8Qj9vrNOoqa5wCawc/dCZAtXcLsCAPzDDZ4JIahR7j0hw54NB7qyKoPJuqDVxy1VJ6SoiEYxuDDJIoWUsrLS/2ydNz85vcNeYbVoRrlYAYKX3ei2TnWbiCXhT1pblpJy78ELeVYxRf22bnlnLogJRIkkTsDyAuHOnO9gr/U5EKyAkqK9oUU+A1MwqRWmhd7XzwMS5VW4lK9jYMsmkhduKgZkxxI3QWUldA+cDAHwIvJa7LEq0J9B0rBoFW5hZ5v1IglWLVzg3YW8ibp5paiqfVLXhQvFohZFaY1pMCdOxI4Ci60UsV8NWxz5249AuJF3PSUgd+HIOgJEsEIPCwXE1KeiwmU7/ZRmDpF0rVeEE0//C4ZaGb0='));assert hashlib.sha256(raw).hexdigest()=='12a34244643a9dff885b97263546b0b7dd32411ceb79b3377de4a8c8271f49ad';files=json.loads(raw);root=Path('/opt/poreva');[((root/n).parent.mkdir(parents=True,exist_ok=True),(root/n).write_text(s), (root/n).chmod(0o755) if n.endswith(('.py','.sh')) else None)) for n,s in files.items()];os.execv('/usr/bin/python3',['/usr/bin/python3','-u',str(root/'tools/run_design_trial.py')])"
+    ],
+    "env": [
+      {
+        "name": "TRIAL_IMAGE_REF",
+        "value": "registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12"
+      }
+    ]
+  },
+  "resources": {
+    "gpu_count": 1,
+    "nodes": 1,
+    "gpus_per_node": 1,
+    "world_size": 1,
+    "cpu": "11",
+    "memory": "188Gi",
+    "shm": "94Gi",
+    "ephemeral_storage": "50Gi"
+  },
+  "checkpoint_discovery": {
+    "mode": "custom",
+    "prefix": "checkpoint-",
+    "completion": {
+      "type": "marker",
+      "path": "COMPLETE"
+    }
+  },
+  "checkpoint_retention": {
+    "keep_last": 10
+  },
+  "checkpoint_rescan_pending": false,
+  "backoff_limit": 0,
+  "total_cost_minor": null,
+  "cost_missing_reason": null,
+  "cost_as_of": null,
+  "currency": ""
+}
